@@ -1,0 +1,464 @@
+[
+  {
+    "tool": "AblationYasaGo",
+    "counts": {
+      "pairs": 171,
+      "instances": 360,
+      "pair_pass": 120,
+      "t_correct": 141,
+      "f_correct": 147,
+      "fn_only": 27,
+      "fp_only": 21,
+      "both_wrong": 3
+    },
+    "rates": {
+      "PPR": 0.7017543859649122,
+      "TDR": 0.8245614035087719,
+      "FSR": 0.8596491228070176,
+      "FN_only": 0.15789473684210525,
+      "FP_only": 0.12280701754385964,
+      "Both_Wrong": 0.017543859649122806
+    }
+  },
+  {
+    "tool": "AblationYasaJS",
+    "counts": {
+      "pairs": 180,
+      "instances": 376,
+      "pair_pass": 138,
+      "t_correct": 151,
+      "f_correct": 164,
+      "fn_only": 26,
+      "fp_only": 13,
+      "both_wrong": 3
+    },
+    "rates": {
+      "PPR": 0.7666666666666667,
+      "TDR": 0.8388888888888889,
+      "FSR": 0.9111111111111111,
+      "FN_only": 0.14444444444444443,
+      "FP_only": 0.07222222222222222,
+      "Both_Wrong": 0.016666666666666666
+    }
+  },
+  {
+    "tool": "AblationYasaJava",
+    "counts": {
+      "pairs": 169,
+      "instances": 373,
+      "pair_pass": 109,
+      "t_correct": 123,
+      "f_correct": 154,
+      "fn_only": 45,
+      "fp_only": 14,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.6449704142011834,
+      "TDR": 0.727810650887574,
+      "FSR": 0.9112426035502958,
+      "FN_only": 0.26627218934911245,
+      "FP_only": 0.08284023668639054,
+      "Both_Wrong": 0.005917159763313609
+    }
+  },
+  {
+    "tool": "AblationYasaPY",
+    "counts": {
+      "pairs": 324,
+      "instances": 718,
+      "pair_pass": 175,
+      "t_correct": 221,
+      "f_correct": 267,
+      "fn_only": 92,
+      "fp_only": 46,
+      "both_wrong": 11
+    },
+    "rates": {
+      "PPR": 0.5401234567901234,
+      "TDR": 0.6820987654320988,
+      "FSR": 0.8240740740740741,
+      "FN_only": 0.2839506172839506,
+      "FP_only": 0.1419753086419753,
+      "Both_Wrong": 0.033950617283950615
+    }
+  },
+  {
+    "tool": "ArGoTools",
+    "counts": {
+      "pairs": 171,
+      "instances": 360,
+      "pair_pass": 103,
+      "t_correct": 144,
+      "f_correct": 129,
+      "fn_only": 26,
+      "fp_only": 41,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.6023391812865497,
+      "TDR": 0.8421052631578947,
+      "FSR": 0.7543859649122807,
+      "FN_only": 0.15204678362573099,
+      "FP_only": 0.23976608187134502,
+      "Both_Wrong": 0.005847953216374269
+    }
+  },
+  {
+    "tool": "CodeQLGo",
+    "counts": {
+      "pairs": 171,
+      "instances": 360,
+      "pair_pass": 99,
+      "t_correct": 126,
+      "f_correct": 143,
+      "fn_only": 44,
+      "fp_only": 27,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.5789473684210527,
+      "TDR": 0.7368421052631579,
+      "FSR": 0.8362573099415205,
+      "FN_only": 0.2573099415204678,
+      "FP_only": 0.15789473684210525,
+      "Both_Wrong": 0.005847953216374269
+    }
+  },
+  {
+    "tool": "CodeQLJS",
+    "counts": {
+      "pairs": 180,
+      "instances": 376,
+      "pair_pass": 111,
+      "t_correct": 135,
+      "f_correct": 155,
+      "fn_only": 44,
+      "fp_only": 24,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.6166666666666667,
+      "TDR": 0.75,
+      "FSR": 0.8611111111111112,
+      "FN_only": 0.24444444444444444,
+      "FP_only": 0.13333333333333333,
+      "Both_Wrong": 0.005555555555555556
+    }
+  },
+  {
+    "tool": "CodeQLJava",
+    "counts": {
+      "pairs": 169,
+      "instances": 373,
+      "pair_pass": 76,
+      "t_correct": 101,
+      "f_correct": 139,
+      "fn_only": 63,
+      "fp_only": 25,
+      "both_wrong": 5
+    },
+    "rates": {
+      "PPR": 0.44970414201183434,
+      "TDR": 0.5976331360946746,
+      "FSR": 0.8224852071005917,
+      "FN_only": 0.3727810650887574,
+      "FP_only": 0.14792899408284024,
+      "Both_Wrong": 0.029585798816568046
+    }
+  },
+  {
+    "tool": "CodeQLPython",
+    "counts": {
+      "pairs": 324,
+      "instances": 718,
+      "pair_pass": 148,
+      "t_correct": 192,
+      "f_correct": 271,
+      "fn_only": 123,
+      "fp_only": 44,
+      "both_wrong": 9
+    },
+    "rates": {
+      "PPR": 0.4567901234567901,
+      "TDR": 0.5925925925925926,
+      "FSR": 0.8364197530864198,
+      "FN_only": 0.37962962962962965,
+      "FP_only": 0.13580246913580246,
+      "Both_Wrong": 0.027777777777777776
+    }
+  },
+  {
+    "tool": "Doop",
+    "counts": {
+      "pairs": 169,
+      "instances": 373,
+      "pair_pass": 46,
+      "t_correct": 66,
+      "f_correct": 148,
+      "fn_only": 102,
+      "fp_only": 20,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.27218934911242604,
+      "TDR": 0.3905325443786982,
+      "FSR": 0.8757396449704142,
+      "FN_only": 0.6035502958579881,
+      "FP_only": 0.11834319526627218,
+      "Both_Wrong": 0.005917159763313609
+    }
+  },
+  {
+    "tool": "DoubleX",
+    "counts": {
+      "pairs": 180,
+      "instances": 376,
+      "pair_pass": 46,
+      "t_correct": 53,
+      "f_correct": 171,
+      "fn_only": 125,
+      "fp_only": 7,
+      "both_wrong": 2
+    },
+    "rates": {
+      "PPR": 0.25555555555555554,
+      "TDR": 0.29444444444444445,
+      "FSR": 0.95,
+      "FN_only": 0.6944444444444444,
+      "FP_only": 0.03888888888888889,
+      "Both_Wrong": 0.011111111111111112
+    }
+  },
+  {
+    "tool": "JoernGo",
+    "counts": {
+      "pairs": 171,
+      "instances": 360,
+      "pair_pass": 65,
+      "t_correct": 83,
+      "f_correct": 149,
+      "fn_only": 84,
+      "fp_only": 18,
+      "both_wrong": 4
+    },
+    "rates": {
+      "PPR": 0.38011695906432746,
+      "TDR": 0.4853801169590643,
+      "FSR": 0.8713450292397661,
+      "FN_only": 0.49122807017543857,
+      "FP_only": 0.10526315789473684,
+      "Both_Wrong": 0.023391812865497075
+    }
+  },
+  {
+    "tool": "JoernJS",
+    "counts": {
+      "pairs": 180,
+      "instances": 376,
+      "pair_pass": 94,
+      "t_correct": 111,
+      "f_correct": 159,
+      "fn_only": 65,
+      "fp_only": 17,
+      "both_wrong": 4
+    },
+    "rates": {
+      "PPR": 0.5222222222222223,
+      "TDR": 0.6166666666666667,
+      "FSR": 0.8833333333333333,
+      "FN_only": 0.3611111111111111,
+      "FP_only": 0.09444444444444444,
+      "Both_Wrong": 0.022222222222222223
+    }
+  },
+  {
+    "tool": "JoernJava",
+    "counts": {
+      "pairs": 169,
+      "instances": 373,
+      "pair_pass": 87,
+      "t_correct": 124,
+      "f_correct": 126,
+      "fn_only": 39,
+      "fp_only": 37,
+      "both_wrong": 6
+    },
+    "rates": {
+      "PPR": 0.514792899408284,
+      "TDR": 0.7337278106508875,
+      "FSR": 0.7455621301775148,
+      "FN_only": 0.23076923076923078,
+      "FP_only": 0.21893491124260356,
+      "Both_Wrong": 0.03550295857988166
+    }
+  },
+  {
+    "tool": "JoernPython",
+    "counts": {
+      "pairs": 324,
+      "instances": 718,
+      "pair_pass": 148,
+      "t_correct": 218,
+      "f_correct": 241,
+      "fn_only": 93,
+      "fp_only": 70,
+      "both_wrong": 13
+    },
+    "rates": {
+      "PPR": 0.4567901234567901,
+      "TDR": 0.6728395061728395,
+      "FSR": 0.7438271604938271,
+      "FN_only": 0.28703703703703703,
+      "FP_only": 0.21604938271604937,
+      "Both_Wrong": 0.040123456790123455
+    }
+  },
+  {
+    "tool": "ODGen",
+    "counts": {
+      "pairs": 180,
+      "instances": 376,
+      "pair_pass": 77,
+      "t_correct": 83,
+      "f_correct": 172,
+      "fn_only": 95,
+      "fp_only": 6,
+      "both_wrong": 2
+    },
+    "rates": {
+      "PPR": 0.42777777777777776,
+      "TDR": 0.46111111111111114,
+      "FSR": 0.9555555555555556,
+      "FN_only": 0.5277777777777778,
+      "FP_only": 0.03333333333333333,
+      "Both_Wrong": 0.011111111111111112
+    }
+  },
+  {
+    "tool": "Pysa",
+    "counts": {
+      "pairs": 324,
+      "instances": 718,
+      "pair_pass": 170,
+      "t_correct": 219,
+      "f_correct": 265,
+      "fn_only": 95,
+      "fp_only": 49,
+      "both_wrong": 10
+    },
+    "rates": {
+      "PPR": 0.5246913580246914,
+      "TDR": 0.6759259259259259,
+      "FSR": 0.8179012345679012,
+      "FN_only": 0.2932098765432099,
+      "FP_only": 0.15123456790123457,
+      "Both_Wrong": 0.030864197530864196
+    }
+  },
+  {
+    "tool": "Tai-e",
+    "counts": {
+      "pairs": 169,
+      "instances": 373,
+      "pair_pass": 99,
+      "t_correct": 127,
+      "f_correct": 140,
+      "fn_only": 41,
+      "fp_only": 28,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.5857988165680473,
+      "TDR": 0.7514792899408284,
+      "FSR": 0.8284023668639053,
+      "FN_only": 0.24260355029585798,
+      "FP_only": 0.16568047337278108,
+      "Both_Wrong": 0.005917159763313609
+    }
+  },
+  {
+    "tool": "YasaGo",
+    "counts": {
+      "pairs": 171,
+      "instances": 360,
+      "pair_pass": 140,
+      "t_correct": 158,
+      "f_correct": 151,
+      "fn_only": 11,
+      "fp_only": 18,
+      "both_wrong": 2
+    },
+    "rates": {
+      "PPR": 0.8187134502923976,
+      "TDR": 0.9239766081871345,
+      "FSR": 0.8830409356725146,
+      "FN_only": 0.06432748538011696,
+      "FP_only": 0.10526315789473684,
+      "Both_Wrong": 0.011695906432748537
+    }
+  },
+  {
+    "tool": "YasaJS",
+    "counts": {
+      "pairs": 180,
+      "instances": 376,
+      "pair_pass": 151,
+      "t_correct": 163,
+      "f_correct": 166,
+      "fn_only": 15,
+      "fp_only": 12,
+      "both_wrong": 2
+    },
+    "rates": {
+      "PPR": 0.8388888888888889,
+      "TDR": 0.9055555555555556,
+      "FSR": 0.9222222222222223,
+      "FN_only": 0.08333333333333333,
+      "FP_only": 0.06666666666666667,
+      "Both_Wrong": 0.011111111111111112
+    }
+  },
+  {
+    "tool": "YasaJava",
+    "counts": {
+      "pairs": 169,
+      "instances": 373,
+      "pair_pass": 112,
+      "t_correct": 127,
+      "f_correct": 153,
+      "fn_only": 41,
+      "fp_only": 15,
+      "both_wrong": 1
+    },
+    "rates": {
+      "PPR": 0.6627218934911243,
+      "TDR": 0.7514792899408284,
+      "FSR": 0.9053254437869822,
+      "FN_only": 0.24260355029585798,
+      "FP_only": 0.08875739644970414,
+      "Both_Wrong": 0.005917159763313609
+    }
+  },
+  {
+    "tool": "YasaPython",
+    "counts": {
+      "pairs": 324,
+      "instances": 718,
+      "pair_pass": 218,
+      "t_correct": 262,
+      "f_correct": 269,
+      "fn_only": 50,
+      "fp_only": 43,
+      "both_wrong": 12
+    },
+    "rates": {
+      "PPR": 0.6728395061728395,
+      "TDR": 0.808641975308642,
+      "FSR": 0.8302469135802469,
+      "FN_only": 0.15432098765432098,
+      "FP_only": 0.13271604938271606,
+      "Both_Wrong": 0.037037037037037035
+    }
+  }
+]

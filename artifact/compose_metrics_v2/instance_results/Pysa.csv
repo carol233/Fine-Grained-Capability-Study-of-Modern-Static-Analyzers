@@ -1,0 +1,719 @@
+﻿tool,sheet,pair_row,pair_name,compose_expression,file_name,expected_label,is_correct,pair_passed
+Pysa,Pysa,2,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_001_T.py && !argument_passing_value_002_F.py,argument_passing_value_002_F.py,F,1,1
+Pysa,Pysa,2,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_001_T.py && !argument_passing_value_002_F.py,argument_passing_value_001_T.py,T,1,1
+Pysa,Pysa,3,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_003_T.py && !argument_passing_value_004_F.py,argument_passing_value_004_F.py,F,1,1
+Pysa,Pysa,3,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_003_T.py && !argument_passing_value_004_F.py,argument_passing_value_003_T.py,T,1,1
+Pysa,Pysa,4,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_005_T.py && !argument_passing_value_006_F.py,argument_passing_value_006_F.py,F,1,1
+Pysa,Pysa,4,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_005_T.py && !argument_passing_value_006_F.py,argument_passing_value_005_T.py,T,1,1
+Pysa,Pysa,5,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_007_T.py && !argument_passing_value_008_F.py,argument_passing_value_008_F.py,F,1,1
+Pysa,Pysa,5,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_007_T.py && !argument_passing_value_008_F.py,argument_passing_value_007_T.py,T,1,1
+Pysa,Pysa,6,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_009_T.py && !argument_passing_value_010_F.py,argument_passing_value_010_F.py,F,1,1
+Pysa,Pysa,6,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_009_T.py && !argument_passing_value_010_F.py,argument_passing_value_009_T.py,T,1,1
+Pysa,Pysa,7,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_001_T.py && !return_value_passing_002_F.py,return_value_passing_002_F.py,F,1,1
+Pysa,Pysa,7,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_001_T.py && !return_value_passing_002_F.py,return_value_passing_001_T.py,T,1,1
+Pysa,Pysa,8,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_003_T.py && !return_value_passing_004_F.py,return_value_passing_004_F.py,F,1,0
+Pysa,Pysa,8,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_003_T.py && !return_value_passing_004_F.py,return_value_passing_003_T.py,T,0,0
+Pysa,Pysa,9,准确度->上下文敏感分析->多态,polymorphism_001_T.py && !polymorphism_002_F.py,polymorphism_002_F.py,F,1,0
+Pysa,Pysa,9,准确度->上下文敏感分析->多态,polymorphism_001_T.py && !polymorphism_002_F.py,polymorphism_001_T.py,T,0,0
+Pysa,Pysa,10,准确度->上下文敏感分析->多态,polymorphism_003_T.py && !polymorphism_004_F.py,polymorphism_004_F.py,F,1,0
+Pysa,Pysa,10,准确度->上下文敏感分析->多态,polymorphism_003_T.py && !polymorphism_004_F.py,polymorphism_003_T.py,T,0,0
+Pysa,Pysa,11,准确度->上下文敏感分析->多态,polymorphism_005_T.py && !polymorphism_006_F.py,polymorphism_006_F.py,F,1,0
+Pysa,Pysa,11,准确度->上下文敏感分析->多态,polymorphism_005_T.py && !polymorphism_006_F.py,polymorphism_005_T.py,T,0,0
+Pysa,Pysa,12,准确度->上下文敏感分析->多次调用,multi_invoke_001_T.py && !multi_invoke_002_F.py,multi_invoke_002_F.py,F,1,1
+Pysa,Pysa,12,准确度->上下文敏感分析->多次调用,multi_invoke_001_T.py && !multi_invoke_002_F.py,multi_invoke_001_T.py,T,1,1
+Pysa,Pysa,13,准确度->上下文敏感分析->多次调用,multi_invoke_003_T.py && !multi_invoke_004_F.py,multi_invoke_004_F.py,F,1,1
+Pysa,Pysa,13,准确度->上下文敏感分析->多次调用,multi_invoke_003_T.py && !multi_invoke_004_F.py,multi_invoke_003_T.py,T,1,1
+Pysa,Pysa,14,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_001_T.py && !array_no_solver_002_F.py,array_no_solver_002_F.py,F,0,0
+Pysa,Pysa,14,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_001_T.py && !array_no_solver_002_F.py,array_no_solver_001_T.py,T,1,0
+Pysa,Pysa,15,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_003_T.py && !array_no_solver_004_F.py,array_no_solver_004_F.py,F,0,0
+Pysa,Pysa,15,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_003_T.py && !array_no_solver_004_F.py,array_no_solver_003_T.py,T,1,0
+Pysa,Pysa,16,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),list_no_solver_001_T.py && !list_no_solver_002_F.py,list_no_solver_002_F.py,F,1,1
+Pysa,Pysa,16,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),list_no_solver_001_T.py && !list_no_solver_002_F.py,list_no_solver_001_T.py,T,1,1
+Pysa,Pysa,17,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),list_no_solver_003_T.py && !list_no_solver_004_F.py,list_no_solver_004_F.py,F,1,0
+Pysa,Pysa,17,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),list_no_solver_003_T.py && !list_no_solver_004_F.py,list_no_solver_003_T.py,T,0,0
+Pysa,Pysa,18,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_001_T.py && !map_field_sensitive_002_F.py && !map_field_sensitive_003_F.py,map_field_sensitive_002_F.py,F,1,0
+Pysa,Pysa,18,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_001_T.py && !map_field_sensitive_002_F.py && !map_field_sensitive_003_F.py,map_field_sensitive_003_F.py,F,0,0
+Pysa,Pysa,18,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_001_T.py && !map_field_sensitive_002_F.py && !map_field_sensitive_003_F.py,map_field_sensitive_001_T.py,T,1,0
+Pysa,Pysa,19,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_004_T.py && !map_field_sensitive_005_F.py,map_field_sensitive_005_F.py,F,1,1
+Pysa,Pysa,19,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_004_T.py && !map_field_sensitive_005_F.py,map_field_sensitive_004_T.py,T,1,1
+Pysa,Pysa,20,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_006_T.py && !map_field_sensitive_007_F.py,map_field_sensitive_007_F.py,F,1,1
+Pysa,Pysa,20,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_006_T.py && !map_field_sensitive_007_F.py,map_field_sensitive_006_T.py,T,1,1
+Pysa,Pysa,21,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_008_T.py && !map_field_sensitive_009_F.py,map_field_sensitive_009_F.py,F,1,1
+Pysa,Pysa,21,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_008_T.py && !map_field_sensitive_009_F.py,map_field_sensitive_008_T.py,T,1,1
+Pysa,Pysa,22,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_010_T.py && !map_field_sensitive_011_F.py,map_field_sensitive_011_F.py,F,1,1
+Pysa,Pysa,22,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_010_T.py && !map_field_sensitive_011_F.py,map_field_sensitive_010_T.py,T,1,1
+Pysa,Pysa,23,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_012_T.py && !map_field_sensitive_013_F.py,map_field_sensitive_013_F.py,F,1,1
+Pysa,Pysa,23,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_012_T.py && !map_field_sensitive_013_F.py,map_field_sensitive_012_T.py,T,1,1
+Pysa,Pysa,24,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_014_T.py && !map_field_sensitive_015_F.py,map_field_sensitive_015_F.py,F,1,1
+Pysa,Pysa,24,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_014_T.py && !map_field_sensitive_015_F.py,map_field_sensitive_014_T.py,T,1,1
+Pysa,Pysa,25,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),rest_parameter_no_solver_001_T.py && !rest_parameter_no_solver_002_F.py,rest_parameter_no_solver_002_F.py,F,1,1
+Pysa,Pysa,25,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),rest_parameter_no_solver_001_T.py && !rest_parameter_no_solver_002_F.py,rest_parameter_no_solver_001_T.py,T,1,1
+Pysa,Pysa,26,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_001_T.py && !spread_operator_no_solver_002_F.py,spread_operator_no_solver_002_F.py,F,1,0
+Pysa,Pysa,26,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_001_T.py && !spread_operator_no_solver_002_F.py,spread_operator_no_solver_001_T.py,T,0,0
+Pysa,Pysa,27,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_003_T.py && !spread_operator_no_solver_004_F.py,spread_operator_no_solver_004_F.py,F,1,0
+Pysa,Pysa,27,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_003_T.py && !spread_operator_no_solver_004_F.py,spread_operator_no_solver_003_T.py,T,0,0
+Pysa,Pysa,28,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,array_solver_001_T.py && !array_solver_002_F.py,array_solver_002_F.py,F,0,0
+Pysa,Pysa,28,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,array_solver_001_T.py && !array_solver_002_F.py,array_solver_001_T.py,T,1,0
+Pysa,Pysa,29,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,array_solver_003_T.py && !array_solver_004_F.py,array_solver_004_F.py,F,0,0
+Pysa,Pysa,29,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,array_solver_003_T.py && !array_solver_004_F.py,array_solver_003_T.py,T,1,0
+Pysa,Pysa,30,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,list_solver_001_T.py && !list_solver_002_F.py,list_solver_002_F.py,F,0,0
+Pysa,Pysa,30,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,list_solver_001_T.py && !list_solver_002_F.py,list_solver_001_T.py,T,1,0
+Pysa,Pysa,31,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,list_solver_003_T.py && !list_solver_004_F.py,list_solver_004_F.py,F,0,0
+Pysa,Pysa,31,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,list_solver_003_T.py && !list_solver_004_F.py,list_solver_003_T.py,T,1,0
+Pysa,Pysa,32,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,map_solver_001_T.py && !map_solver_002_F.py,map_solver_002_F.py,F,0,0
+Pysa,Pysa,32,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,map_solver_001_T.py && !map_solver_002_F.py,map_solver_001_T.py,T,1,0
+Pysa,Pysa,33,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,map_solver_003_T.py && !map_solver_004_F.py,map_solver_004_F.py,F,0,0
+Pysa,Pysa,33,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,map_solver_003_T.py && !map_solver_004_F.py,map_solver_003_T.py,T,1,0
+Pysa,Pysa,34,准确度->对象敏感与域敏感分析->区分不同类对象,constructor_object_sensitive_001_T.py && !constructor_object_sensitive_002_F.py,constructor_object_sensitive_002_F.py,F,1,0
+Pysa,Pysa,34,准确度->对象敏感与域敏感分析->区分不同类对象,constructor_object_sensitive_001_T.py && !constructor_object_sensitive_002_F.py,constructor_object_sensitive_001_T.py,T,0,0
+Pysa,Pysa,35,准确度->对象敏感与域敏感分析->区分不同类对象,constructor_object_sensitive_003_T.py && !constructor_object_sensitive_004_F.py,constructor_object_sensitive_004_F.py,F,1,0
+Pysa,Pysa,35,准确度->对象敏感与域敏感分析->区分不同类对象,constructor_object_sensitive_003_T.py && !constructor_object_sensitive_004_F.py,constructor_object_sensitive_003_T.py,T,0,0
+Pysa,Pysa,36,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_001_T.py && !constructor_field_002_F.py,constructor_field_002_F.py,F,1,0
+Pysa,Pysa,36,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_001_T.py && !constructor_field_002_F.py,constructor_field_001_T.py,T,0,0
+Pysa,Pysa,37,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_003_T.py && !constructor_field_004_F.py,constructor_field_004_F.py,F,0,0
+Pysa,Pysa,37,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_003_T.py && !constructor_field_004_F.py,constructor_field_003_T.py,T,1,0
+Pysa,Pysa,38,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_005_T.py && !constructor_field_006_F.py,constructor_field_006_F.py,F,1,1
+Pysa,Pysa,38,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_005_T.py && !constructor_field_006_F.py,constructor_field_005_T.py,T,1,1
+Pysa,Pysa,39,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_001_T.py && !field_len_002_F.py,field_len_002_F.py,F,0,0
+Pysa,Pysa,39,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_001_T.py && !field_len_002_F.py,field_len_001_T.py,T,1,0
+Pysa,Pysa,40,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_003_T.py && !field_len_004_F.py,field_len_004_F.py,F,0,0
+Pysa,Pysa,40,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_003_T.py && !field_len_004_F.py,field_len_003_T.py,T,1,0
+Pysa,Pysa,41,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_005_T.py && !field_len_006_F.py,field_len_006_F.py,F,0,0
+Pysa,Pysa,41,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_005_T.py && !field_len_006_F.py,field_len_005_T.py,T,1,0
+Pysa,Pysa,42,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,inheritance_001_T.py && !inheritance_002_F.py,inheritance_002_F.py,F,1,1
+Pysa,Pysa,42,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,inheritance_001_T.py && !inheritance_002_F.py,inheritance_001_T.py,T,1,1
+Pysa,Pysa,43,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,list_mc_001_T.py && !list_mc_002_F.py,list_mc_002_F.py,F,1,1
+Pysa,Pysa,43,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,list_mc_001_T.py && !list_mc_002_F.py,list_mc_001_T.py,T,1,1
+Pysa,Pysa,44,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,list_mc_003_T.py && !list_mc_004_F.py,list_mc_004_F.py,F,1,1
+Pysa,Pysa,44,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,list_mc_003_T.py && !list_mc_004_F.py,list_mc_003_T.py,T,1,1
+Pysa,Pysa,45,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,list_mc_005_T.py && !list_mc_006_F.py,list_mc_006_F.py,F,1,0
+Pysa,Pysa,45,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,list_mc_005_T.py && !list_mc_006_F.py,list_mc_005_T.py,T,0,0
+Pysa,Pysa,46,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,map_mc_001_T.py && !map_mc_002_F.py,map_mc_002_F.py,F,1,1
+Pysa,Pysa,46,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,map_mc_001_T.py && !map_mc_002_F.py,map_mc_001_T.py,T,1,1
+Pysa,Pysa,47,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,map_mc_003_T.py && !map_mc_004_F.py,map_mc_004_F.py,F,1,0
+Pysa,Pysa,47,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,map_mc_003_T.py && !map_mc_004_F.py,map_mc_003_T.py,T,0,0
+Pysa,Pysa,48,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_001_T.py && !array_object_sensitive_002_F.py,array_object_sensitive_002_F.py,F,1,1
+Pysa,Pysa,48,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_001_T.py && !array_object_sensitive_002_F.py,array_object_sensitive_001_T.py,T,1,1
+Pysa,Pysa,49,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_003_T.py && !array_object_sensitive_004_F.py,array_object_sensitive_004_F.py,F,1,0
+Pysa,Pysa,49,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_003_T.py && !array_object_sensitive_004_F.py,array_object_sensitive_003_T.py,T,0,0
+Pysa,Pysa,50,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_001_T.py && !list_object_sensitive_002_F.py,list_object_sensitive_002_F.py,F,1,0
+Pysa,Pysa,50,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_001_T.py && !list_object_sensitive_002_F.py,list_object_sensitive_001_T.py,T,0,0
+Pysa,Pysa,51,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_003_T.py && !list_object_sensitive_004_F.py,list_object_sensitive_004_F.py,F,1,0
+Pysa,Pysa,51,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_003_T.py && !list_object_sensitive_004_F.py,list_object_sensitive_003_T.py,T,0,0
+Pysa,Pysa,52,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_005_T.py && !list_object_sensitive_006_F.py,list_object_sensitive_006_F.py,F,1,0
+Pysa,Pysa,52,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_005_T.py && !list_object_sensitive_006_F.py,list_object_sensitive_005_T.py,T,0,0
+Pysa,Pysa,53,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_007_T.py && !list_object_sensitive_008_F.py,list_object_sensitive_008_F.py,F,1,0
+Pysa,Pysa,53,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,list_object_sensitive_007_T.py && !list_object_sensitive_008_F.py,list_object_sensitive_007_T.py,T,0,0
+Pysa,Pysa,54,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_001_T.py && !map_object_sensitive_002_F.py,map_object_sensitive_002_F.py,F,1,0
+Pysa,Pysa,54,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_001_T.py && !map_object_sensitive_002_F.py,map_object_sensitive_001_T.py,T,0,0
+Pysa,Pysa,55,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_003_T.py && !map_object_sensitive_004_F.py,map_object_sensitive_004_F.py,F,1,0
+Pysa,Pysa,55,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_003_T.py && !map_object_sensitive_004_F.py,map_object_sensitive_003_T.py,T,0,0
+Pysa,Pysa,56,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_001_T.py && !set_object_sensitive_002_F.py,set_object_sensitive_002_F.py,F,1,1
+Pysa,Pysa,56,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_001_T.py && !set_object_sensitive_002_F.py,set_object_sensitive_001_T.py,T,1,1
+Pysa,Pysa,57,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_003_T.py && !set_object_sensitive_004_F.py,set_object_sensitive_004_F.py,F,1,0
+Pysa,Pysa,57,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_003_T.py && !set_object_sensitive_004_F.py,set_object_sensitive_003_T.py,T,0,0
+Pysa,Pysa,58,准确度->流敏感分析->常规顺序执行语句,assign_expression_stmt_001_T.py && !assign_expression_stmt_002_F.py,assign_expression_stmt_002_F.py,F,1,1
+Pysa,Pysa,58,准确度->流敏感分析->常规顺序执行语句,assign_expression_stmt_001_T.py && !assign_expression_stmt_002_F.py,assign_expression_stmt_001_T.py,T,1,1
+Pysa,Pysa,59,准确度->流敏感分析->异步执行,asynchronous_chain_001_T.py && !asynchronous_chain_002_F.py,asynchronous_chain_002_F.py,F,1,1
+Pysa,Pysa,59,准确度->流敏感分析->异步执行,asynchronous_chain_001_T.py && !asynchronous_chain_002_F.py,asynchronous_chain_001_T.py,T,1,1
+Pysa,Pysa,60,准确度->流敏感分析->异步执行,asyncio_await_001_T.py && !asyncio_await_002_F.py,asyncio_await_002_F.py,F,1,1
+Pysa,Pysa,60,准确度->流敏感分析->异步执行,asyncio_await_001_T.py && !asyncio_await_002_F.py,asyncio_await_001_T.py,T,1,1
+Pysa,Pysa,61,准确度->流敏感分析->循环顺序执行语句,for_enumerate_001_T.py && !for_enumerate_002_F.py,for_enumerate_002_F.py,F,1,1
+Pysa,Pysa,61,准确度->流敏感分析->循环顺序执行语句,for_enumerate_001_T.py && !for_enumerate_002_F.py,for_enumerate_001_T.py,T,1,1
+Pysa,Pysa,62,准确度->流敏感分析->循环顺序执行语句,for_zip_001_T.py && !for_zip_002_F.py,for_zip_002_F.py,F,1,1
+Pysa,Pysa,62,准确度->流敏感分析->循环顺序执行语句,for_zip_001_T.py && !for_zip_002_F.py,for_zip_001_T.py,T,1,1
+Pysa,Pysa,63,准确度->路径敏感分析->异常抛出和捕获,exception_throw_001_T.py && !exception_throw_002_F.py && exception_throw_003_T.py,exception_throw_002_F.py,F,1,0
+Pysa,Pysa,63,准确度->路径敏感分析->异常抛出和捕获,exception_throw_001_T.py && !exception_throw_002_F.py && exception_throw_003_T.py,exception_throw_001_T.py,T,1,0
+Pysa,Pysa,63,准确度->路径敏感分析->异常抛出和捕获,exception_throw_001_T.py && !exception_throw_002_F.py && exception_throw_003_T.py,exception_throw_003_T.py,T,0,0
+Pysa,Pysa,66,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,!conditional_match_no_solver_003_F.py && conditional_match_no_solver_004_T.py,conditional_match_no_solver_003_F.py,F,0,0
+Pysa,Pysa,66,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,!conditional_match_no_solver_003_F.py && conditional_match_no_solver_004_T.py,conditional_match_no_solver_004_T.py,T,1,0
+Pysa,Pysa,67,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,conditional_if_no_solver_003_T.py && !conditional_if_no_solver_004_F.py,conditional_if_no_solver_004_F.py,F,0,0
+Pysa,Pysa,67,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,conditional_if_no_solver_003_T.py && !conditional_if_no_solver_004_F.py,conditional_if_no_solver_003_T.py,T,1,0
+Pysa,Pysa,68,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!conditional_match_solver_001_F.py && conditional_match_solver_002_T.py,conditional_match_solver_001_F.py,F,0,0
+Pysa,Pysa,68,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!conditional_match_solver_001_F.py && conditional_match_solver_002_T.py,conditional_match_solver_002_T.py,T,1,0
+Pysa,Pysa,69,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!while_body_solver_001_F.py && while_body_solver_002_T.py,while_body_solver_001_F.py,F,1,1
+Pysa,Pysa,69,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!while_body_solver_001_F.py && while_body_solver_002_T.py,while_body_solver_002_T.py,T,1,1
+Pysa,Pysa,70,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,conditional_if_solver_001_T.py && !conditional_if_solver_002_F.py,conditional_if_solver_002_F.py,F,0,0
+Pysa,Pysa,70,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,conditional_if_solver_001_T.py && !conditional_if_solver_002_F.py,conditional_if_solver_001_T.py,T,1,0
+Pysa,Pysa,71,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,for_body_solver_001_T.py && !for_body_solver_002_F.py,for_body_solver_002_F.py,F,0,0
+Pysa,Pysa,71,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,for_body_solver_001_T.py && !for_body_solver_002_F.py,for_body_solver_001_T.py,T,1,0
+Pysa,Pysa,72,准确度->路径敏感分析->跳转语句,!break_001_F.py && break_002_T.py,break_001_F.py,F,1,1
+Pysa,Pysa,72,准确度->路径敏感分析->跳转语句,!break_001_F.py && break_002_T.py,break_002_T.py,T,1,1
+Pysa,Pysa,73,准确度->路径敏感分析->跳转语句,break_003_T.py && !break_004_F.py,break_004_F.py,F,1,1
+Pysa,Pysa,73,准确度->路径敏感分析->跳转语句,break_003_T.py && !break_004_F.py,break_003_T.py,T,1,1
+Pysa,Pysa,74,准确度->路径敏感分析->跳转语句,continue_001_T.py && !continue_002_F.py,continue_002_F.py,F,1,1
+Pysa,Pysa,74,准确度->路径敏感分析->跳转语句,continue_001_T.py && !continue_002_F.py,continue_001_T.py,T,1,1
+Pysa,Pysa,75,准确度->路径敏感分析->跳转语句,return_001_T.py && !return_002_F.py,return_002_F.py,F,0,0
+Pysa,Pysa,75,准确度->路径敏感分析->跳转语句,return_001_T.py && !return_002_F.py,return_001_T.py,T,1,0
+Pysa,Pysa,76,完整度->其他->ellipsis,ellipsis_001_T.py && !ellipsis_002_F.py,ellipsis_002_F.py,F,1,0
+Pysa,Pysa,76,完整度->其他->ellipsis,ellipsis_001_T.py && !ellipsis_002_F.py,ellipsis_001_T.py,T,0,0
+Pysa,Pysa,77,完整度->其他->ellipsis,ellipsis_003_T.py && ellipsis_004_F.py,ellipsis_004_F.py,F,1,0
+Pysa,Pysa,77,完整度->其他->ellipsis,ellipsis_003_T.py && ellipsis_004_F.py,ellipsis_003_T.py,T,1,0
+Pysa,Pysa,78,完整度->其他->忽略类型检查,typeignore_001_T.py && !typeignore_002_F.py,typeignore_002_F.py,F,1,1
+Pysa,Pysa,78,完整度->其他->忽略类型检查,typeignore_001_T.py && !typeignore_002_F.py,typeignore_001_T.py,T,1,1
+Pysa,Pysa,79,完整度->其他->资源管理,file_rw_001_T.py && !file_rw_002_F.py,file_rw_002_F.py,F,1,0
+Pysa,Pysa,79,完整度->其他->资源管理,file_rw_001_T.py && !file_rw_002_F.py,file_rw_001_T.py,T,0,0
+Pysa,Pysa,80,完整度->动态特性跟踪完整度->反射调用,!dynamic_call_reflect_001_F.py && dynamic_call_reflect_002_T.py,dynamic_call_reflect_001_F.py,F,1,1
+Pysa,Pysa,80,完整度->动态特性跟踪完整度->反射调用,!dynamic_call_reflect_001_F.py && dynamic_call_reflect_002_T.py,dynamic_call_reflect_002_T.py,T,1,1
+Pysa,Pysa,81,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_003_T.py && !dynamic_call_reflect_004_F.py,dynamic_call_reflect_004_F.py,F,0,0
+Pysa,Pysa,81,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_003_T.py && !dynamic_call_reflect_004_F.py,dynamic_call_reflect_003_T.py,T,0,0
+Pysa,Pysa,82,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_005_T.py && !dynamic_call_reflect_006_F.py,dynamic_call_reflect_006_F.py,F,0,0
+Pysa,Pysa,82,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_005_T.py && !dynamic_call_reflect_006_F.py,dynamic_call_reflect_005_T.py,T,0,0
+Pysa,Pysa,83,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_001_F.py && anonymous_function_002_T.py,anonymous_function_001_F.py,F,1,0
+Pysa,Pysa,83,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_001_F.py && anonymous_function_002_T.py,anonymous_function_002_T.py,T,0,0
+Pysa,Pysa,84,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_003_F.py && anonymous_function_004_T.py,anonymous_function_003_F.py,F,1,1
+Pysa,Pysa,84,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_003_F.py && anonymous_function_004_T.py,anonymous_function_004_T.py,T,1,1
+Pysa,Pysa,85,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_005_F.py && anonymous_function_006_T.py,anonymous_function_005_F.py,F,1,1
+Pysa,Pysa,85,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_005_F.py && anonymous_function_006_T.py,anonymous_function_006_T.py,T,1,1
+Pysa,Pysa,86,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_007_F.py && anonymous_function_008_T.py,anonymous_function_007_F.py,F,1,0
+Pysa,Pysa,86,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_007_F.py && anonymous_function_008_T.py,anonymous_function_008_T.py,T,0,0
+Pysa,Pysa,87,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_keyword_taint_001_T.py && argument_passing_keyword_taint_002_F.py,argument_passing_keyword_taint_002_F.py,F,1,0
+Pysa,Pysa,87,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_keyword_taint_001_T.py && argument_passing_keyword_taint_002_F.py,argument_passing_keyword_taint_001_T.py,T,1,0
+Pysa,Pysa,88,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_001_F.py && argument_passing_normal_value_002_T.py,argument_passing_normal_value_001_F.py,F,1,1
+Pysa,Pysa,88,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_001_F.py && argument_passing_normal_value_002_T.py,argument_passing_normal_value_002_T.py,T,1,1
+Pysa,Pysa,89,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_001_F.py && argument_passing_reference_002_T.py,argument_passing_reference_001_F.py,F,1,0
+Pysa,Pysa,89,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_001_F.py && argument_passing_reference_002_T.py,argument_passing_reference_002_T.py,T,0,0
+Pysa,Pysa,90,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_003_F.py && argument_passing_reference_004_T.py,argument_passing_reference_003_F.py,F,1,0
+Pysa,Pysa,90,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_003_F.py && argument_passing_reference_004_T.py,argument_passing_reference_004_T.py,T,0,0
+Pysa,Pysa,91,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_005_F.py && argument_passing_reference_006_T.py,argument_passing_reference_005_F.py,F,0,0
+Pysa,Pysa,91,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_005_F.py && argument_passing_reference_006_T.py,argument_passing_reference_006_T.py,T,0,0
+Pysa,Pysa,92,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_normal_value_003_T.py && !argument_passing_normal_value_004_F.py,argument_passing_normal_value_004_F.py,F,1,1
+Pysa,Pysa,92,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_normal_value_003_T.py && !argument_passing_normal_value_004_F.py,argument_passing_normal_value_003_T.py,T,1,1
+Pysa,Pysa,93,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_001_T.py && !argument_passing_various_types_002_F.py,argument_passing_various_types_002_F.py,F,1,1
+Pysa,Pysa,93,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_001_T.py && !argument_passing_various_types_002_F.py,argument_passing_various_types_001_T.py,T,1,1
+Pysa,Pysa,94,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_003_T.py && !argument_passing_various_types_004_F.py,argument_passing_various_types_004_F.py,F,1,1
+Pysa,Pysa,94,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_003_T.py && !argument_passing_various_types_004_F.py,argument_passing_various_types_003_T.py,T,1,1
+Pysa,Pysa,95,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_005_T.py && !argument_passing_various_types_006_F.py,argument_passing_various_types_006_F.py,F,1,1
+Pysa,Pysa,95,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_005_T.py && !argument_passing_various_types_006_F.py,argument_passing_various_types_005_T.py,T,1,1
+Pysa,Pysa,96,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_007_T.py && !argument_passing_various_types_008_F.py,argument_passing_various_types_008_F.py,F,1,1
+Pysa,Pysa,96,完整度->单应用跟踪完整度->函数和方法调用->参数传递,argument_passing_various_types_007_T.py && !argument_passing_various_types_008_F.py,argument_passing_various_types_007_T.py,T,1,1
+Pysa,Pysa,97,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,datetime_001_T.py && !datetime_002_F.py,datetime_002_F.py,F,1,1
+Pysa,Pysa,97,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,datetime_001_T.py && !datetime_002_F.py,datetime_001_T.py,T,1,1
+Pysa,Pysa,98,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,json_001_T.py && !json_002_F.py,json_002_F.py,F,1,1
+Pysa,Pysa,98,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,json_001_T.py && !json_002_F.py,json_001_T.py,T,1,1
+Pysa,Pysa,99,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,math_001_T.py && !math_002_F.py,math_002_F.py,F,1,1
+Pysa,Pysa,99,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,math_001_T.py && !math_002_F.py,math_001_T.py,T,1,1
+Pysa,Pysa,100,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,os_001_T.py && !os_002_F.py,os_002_F.py,F,1,1
+Pysa,Pysa,100,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,os_001_T.py && !os_002_F.py,os_001_T.py,T,1,1
+Pysa,Pysa,101,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,re_001_T.py && !re_002_F.py,re_002_F.py,F,1,1
+Pysa,Pysa,101,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,re_001_T.py && !re_002_F.py,re_001_T.py,T,1,1
+Pysa,Pysa,102,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,string_001_T.py && !string_002_F.py,string_002_F.py,F,1,1
+Pysa,Pysa,102,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,string_001_T.py && !string_002_F.py,string_001_T.py,T,1,1
+Pysa,Pysa,103,完整度->单应用跟踪完整度->函数和方法调用->方法重写,chained_override_001_T.py && !chained_override_002_F.py,chained_override_002_F.py,F,1,0
+Pysa,Pysa,103,完整度->单应用跟踪完整度->函数和方法调用->方法重写,chained_override_001_T.py && !chained_override_002_F.py,chained_override_001_T.py,T,0,0
+Pysa,Pysa,104,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_001_T.py && !constructor_extends_002_F.py,constructor_extends_002_F.py,F,1,1
+Pysa,Pysa,104,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_001_T.py && !constructor_extends_002_F.py,constructor_extends_001_T.py,T,1,1
+Pysa,Pysa,105,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_003_T.py && !constructor_extends_004_F.py,constructor_extends_004_F.py,F,1,0
+Pysa,Pysa,105,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_003_T.py && !constructor_extends_004_F.py,constructor_extends_003_T.py,T,0,0
+Pysa,Pysa,106,完整度->单应用跟踪完整度->函数和方法调用->方法重写,polymorphism_override_001_T.py && !polymorphism_override_002_F.py,polymorphism_override_002_F.py,F,1,0
+Pysa,Pysa,106,完整度->单应用跟踪完整度->函数和方法调用->方法重写,polymorphism_override_001_T.py && !polymorphism_override_002_F.py,polymorphism_override_001_T.py,T,0,0
+Pysa,Pysa,107,完整度->单应用跟踪完整度->函数和方法调用->方法重写,static_method_override_001_T.py && !static_method_override_002_F.py,static_method_override_002_F.py,F,1,0
+Pysa,Pysa,107,完整度->单应用跟踪完整度->函数和方法调用->方法重写,static_method_override_001_T.py && !static_method_override_002_F.py,static_method_override_001_T.py,T,0,0
+Pysa,Pysa,108,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_001_F.py && generator_function_002_T.py,generator_function_001_F.py,F,1,1
+Pysa,Pysa,108,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_001_F.py && generator_function_002_T.py,generator_function_002_T.py,T,1,1
+Pysa,Pysa,109,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_003_F.py && generator_function_004_T.py,generator_function_003_F.py,F,1,1
+Pysa,Pysa,109,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_003_F.py && generator_function_004_T.py,generator_function_004_T.py,T,1,1
+Pysa,Pysa,110,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,generator_function_005_T.py && !generator_function_006_F.py,generator_function_006_F.py,F,1,1
+Pysa,Pysa,110,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,generator_function_005_T.py && !generator_function_006_F.py,generator_function_005_T.py,T,1,1
+Pysa,Pysa,111,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,generator_function_007_T.py && !generator_function_008_F.py,generator_function_008_F.py,F,1,1
+Pysa,Pysa,111,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,generator_function_007_T.py && !generator_function_008_F.py,generator_function_007_T.py,T,1,1
+Pysa,Pysa,112,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,yieldFrom_001_T.py && !yieldFrom_002_F.py,yieldFrom_002_F.py,F,1,1
+Pysa,Pysa,112,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,yieldFrom_001_T.py && !yieldFrom_002_F.py,yieldFrom_001_T.py,T,1,1
+Pysa,Pysa,113,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,yieldFrom_003_T.py && !yieldFrom_004_F.py,yieldFrom_004_F.py,F,1,1
+Pysa,Pysa,113,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,yieldFrom_003_T.py && !yieldFrom_004_F.py,yieldFrom_003_T.py,T,1,1
+Pysa,Pysa,114,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,abstractmethod_decorator_001_T.py && !abstractmethod_decorator_002_F.py,abstractmethod_decorator_002_F.py,F,1,1
+Pysa,Pysa,114,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,abstractmethod_decorator_001_T.py && !abstractmethod_decorator_002_F.py,abstractmethod_decorator_001_T.py,T,1,1
+Pysa,Pysa,115,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,classmethod_decorator_001_T.py && !classmethod_decorator_002_F.py,classmethod_decorator_002_F.py,F,1,1
+Pysa,Pysa,115,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,classmethod_decorator_001_T.py && !classmethod_decorator_002_F.py,classmethod_decorator_001_T.py,T,1,1
+Pysa,Pysa,116,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,dataclass_decorator_001_T.py && !dataclass_decorator_002_F.py,dataclass_decorator_002_F.py,F,1,1
+Pysa,Pysa,116,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,dataclass_decorator_001_T.py && !dataclass_decorator_002_F.py,dataclass_decorator_001_T.py,T,1,1
+Pysa,Pysa,117,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,property_decorator_001_T.py && !property_decorator_002_F.py,property_decorator_002_F.py,F,1,0
+Pysa,Pysa,117,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,property_decorator_001_T.py && !property_decorator_002_F.py,property_decorator_001_T.py,T,0,0
+Pysa,Pysa,118,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,staticmethod_decorator_001_T.py && !staticmethod_decorator_002_F.py,staticmethod_decorator_002_F.py,F,1,1
+Pysa,Pysa,118,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,staticmethod_decorator_001_T.py && !staticmethod_decorator_002_F.py,staticmethod_decorator_001_T.py,T,1,1
+Pysa,Pysa,119,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,!return_normal_value_passing_001_F.py && return_normal_value_passing_002_T.py,return_normal_value_passing_001_F.py,F,1,1
+Pysa,Pysa,119,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,!return_normal_value_passing_001_F.py && return_normal_value_passing_002_T.py,return_normal_value_passing_002_T.py,T,1,1
+Pysa,Pysa,120,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,!return_normal_value_passing_003_F.py && return_normal_value_passing_004_T.py,return_normal_value_passing_003_F.py,F,1,1
+Pysa,Pysa,120,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,!return_normal_value_passing_003_F.py && return_normal_value_passing_004_T.py,return_normal_value_passing_004_T.py,T,1,1
+Pysa,Pysa,121,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,return_normal_value_passing_005_T.py && !return_normal_value_passing_006_F.py,return_normal_value_passing_006_F.py,F,1,1
+Pysa,Pysa,121,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,return_normal_value_passing_005_T.py && !return_normal_value_passing_006_F.py,return_normal_value_passing_005_T.py,T,1,1
+Pysa,Pysa,122,完整度->单应用跟踪完整度->函数和方法调用->链式调用,!chained_call_001_F.py && chained_call_002_T.py,chained_call_001_F.py,F,1,0
+Pysa,Pysa,122,完整度->单应用跟踪完整度->函数和方法调用->链式调用,!chained_call_001_F.py && chained_call_002_T.py,chained_call_002_T.py,T,0,0
+Pysa,Pysa,123,完整度->单应用跟踪完整度->函数和方法调用->链式调用,chained_call_003_T.py && !chained_call_004_F.py,chained_call_004_F.py,F,1,0
+Pysa,Pysa,123,完整度->单应用跟踪完整度->函数和方法调用->链式调用,chained_call_003_T.py && !chained_call_004_F.py,chained_call_003_T.py,T,0,0
+Pysa,Pysa,124,完整度->单应用跟踪完整度->函数和方法调用->静态方法,higher_order_001_T.py && !higher_order_002_F.py,higher_order_002_F.py,F,0,0
+Pysa,Pysa,124,完整度->单应用跟踪完整度->函数和方法调用->静态方法,higher_order_001_T.py && !higher_order_002_F.py,higher_order_001_T.py,T,1,0
+Pysa,Pysa,125,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_access_001_T.py && !static_access_002_F.py,static_access_002_F.py,F,1,0
+Pysa,Pysa,125,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_access_001_T.py && !static_access_002_F.py,static_access_001_T.py,T,0,0
+Pysa,Pysa,126,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_001_F.py && higher_order_function_002_T.py,higher_order_function_001_F.py,F,1,0
+Pysa,Pysa,126,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_001_F.py && higher_order_function_002_T.py,higher_order_function_002_T.py,T,0,0
+Pysa,Pysa,127,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_003_F.py && higher_order_function_004_T.py,higher_order_function_003_F.py,F,1,1
+Pysa,Pysa,127,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_003_F.py && higher_order_function_004_T.py,higher_order_function_004_T.py,T,1,1
+Pysa,Pysa,128,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_005_F.py && higher_order_function_006_T.py,higher_order_function_005_F.py,F,1,1
+Pysa,Pysa,128,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_005_F.py && higher_order_function_006_T.py,higher_order_function_006_T.py,T,1,1
+Pysa,Pysa,129,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_007_F.py && higher_order_function_008_T.py,higher_order_function_007_F.py,F,1,1
+Pysa,Pysa,129,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_007_F.py && higher_order_function_008_T.py,higher_order_function_008_T.py,T,1,1
+Pysa,Pysa,130,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_009_F.py && higher_order_function_010_T.py,higher_order_function_009_F.py,F,0,0
+Pysa,Pysa,130,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_009_F.py && higher_order_function_010_T.py,higher_order_function_010_T.py,T,1,0
+Pysa,Pysa,131,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_011_F.py && higher_order_function_012_T.py,higher_order_function_011_F.py,F,1,1
+Pysa,Pysa,131,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_011_F.py && higher_order_function_012_T.py,higher_order_function_012_T.py,T,1,1
+Pysa,Pysa,132,完整度->单应用跟踪完整度->别名,alias_001_T.py && !alias_002_F.py,alias_002_F.py,F,0,0
+Pysa,Pysa,132,完整度->单应用跟踪完整度->别名,alias_001_T.py && !alias_002_F.py,alias_001_T.py,T,0,0
+Pysa,Pysa,133,完整度->单应用跟踪完整度->别名,alias_003_T.py && !alias_004_F.py,alias_004_F.py,F,0,0
+Pysa,Pysa,133,完整度->单应用跟踪完整度->别名,alias_003_T.py && !alias_004_F.py,alias_003_T.py,T,0,0
+Pysa,Pysa,134,完整度->单应用跟踪完整度->别名,alias_005_T.py && !alias_006_F.py,alias_006_F.py,F,0,0
+Pysa,Pysa,134,完整度->单应用跟踪完整度->别名,alias_005_T.py && !alias_006_F.py,alias_005_T.py,T,0,0
+Pysa,Pysa,135,完整度->单应用跟踪完整度->别名,alias_007_T.py && !alias_008_F.py,alias_008_F.py,F,0,0
+Pysa,Pysa,135,完整度->单应用跟踪完整度->别名,alias_007_T.py && !alias_008_F.py,alias_007_T.py,T,0,0
+Pysa,Pysa,136,完整度->单应用跟踪完整度->别名,alias_009_T.py && !alias_010_F.py,alias_010_F.py,F,1,0
+Pysa,Pysa,136,完整度->单应用跟踪完整度->别名,alias_009_T.py && !alias_010_F.py,alias_009_T.py,T,0,0
+Pysa,Pysa,137,完整度->单应用跟踪完整度->别名,type_alias_001_T.py && !type_alias_002_F.py,type_alias_002_F.py,F,1,1
+Pysa,Pysa,137,完整度->单应用跟踪完整度->别名,type_alias_001_T.py && !type_alias_002_F.py,type_alias_001_T.py,T,1,1
+Pysa,Pysa,138,完整度->单应用跟踪完整度->别名,type_alias_003_T.py && !type_alias_004_F.py,type_alias_004_F.py,F,1,1
+Pysa,Pysa,138,完整度->单应用跟踪完整度->别名,type_alias_003_T.py && !type_alias_004_F.py,type_alias_003_T.py,T,1,1
+Pysa,Pysa,139,完整度->单应用跟踪完整度->变量作用域->private变量,private_variable_001_T.py && !private_variable_002_F.py,private_variable_002_F.py,F,0,0
+Pysa,Pysa,139,完整度->单应用跟踪完整度->变量作用域->private变量,private_variable_001_T.py && !private_variable_002_F.py,private_variable_001_T.py,T,1,0
+Pysa,Pysa,140,完整度->单应用跟踪完整度->变量作用域->全局变量,global_001_T.py && !global_002_F.py,global_002_F.py,F,1,1
+Pysa,Pysa,140,完整度->单应用跟踪完整度->变量作用域->全局变量,global_001_T.py && !global_002_F.py,global_001_T.py,T,1,1
+Pysa,Pysa,141,完整度->单应用跟踪完整度->变量作用域->全局变量,global_003_T.py && global_004_F.py,global_004_F.py,F,1,0
+Pysa,Pysa,141,完整度->单应用跟踪完整度->变量作用域->全局变量,global_003_T.py && global_004_F.py,global_003_T.py,T,1,0
+Pysa,Pysa,142,完整度->单应用跟踪完整度->变量作用域->变量声明,nonlocal_001_T.py && !nonlocal_002_F.py,nonlocal_002_F.py,F,1,1
+Pysa,Pysa,142,完整度->单应用跟踪完整度->变量作用域->变量声明,nonlocal_001_T.py && !nonlocal_002_F.py,nonlocal_001_T.py,T,1,1
+Pysa,Pysa,143,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_001_T.py && !static_variable_002_F.py,static_variable_002_F.py,F,1,0
+Pysa,Pysa,143,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_001_T.py && !static_variable_002_F.py,static_variable_001_T.py,T,0,0
+Pysa,Pysa,144,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_003_T.py && !static_variable_004_F.py,static_variable_004_F.py,F,1,0
+Pysa,Pysa,144,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_003_T.py && !static_variable_004_F.py,static_variable_003_T.py,T,0,0
+Pysa,Pysa,145,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_001_T.py && !asynchronous_await_002_F.py,asynchronous_await_002_F.py,F,1,1
+Pysa,Pysa,145,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_001_T.py && !asynchronous_await_002_F.py,asynchronous_await_001_T.py,T,1,1
+Pysa,Pysa,146,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_003_T.py && !asynchronous_await_004_F.py,asynchronous_await_004_F.py,F,1,0
+Pysa,Pysa,146,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_003_T.py && !asynchronous_await_004_F.py,asynchronous_await_003_T.py,T,0,0
+Pysa,Pysa,147,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_005_T.py && !asynchronous_await_006_F.py,asynchronous_await_006_F.py,F,1,1
+Pysa,Pysa,147,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_005_T.py && !asynchronous_await_006_F.py,asynchronous_await_005_T.py,T,1,1
+Pysa,Pysa,148,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_007_T.py && !asynchronous_await_008_F.py,asynchronous_await_008_F.py,F,1,0
+Pysa,Pysa,148,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_007_T.py && !asynchronous_await_008_F.py,asynchronous_await_007_T.py,T,0,0
+Pysa,Pysa,149,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_009_T.py && !asynchronous_await_010_F.py,asynchronous_await_010_F.py,F,1,1
+Pysa,Pysa,149,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_await_009_T.py && !asynchronous_await_010_F.py,asynchronous_await_009_T.py,T,1,1
+Pysa,Pysa,150,完整度->单应用跟踪完整度->并发、多线程、异步->延迟执行异步,async_for_001_T.py && !async_for_002_F.py,async_for_002_F.py,F,1,0
+Pysa,Pysa,150,完整度->单应用跟踪完整度->并发、多线程、异步->延迟执行异步,async_for_001_T.py && !async_for_002_F.py,async_for_001_T.py,T,0,0
+Pysa,Pysa,151,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_catch_001_T.py && !exception_catch_002_F.py,exception_catch_002_F.py,F,1,0
+Pysa,Pysa,151,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_catch_001_T.py && !exception_catch_002_F.py,exception_catch_001_T.py,T,0,0
+Pysa,Pysa,152,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_finally_001_T.py && !exception_finally_002_F.py,exception_finally_002_F.py,F,1,0
+Pysa,Pysa,152,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_finally_001_T.py && !exception_finally_002_F.py,exception_finally_001_T.py,T,0,0
+Pysa,Pysa,153,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_001_T.py && !exception_try_002_F.py,exception_try_002_F.py,F,1,0
+Pysa,Pysa,153,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_001_T.py && !exception_try_002_F.py,exception_try_001_T.py,T,0,0
+Pysa,Pysa,154,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_else_001_T.py && !exception_try_else_002_F.py,exception_try_else_002_F.py,F,1,0
+Pysa,Pysa,154,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_else_001_T.py && !exception_try_else_002_F.py,exception_try_else_001_T.py,T,0,0
+Pysa,Pysa,155,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_except_star_001_T.py && !exception_try_except_star_002_F.py,exception_try_except_star_002_F.py,F,1,0
+Pysa,Pysa,155,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_except_star_001_T.py && !exception_try_except_star_002_F.py,exception_try_except_star_001_T.py,T,0,0
+Pysa,Pysa,156,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_001_T.py && !cross_class_002_F.py,cross_class_002_F.py,F,1,1
+Pysa,Pysa,156,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_001_T.py && !cross_class_002_F.py,cross_class_001_T.py,T,1,1
+Pysa,Pysa,157,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_003_T.py && !cross_class_004_F.py,cross_class_004_F.py,F,1,0
+Pysa,Pysa,157,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_003_T.py && !cross_class_004_F.py,cross_class_003_T.py,T,0,0
+Pysa,Pysa,158,完整度->单应用跟踪完整度->接口与类->复杂对象,inheritance_class_001_T.py && !inheritance_class_002_F.py,inheritance_class_002_F.py,F,0,0
+Pysa,Pysa,158,完整度->单应用跟踪完整度->接口与类->复杂对象,inheritance_class_001_T.py && !inheritance_class_002_F.py,inheritance_class_001_T.py,T,1,0
+Pysa,Pysa,159,完整度->单应用跟踪完整度->接口与类->复杂对象,inject_data_new_001_T.py && !inject_data_new_002_F.py,inject_data_new_002_F.py,F,1,1
+Pysa,Pysa,159,完整度->单应用跟踪完整度->接口与类->复杂对象,inject_data_new_001_T.py && !inject_data_new_002_F.py,inject_data_new_001_T.py,T,1,1
+Pysa,Pysa,160,完整度->单应用跟踪完整度->接口与类->复杂对象,inject_data_new_003_T.py && !inject_data_new_004_F.py,inject_data_new_004_F.py,F,1,1
+Pysa,Pysa,160,完整度->单应用跟踪完整度->接口与类->复杂对象,inject_data_new_003_T.py && !inject_data_new_004_F.py,inject_data_new_003_T.py,T,1,1
+Pysa,Pysa,161,完整度->单应用跟踪完整度->接口与类->复杂对象,inject_data_new_005_T.py && !inject_data_new_006_F.py,inject_data_new_006_F.py,F,1,0
+Pysa,Pysa,161,完整度->单应用跟踪完整度->接口与类->复杂对象,inject_data_new_005_T.py && !inject_data_new_006_F.py,inject_data_new_005_T.py,T,0,0
+Pysa,Pysa,162,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_001_T.py && !simple_object_002_F.py,simple_object_002_F.py,F,1,1
+Pysa,Pysa,162,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_001_T.py && !simple_object_002_F.py,simple_object_001_T.py,T,1,1
+Pysa,Pysa,163,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_003_T.py && !simple_object_004_F.py,simple_object_004_F.py,F,1,0
+Pysa,Pysa,163,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_003_T.py && !simple_object_004_F.py,simple_object_003_T.py,T,0,0
+Pysa,Pysa,164,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_005_T.py && !simple_object_006_F.py,simple_object_006_F.py,F,1,1
+Pysa,Pysa,164,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_005_T.py && !simple_object_006_F.py,simple_object_005_T.py,T,1,1
+Pysa,Pysa,165,完整度->单应用跟踪完整度->数据类型和结构->any,type_annotation_any_001_T.py && !type_annotation_any_002_F.py,type_annotation_any_002_F.py,F,1,1
+Pysa,Pysa,165,完整度->单应用跟踪完整度->数据类型和结构->any,type_annotation_any_001_T.py && !type_annotation_any_002_F.py,type_annotation_any_001_T.py,T,1,1
+Pysa,Pysa,166,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_001_T.py && !bytes_002_F.py,bytes_002_F.py,F,1,0
+Pysa,Pysa,166,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_001_T.py && !bytes_002_F.py,bytes_001_T.py,T,0,0
+Pysa,Pysa,167,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_003_T.py && !bytes_004_F.py,bytes_004_F.py,F,1,1
+Pysa,Pysa,167,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_003_T.py && !bytes_004_F.py,bytes_003_T.py,T,1,1
+Pysa,Pysa,168,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_005_T.py && !bytes_006_F.py,bytes_006_F.py,F,1,1
+Pysa,Pysa,168,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_005_T.py && !bytes_006_F.py,bytes_005_T.py,T,1,1
+Pysa,Pysa,169,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_007_T.py && !bytes_008_F.py,bytes_008_F.py,F,1,1
+Pysa,Pysa,169,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_007_T.py && !bytes_008_F.py,bytes_007_T.py,T,1,1
+Pysa,Pysa,170,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_009_T.py && !bytes_010_F.py,bytes_010_F.py,F,1,1
+Pysa,Pysa,170,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_009_T.py && !bytes_010_F.py,bytes_009_T.py,T,1,1
+Pysa,Pysa,171,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_011_T.py && !bytes_012_F.py,bytes_012_F.py,F,1,1
+Pysa,Pysa,171,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_011_T.py && !bytes_012_F.py,bytes_011_T.py,T,1,1
+Pysa,Pysa,172,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_013_T.py && !bytes_014_F.py,bytes_014_F.py,F,1,1
+Pysa,Pysa,172,完整度->单应用跟踪完整度->数据类型和结构->不可变字节序列,bytes_013_T.py && !bytes_014_F.py,bytes_013_T.py,T,1,1
+Pysa,Pysa,173,完整度->单应用跟踪完整度->数据类型和结构->元组,tuple_001_T.py && !tuple_002_F.py,tuple_002_F.py,F,1,0
+Pysa,Pysa,173,完整度->单应用跟踪完整度->数据类型和结构->元组,tuple_001_T.py && !tuple_002_F.py,tuple_001_T.py,T,0,0
+Pysa,Pysa,174,完整度->单应用跟踪完整度->数据类型和结构->元组,tuple_003_T.py && !tuple_004_F.py,tuple_004_F.py,F,1,0
+Pysa,Pysa,174,完整度->单应用跟踪完整度->数据类型和结构->元组,tuple_003_T.py && !tuple_004_F.py,tuple_003_T.py,T,0,0
+Pysa,Pysa,175,完整度->单应用跟踪完整度->数据类型和结构->列表,list_001_T.py && !list_002_F.py,list_002_F.py,F,1,0
+Pysa,Pysa,175,完整度->单应用跟踪完整度->数据类型和结构->列表,list_001_T.py && !list_002_F.py,list_001_T.py,T,0,0
+Pysa,Pysa,176,完整度->单应用跟踪完整度->数据类型和结构->列表,list_003_T.py && !list_004_F.py,list_004_F.py,F,1,0
+Pysa,Pysa,176,完整度->单应用跟踪完整度->数据类型和结构->列表,list_003_T.py && !list_004_F.py,list_003_T.py,T,0,0
+Pysa,Pysa,177,完整度->单应用跟踪完整度->数据类型和结构->列表,list_005_T.py && !list_006_F.py,list_006_F.py,F,1,0
+Pysa,Pysa,177,完整度->单应用跟踪完整度->数据类型和结构->列表,list_005_T.py && !list_006_F.py,list_005_T.py,T,0,0
+Pysa,Pysa,178,完整度->单应用跟踪完整度->数据类型和结构->列表,list_007_T.py && !list_008_F.py,list_008_F.py,F,1,1
+Pysa,Pysa,178,完整度->单应用跟踪完整度->数据类型和结构->列表,list_007_T.py && !list_008_F.py,list_007_T.py,T,1,1
+Pysa,Pysa,179,完整度->单应用跟踪完整度->数据类型和结构->列表,list_009_T.py && !list_010_F.py,list_010_F.py,F,1,1
+Pysa,Pysa,179,完整度->单应用跟踪完整度->数据类型和结构->列表,list_009_T.py && !list_010_F.py,list_009_T.py,T,1,1
+Pysa,Pysa,180,完整度->单应用跟踪完整度->数据类型和结构->可变字节序列,bytearray_001_T.py && !bytearray_002_F.py,bytearray_002_F.py,F,1,1
+Pysa,Pysa,180,完整度->单应用跟踪完整度->数据类型和结构->可变字节序列,bytearray_001_T.py && !bytearray_002_F.py,bytearray_001_T.py,T,1,1
+Pysa,Pysa,181,完整度->单应用跟踪完整度->数据类型和结构->名义类型,type_annotation_new_type_001_T.py && !type_annotation_new_type_002_F.py,type_annotation_new_type_002_F.py,F,1,1
+Pysa,Pysa,181,完整度->单应用跟踪完整度->数据类型和结构->名义类型,type_annotation_new_type_001_T.py && !type_annotation_new_type_002_F.py,type_annotation_new_type_001_T.py,T,1,1
+Pysa,Pysa,182,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,bool_001_T.py && !bool_002_F.py,bool_002_F.py,F,0,0
+Pysa,Pysa,182,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,bool_001_T.py && !bool_002_F.py,bool_001_T.py,T,1,0
+Pysa,Pysa,183,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,complex_001_T.py && !complex_002_F.py,complex_002_F.py,F,1,1
+Pysa,Pysa,183,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,complex_001_T.py && !complex_002_F.py,complex_001_T.py,T,1,1
+Pysa,Pysa,184,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,complex_003_T.py && !complex_004_F.py,complex_004_F.py,F,0,0
+Pysa,Pysa,184,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,complex_003_T.py && !complex_004_F.py,complex_003_T.py,T,1,0
+Pysa,Pysa,185,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,float_001_T.py && !float_002_F.py,float_002_F.py,F,1,1
+Pysa,Pysa,185,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,float_001_T.py && !float_002_F.py,float_001_T.py,T,1,1
+Pysa,Pysa,186,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,int_001_T.py && !int_002_F.py,int_002_F.py,F,1,1
+Pysa,Pysa,186,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,int_001_T.py && !int_002_F.py,int_001_T.py,T,1,1
+Pysa,Pysa,187,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,none_001_T.py && !none_002_F.py,none_002_F.py,F,1,1
+Pysa,Pysa,187,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,none_001_T.py && !none_002_F.py,none_001_T.py,T,1,1
+Pysa,Pysa,188,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,str_001_T.py && !str_002_F.py,str_002_F.py,F,1,1
+Pysa,Pysa,188,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,str_001_T.py && !str_002_F.py,str_001_T.py,T,1,1
+Pysa,Pysa,189,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_bool_001_T.py && !type_annotation_bool_002_F.py,type_annotation_bool_002_F.py,F,1,1
+Pysa,Pysa,189,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_bool_001_T.py && !type_annotation_bool_002_F.py,type_annotation_bool_001_T.py,T,1,1
+Pysa,Pysa,190,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_complex_001_T.py && !type_annotation_complex_002_F.py,type_annotation_complex_002_F.py,F,1,1
+Pysa,Pysa,190,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_complex_001_T.py && !type_annotation_complex_002_F.py,type_annotation_complex_001_T.py,T,1,1
+Pysa,Pysa,191,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_float_001_T.py && !type_annotation_float_002_F.py,type_annotation_float_002_F.py,F,1,1
+Pysa,Pysa,191,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_float_001_T.py && !type_annotation_float_002_F.py,type_annotation_float_001_T.py,T,1,1
+Pysa,Pysa,192,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_int_001_T.py && !type_annotation_int_002_F.py,type_annotation_int_002_F.py,F,1,1
+Pysa,Pysa,192,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_int_001_T.py && !type_annotation_int_002_F.py,type_annotation_int_001_T.py,T,1,1
+Pysa,Pysa,193,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_none_001_T.py && !type_annotation_none_002_F.py,type_annotation_none_002_F.py,F,1,1
+Pysa,Pysa,193,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_none_001_T.py && !type_annotation_none_002_F.py,type_annotation_none_001_T.py,T,1,1
+Pysa,Pysa,194,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_str_001_T.py && !type_annotation_str_002_F.py,type_annotation_str_002_F.py,F,1,1
+Pysa,Pysa,194,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,type_annotation_str_001_T.py && !type_annotation_str_002_F.py,type_annotation_str_001_T.py,T,1,1
+Pysa,Pysa,195,完整度->单应用跟踪完整度->数据类型和结构->字典,map_001_T.py && !map_002_F.py,map_002_F.py,F,1,0
+Pysa,Pysa,195,完整度->单应用跟踪完整度->数据类型和结构->字典,map_001_T.py && !map_002_F.py,map_001_T.py,T,0,0
+Pysa,Pysa,196,完整度->单应用跟踪完整度->数据类型和结构->字典,map_003_T.py && !map_004_F.py,map_004_F.py,F,1,0
+Pysa,Pysa,196,完整度->单应用跟踪完整度->数据类型和结构->字典,map_003_T.py && !map_004_F.py,map_003_T.py,T,0,0
+Pysa,Pysa,197,完整度->单应用跟踪完整度->数据类型和结构->字典,map_005_T.py && !map_006_F.py,map_006_F.py,F,1,0
+Pysa,Pysa,197,完整度->单应用跟踪完整度->数据类型和结构->字典,map_005_T.py && !map_006_F.py,map_005_T.py,T,0,0
+Pysa,Pysa,198,完整度->单应用跟踪完整度->数据类型和结构->字典,map_007_T.py && !map_008_F.py,map_008_F.py,F,1,0
+Pysa,Pysa,198,完整度->单应用跟踪完整度->数据类型和结构->字典,map_007_T.py && !map_008_F.py,map_007_T.py,T,0,0
+Pysa,Pysa,199,完整度->单应用跟踪完整度->数据类型和结构->字典,map_009_T.py && !map_010_F.py,map_010_F.py,F,1,0
+Pysa,Pysa,199,完整度->单应用跟踪完整度->数据类型和结构->字典,map_009_T.py && !map_010_F.py,map_009_T.py,T,0,0
+Pysa,Pysa,200,完整度->单应用跟踪完整度->数据类型和结构->数组,array_001_T.py && !array_002_F.py,array_002_F.py,F,1,1
+Pysa,Pysa,200,完整度->单应用跟踪完整度->数据类型和结构->数组,array_001_T.py && !array_002_F.py,array_001_T.py,T,1,1
+Pysa,Pysa,201,完整度->单应用跟踪完整度->数据类型和结构->数组,array_003_T.py && !array_004_F.py,array_004_F.py,F,1,0
+Pysa,Pysa,201,完整度->单应用跟踪完整度->数据类型和结构->数组,array_003_T.py && !array_004_F.py,array_003_T.py,T,0,0
+Pysa,Pysa,202,完整度->单应用跟踪完整度->数据类型和结构->数组,extslice_001_T.py && !extslice_002_F.py,extslice_002_F.py,F,0,0
+Pysa,Pysa,202,完整度->单应用跟踪完整度->数据类型和结构->数组,extslice_001_T.py && !extslice_002_F.py,extslice_001_T.py,T,1,0
+Pysa,Pysa,203,完整度->单应用跟踪完整度->数据类型和结构->数组,numpy_array_001_T.py && !numpy_array_002_F.py,numpy_array_002_F.py,F,1,1
+Pysa,Pysa,203,完整度->单应用跟踪完整度->数据类型和结构->数组,numpy_array_001_T.py && !numpy_array_002_F.py,numpy_array_001_T.py,T,1,1
+Pysa,Pysa,204,完整度->单应用跟踪完整度->数据类型和结构->自定义类型注解,type_annotation_customize_001_T.py && !type_annotation_customize_002_F.py,type_annotation_customize_002_F.py,F,1,1
+Pysa,Pysa,204,完整度->单应用跟踪完整度->数据类型和结构->自定义类型注解,type_annotation_customize_001_T.py && !type_annotation_customize_002_F.py,type_annotation_customize_001_T.py,T,1,1
+Pysa,Pysa,205,完整度->单应用跟踪完整度->数据类型和结构->集合,set_001_T.py && !set_002_F.py,set_002_F.py,F,1,1
+Pysa,Pysa,205,完整度->单应用跟踪完整度->数据类型和结构->集合,set_001_T.py && !set_002_F.py,set_001_T.py,T,1,1
+Pysa,Pysa,206,完整度->单应用跟踪完整度->数据类型和结构->集合,set_003_T.py && !set_004_F.py,set_004_F.py,F,1,0
+Pysa,Pysa,206,完整度->单应用跟踪完整度->数据类型和结构->集合,set_003_T.py && !set_004_F.py,set_003_T.py,T,0,0
+Pysa,Pysa,207,完整度->单应用跟踪完整度->数据类型和结构->集合,set_005_T.py && !set_006_F.py,set_006_F.py,F,0,0
+Pysa,Pysa,207,完整度->单应用跟踪完整度->数据类型和结构->集合,set_005_T.py && !set_006_F.py,set_005_T.py,T,1,0
+Pysa,Pysa,208,完整度->单应用跟踪完整度->数据类型和结构->集合,set_007_T.py && !set_008_F.py,set_008_F.py,F,0,0
+Pysa,Pysa,208,完整度->单应用跟踪完整度->数据类型和结构->集合,set_007_T.py && !set_008_F.py,set_007_T.py,T,1,0
+Pysa,Pysa,209,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T/cross_file_001_T_a.py || cross_file_001_T/cross_file_001_T_b.py) && !(cross_file_002_F/cross_file_002_F_a.py || cross_file_002_F/cross_file_002_F_b.py),cross_file_002_F/cross_file_002_F_a.py,F,1,1
+Pysa,Pysa,209,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T/cross_file_001_T_a.py || cross_file_001_T/cross_file_001_T_b.py) && !(cross_file_002_F/cross_file_002_F_a.py || cross_file_002_F/cross_file_002_F_b.py),cross_file_002_F/cross_file_002_F_b.py,F,1,1
+Pysa,Pysa,209,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T/cross_file_001_T_a.py || cross_file_001_T/cross_file_001_T_b.py) && !(cross_file_002_F/cross_file_002_F_a.py || cross_file_002_F/cross_file_002_F_b.py),cross_file_001_T/cross_file_001_T_a.py,T,1,1
+Pysa,Pysa,209,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T/cross_file_001_T_a.py || cross_file_001_T/cross_file_001_T_b.py) && !(cross_file_002_F/cross_file_002_F_a.py || cross_file_002_F/cross_file_002_F_b.py),cross_file_001_T/cross_file_001_T_b.py,T,1,1
+Pysa,Pysa,210,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_003_T/cross_file_003_T_a.py || cross_file_003_T/cross_file_003_T_b.py) && !(cross_file_004_F/cross_file_004_F_a.py || cross_file_004_F/cross_file_004_F_b.py),cross_file_004_F/cross_file_004_F_a.py,F,1,1
+Pysa,Pysa,210,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_003_T/cross_file_003_T_a.py || cross_file_003_T/cross_file_003_T_b.py) && !(cross_file_004_F/cross_file_004_F_a.py || cross_file_004_F/cross_file_004_F_b.py),cross_file_004_F/cross_file_004_F_b.py,F,1,1
+Pysa,Pysa,210,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_003_T/cross_file_003_T_a.py || cross_file_003_T/cross_file_003_T_b.py) && !(cross_file_004_F/cross_file_004_F_a.py || cross_file_004_F/cross_file_004_F_b.py),cross_file_003_T/cross_file_003_T_a.py,T,1,1
+Pysa,Pysa,210,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_003_T/cross_file_003_T_a.py || cross_file_003_T/cross_file_003_T_b.py) && !(cross_file_004_F/cross_file_004_F_a.py || cross_file_004_F/cross_file_004_F_b.py),cross_file_003_T/cross_file_003_T_b.py,T,1,1
+Pysa,Pysa,211,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_005_T/cross_file_005_T_a.py || cross_file_005_T/cross_file_005_T_b.py) && !(cross_file_006_F/cross_file_006_F_a.py || cross_file_006_F/cross_file_006_F_b.py),cross_file_006_F/cross_file_006_F_a.py,F,1,0
+Pysa,Pysa,211,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_005_T/cross_file_005_T_a.py || cross_file_005_T/cross_file_005_T_b.py) && !(cross_file_006_F/cross_file_006_F_a.py || cross_file_006_F/cross_file_006_F_b.py),cross_file_006_F/cross_file_006_F_b.py,F,1,0
+Pysa,Pysa,211,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_005_T/cross_file_005_T_a.py || cross_file_005_T/cross_file_005_T_b.py) && !(cross_file_006_F/cross_file_006_F_a.py || cross_file_006_F/cross_file_006_F_b.py),cross_file_005_T/cross_file_005_T_a.py,T,0,0
+Pysa,Pysa,211,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_005_T/cross_file_005_T_a.py || cross_file_005_T/cross_file_005_T_b.py) && !(cross_file_006_F/cross_file_006_F_a.py || cross_file_006_F/cross_file_006_F_b.py),cross_file_005_T/cross_file_005_T_b.py,T,0,0
+Pysa,Pysa,212,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_007_T/cross_file_007_T_a.py || cross_file_007_T/cross_file_007_T_b.py) && !(cross_file_008_F/cross_file_008_F_a.py || cross_file_008_F/cross_file_008_F_b.py),cross_file_008_F/cross_file_008_F_a.py,F,1,0
+Pysa,Pysa,212,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_007_T/cross_file_007_T_a.py || cross_file_007_T/cross_file_007_T_b.py) && !(cross_file_008_F/cross_file_008_F_a.py || cross_file_008_F/cross_file_008_F_b.py),cross_file_008_F/cross_file_008_F_b.py,F,1,0
+Pysa,Pysa,212,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_007_T/cross_file_007_T_a.py || cross_file_007_T/cross_file_007_T_b.py) && !(cross_file_008_F/cross_file_008_F_a.py || cross_file_008_F/cross_file_008_F_b.py),cross_file_007_T/cross_file_007_T_a.py,T,0,0
+Pysa,Pysa,212,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_007_T/cross_file_007_T_a.py || cross_file_007_T/cross_file_007_T_b.py) && !(cross_file_008_F/cross_file_008_F_a.py || cross_file_008_F/cross_file_008_F_b.py),cross_file_007_T/cross_file_007_T_b.py,T,0,0
+Pysa,Pysa,213,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_009_T/cross_file_009_T_a.py || cross_file_009_T/cross_file_009_T_b.py) && !(cross_file_010_F/cross_file_010_F_a.py || cross_file_010_F/cross_file_010_F_b.py),cross_file_010_F/cross_file_010_F_a.py,F,1,1
+Pysa,Pysa,213,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_009_T/cross_file_009_T_a.py || cross_file_009_T/cross_file_009_T_b.py) && !(cross_file_010_F/cross_file_010_F_a.py || cross_file_010_F/cross_file_010_F_b.py),cross_file_010_F/cross_file_010_F_b.py,F,1,1
+Pysa,Pysa,213,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_009_T/cross_file_009_T_a.py || cross_file_009_T/cross_file_009_T_b.py) && !(cross_file_010_F/cross_file_010_F_a.py || cross_file_010_F/cross_file_010_F_b.py),cross_file_009_T/cross_file_009_T_a.py,T,1,1
+Pysa,Pysa,213,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_009_T/cross_file_009_T_a.py || cross_file_009_T/cross_file_009_T_b.py) && !(cross_file_010_F/cross_file_010_F_a.py || cross_file_010_F/cross_file_010_F_b.py),cross_file_009_T/cross_file_009_T_b.py,T,1,1
+Pysa,Pysa,214,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.py || cross_module_001_T/B/cross_module_001_T_b.py) && !(cross_module_002_F/A/cross_module_002_F_a.py || cross_module_002_F/B/cross_module_002_F_b.py),cross_module_002_F/A/cross_module_002_F_a.py,F,1,1
+Pysa,Pysa,214,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.py || cross_module_001_T/B/cross_module_001_T_b.py) && !(cross_module_002_F/A/cross_module_002_F_a.py || cross_module_002_F/B/cross_module_002_F_b.py),cross_module_002_F/B/cross_module_002_F_b.py,F,1,1
+Pysa,Pysa,214,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.py || cross_module_001_T/B/cross_module_001_T_b.py) && !(cross_module_002_F/A/cross_module_002_F_a.py || cross_module_002_F/B/cross_module_002_F_b.py),cross_module_001_T/A/cross_module_001_T_a.py,T,1,1
+Pysa,Pysa,214,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.py || cross_module_001_T/B/cross_module_001_T_b.py) && !(cross_module_002_F/A/cross_module_002_F_a.py || cross_module_002_F/B/cross_module_002_F_b.py),cross_module_001_T/B/cross_module_001_T_b.py,T,1,1
+Pysa,Pysa,215,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.py || cross_module_003_T/B/cross_module_003_T_b.py) && !(cross_module_004_F/A/cross_module_004_F_a.py || cross_module_004_F/B/cross_module_004_F_b.py),cross_module_004_F/A/cross_module_004_F_a.py,F,1,0
+Pysa,Pysa,215,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.py || cross_module_003_T/B/cross_module_003_T_b.py) && !(cross_module_004_F/A/cross_module_004_F_a.py || cross_module_004_F/B/cross_module_004_F_b.py),cross_module_004_F/B/cross_module_004_F_b.py,F,1,0
+Pysa,Pysa,215,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.py || cross_module_003_T/B/cross_module_003_T_b.py) && !(cross_module_004_F/A/cross_module_004_F_a.py || cross_module_004_F/B/cross_module_004_F_b.py),cross_module_003_T/A/cross_module_003_T_a.py,T,0,0
+Pysa,Pysa,215,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.py || cross_module_003_T/B/cross_module_003_T_b.py) && !(cross_module_004_F/A/cross_module_004_F_a.py || cross_module_004_F/B/cross_module_004_F_b.py),cross_module_003_T/B/cross_module_003_T_b.py,T,0,0
+Pysa,Pysa,216,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.py || cross_module_005_T/B/cross_module_005_T_b.py) && !(cross_module_006_F/A/cross_module_006_F_a.py || cross_module_006_F/B/cross_module_006_F_b.py),cross_module_006_F/A/cross_module_006_F_a.py,F,1,0
+Pysa,Pysa,216,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.py || cross_module_005_T/B/cross_module_005_T_b.py) && !(cross_module_006_F/A/cross_module_006_F_a.py || cross_module_006_F/B/cross_module_006_F_b.py),cross_module_006_F/B/cross_module_006_F_b.py,F,1,0
+Pysa,Pysa,216,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.py || cross_module_005_T/B/cross_module_005_T_b.py) && !(cross_module_006_F/A/cross_module_006_F_a.py || cross_module_006_F/B/cross_module_006_F_b.py),cross_module_005_T/A/cross_module_005_T_a.py,T,0,0
+Pysa,Pysa,216,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.py || cross_module_005_T/B/cross_module_005_T_b.py) && !(cross_module_006_F/A/cross_module_006_F_a.py || cross_module_006_F/B/cross_module_006_F_b.py),cross_module_005_T/B/cross_module_005_T_b.py,T,0,0
+Pysa,Pysa,217,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.py || cross_module_007_T/B/cross_module_007_T_b.py) && !(cross_module_008_F/A/cross_module_008_F_a.py || cross_module_008_F/B/cross_module_008_F_b.py),cross_module_008_F/A/cross_module_008_F_a.py,F,1,0
+Pysa,Pysa,217,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.py || cross_module_007_T/B/cross_module_007_T_b.py) && !(cross_module_008_F/A/cross_module_008_F_a.py || cross_module_008_F/B/cross_module_008_F_b.py),cross_module_008_F/B/cross_module_008_F_b.py,F,1,0
+Pysa,Pysa,217,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.py || cross_module_007_T/B/cross_module_007_T_b.py) && !(cross_module_008_F/A/cross_module_008_F_a.py || cross_module_008_F/B/cross_module_008_F_b.py),cross_module_007_T/A/cross_module_007_T_a.py,T,0,0
+Pysa,Pysa,217,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.py || cross_module_007_T/B/cross_module_007_T_b.py) && !(cross_module_008_F/A/cross_module_008_F_a.py || cross_module_008_F/B/cross_module_008_F_b.py),cross_module_007_T/B/cross_module_007_T_b.py,T,0,0
+Pysa,Pysa,218,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/cross_module_009_T.py || cross_module_009_T/A/cross_module_009_T_a.py || cross_module_009_T/B/cross_module_009_T_b.py) && !(cross_module_010_F/cross_module_010_F.py || cross_module_010_F/A/cross_module_010_F_a.py || cross_module_010_F/B/cross_module_010_F_b.py),cross_module_010_F/A/cross_module_010_F_a.py,F,1,1
+Pysa,Pysa,218,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/cross_module_009_T.py || cross_module_009_T/A/cross_module_009_T_a.py || cross_module_009_T/B/cross_module_009_T_b.py) && !(cross_module_010_F/cross_module_010_F.py || cross_module_010_F/A/cross_module_010_F_a.py || cross_module_010_F/B/cross_module_010_F_b.py),cross_module_010_F/B/cross_module_010_F_b.py,F,1,1
+Pysa,Pysa,218,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/cross_module_009_T.py || cross_module_009_T/A/cross_module_009_T_a.py || cross_module_009_T/B/cross_module_009_T_b.py) && !(cross_module_010_F/cross_module_010_F.py || cross_module_010_F/A/cross_module_010_F_a.py || cross_module_010_F/B/cross_module_010_F_b.py),cross_module_010_F/cross_module_010_F.py,F,1,1
+Pysa,Pysa,218,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/cross_module_009_T.py || cross_module_009_T/A/cross_module_009_T_a.py || cross_module_009_T/B/cross_module_009_T_b.py) && !(cross_module_010_F/cross_module_010_F.py || cross_module_010_F/A/cross_module_010_F_a.py || cross_module_010_F/B/cross_module_010_F_b.py),cross_module_009_T/A/cross_module_009_T_a.py,T,1,1
+Pysa,Pysa,218,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/cross_module_009_T.py || cross_module_009_T/A/cross_module_009_T_a.py || cross_module_009_T/B/cross_module_009_T_b.py) && !(cross_module_010_F/cross_module_010_F.py || cross_module_010_F/A/cross_module_010_F_a.py || cross_module_010_F/B/cross_module_010_F_b.py),cross_module_009_T/B/cross_module_009_T_b.py,T,1,1
+Pysa,Pysa,218,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/cross_module_009_T.py || cross_module_009_T/A/cross_module_009_T_a.py || cross_module_009_T/B/cross_module_009_T_b.py) && !(cross_module_010_F/cross_module_010_F.py || cross_module_010_F/A/cross_module_010_F_a.py || cross_module_010_F/B/cross_module_010_F_b.py),cross_module_009_T/cross_module_009_T.py,T,1,1
+Pysa,Pysa,219,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/cross_module_011_T.py || cross_module_011_T/A/cross_module_011_T_a.py || cross_module_011_T/B/cross_module_011_T_b.py) && !(cross_module_012_F/cross_module_012_F.py || cross_module_012_F/A/cross_module_012_F_a.py || cross_module_012_F/B/cross_module_012_F_b.py),cross_module_012_F/A/cross_module_012_F_a.py,F,1,1
+Pysa,Pysa,219,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/cross_module_011_T.py || cross_module_011_T/A/cross_module_011_T_a.py || cross_module_011_T/B/cross_module_011_T_b.py) && !(cross_module_012_F/cross_module_012_F.py || cross_module_012_F/A/cross_module_012_F_a.py || cross_module_012_F/B/cross_module_012_F_b.py),cross_module_012_F/B/cross_module_012_F_b.py,F,1,1
+Pysa,Pysa,219,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/cross_module_011_T.py || cross_module_011_T/A/cross_module_011_T_a.py || cross_module_011_T/B/cross_module_011_T_b.py) && !(cross_module_012_F/cross_module_012_F.py || cross_module_012_F/A/cross_module_012_F_a.py || cross_module_012_F/B/cross_module_012_F_b.py),cross_module_012_F/cross_module_012_F.py,F,1,1
+Pysa,Pysa,219,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/cross_module_011_T.py || cross_module_011_T/A/cross_module_011_T_a.py || cross_module_011_T/B/cross_module_011_T_b.py) && !(cross_module_012_F/cross_module_012_F.py || cross_module_012_F/A/cross_module_012_F_a.py || cross_module_012_F/B/cross_module_012_F_b.py),cross_module_011_T/A/cross_module_011_T_a.py,T,1,1
+Pysa,Pysa,219,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/cross_module_011_T.py || cross_module_011_T/A/cross_module_011_T_a.py || cross_module_011_T/B/cross_module_011_T_b.py) && !(cross_module_012_F/cross_module_012_F.py || cross_module_012_F/A/cross_module_012_F_a.py || cross_module_012_F/B/cross_module_012_F_b.py),cross_module_011_T/B/cross_module_011_T_b.py,T,1,1
+Pysa,Pysa,219,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/cross_module_011_T.py || cross_module_011_T/A/cross_module_011_T_a.py || cross_module_011_T/B/cross_module_011_T_b.py) && !(cross_module_012_F/cross_module_012_F.py || cross_module_012_F/A/cross_module_012_F_a.py || cross_module_012_F/B/cross_module_012_F_b.py),cross_module_011_T/cross_module_011_T.py,T,1,1
+Pysa,Pysa,220,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_013_T/cross_module_013_T.py || cross_module_013_T/A/cross_module_013_T_a.py || cross_module_013_T/B/cross_module_013_T_b.py) && !(cross_module_014_F/cross_module_014_F.py || cross_module_014_F/A/cross_module_014_F_a.py || cross_module_014_F/B/cross_module_014_F_b.py),cross_module_014_F/A/cross_module_014_F_a.py,F,1,0
+Pysa,Pysa,220,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_013_T/cross_module_013_T.py || cross_module_013_T/A/cross_module_013_T_a.py || cross_module_013_T/B/cross_module_013_T_b.py) && !(cross_module_014_F/cross_module_014_F.py || cross_module_014_F/A/cross_module_014_F_a.py || cross_module_014_F/B/cross_module_014_F_b.py),cross_module_014_F/B/cross_module_014_F_b.py,F,1,0
+Pysa,Pysa,220,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_013_T/cross_module_013_T.py || cross_module_013_T/A/cross_module_013_T_a.py || cross_module_013_T/B/cross_module_013_T_b.py) && !(cross_module_014_F/cross_module_014_F.py || cross_module_014_F/A/cross_module_014_F_a.py || cross_module_014_F/B/cross_module_014_F_b.py),cross_module_014_F/cross_module_014_F.py,F,1,0
+Pysa,Pysa,220,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_013_T/cross_module_013_T.py || cross_module_013_T/A/cross_module_013_T_a.py || cross_module_013_T/B/cross_module_013_T_b.py) && !(cross_module_014_F/cross_module_014_F.py || cross_module_014_F/A/cross_module_014_F_a.py || cross_module_014_F/B/cross_module_014_F_b.py),cross_module_013_T/A/cross_module_013_T_a.py,T,0,0
+Pysa,Pysa,220,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_013_T/cross_module_013_T.py || cross_module_013_T/A/cross_module_013_T_a.py || cross_module_013_T/B/cross_module_013_T_b.py) && !(cross_module_014_F/cross_module_014_F.py || cross_module_014_F/A/cross_module_014_F_a.py || cross_module_014_F/B/cross_module_014_F_b.py),cross_module_013_T/B/cross_module_013_T_b.py,T,0,0
+Pysa,Pysa,220,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_013_T/cross_module_013_T.py || cross_module_013_T/A/cross_module_013_T_a.py || cross_module_013_T/B/cross_module_013_T_b.py) && !(cross_module_014_F/cross_module_014_F.py || cross_module_014_F/A/cross_module_014_F_a.py || cross_module_014_F/B/cross_module_014_F_b.py),cross_module_013_T/cross_module_013_T.py,T,0,0
+Pysa,Pysa,221,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_015_T/cross_module_015_T.py || cross_module_015_T/A/cross_module_015_T_a.py || cross_module_015_T/B/cross_module_015_T_b.py) && !(cross_module_016_F/cross_module_016_F.py || cross_module_016_F/A/cross_module_016_F_a.py || cross_module_016_F/B/cross_module_016_F_b.py),cross_module_016_F/A/cross_module_016_F_a.py,F,1,0
+Pysa,Pysa,221,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_015_T/cross_module_015_T.py || cross_module_015_T/A/cross_module_015_T_a.py || cross_module_015_T/B/cross_module_015_T_b.py) && !(cross_module_016_F/cross_module_016_F.py || cross_module_016_F/A/cross_module_016_F_a.py || cross_module_016_F/B/cross_module_016_F_b.py),cross_module_016_F/B/cross_module_016_F_b.py,F,1,0
+Pysa,Pysa,221,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_015_T/cross_module_015_T.py || cross_module_015_T/A/cross_module_015_T_a.py || cross_module_015_T/B/cross_module_015_T_b.py) && !(cross_module_016_F/cross_module_016_F.py || cross_module_016_F/A/cross_module_016_F_a.py || cross_module_016_F/B/cross_module_016_F_b.py),cross_module_016_F/cross_module_016_F.py,F,1,0
+Pysa,Pysa,221,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_015_T/cross_module_015_T.py || cross_module_015_T/A/cross_module_015_T_a.py || cross_module_015_T/B/cross_module_015_T_b.py) && !(cross_module_016_F/cross_module_016_F.py || cross_module_016_F/A/cross_module_016_F_a.py || cross_module_016_F/B/cross_module_016_F_b.py),cross_module_015_T/A/cross_module_015_T_a.py,T,0,0
+Pysa,Pysa,221,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_015_T/cross_module_015_T.py || cross_module_015_T/A/cross_module_015_T_a.py || cross_module_015_T/B/cross_module_015_T_b.py) && !(cross_module_016_F/cross_module_016_F.py || cross_module_016_F/A/cross_module_016_F_a.py || cross_module_016_F/B/cross_module_016_F_b.py),cross_module_015_T/B/cross_module_015_T_b.py,T,0,0
+Pysa,Pysa,221,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_015_T/cross_module_015_T.py || cross_module_015_T/A/cross_module_015_T_a.py || cross_module_015_T/B/cross_module_015_T_b.py) && !(cross_module_016_F/cross_module_016_F.py || cross_module_016_F/A/cross_module_016_F_a.py || cross_module_016_F/B/cross_module_016_F_b.py),cross_module_015_T/cross_module_015_T.py,T,0,0
+Pysa,Pysa,222,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_017_T/cross_module_017_T.py || cross_module_017_T/A/cross_module_017_T_a.py || cross_module_017_T/A/cross_module_017_T_b.py) && !(cross_module_018_F/cross_module_018_F.py || cross_module_018_F/A/cross_module_018_F_a.py || cross_module_018_F/A/cross_module_018_F_b.py),cross_module_018_F/A/cross_module_018_F_a.py,F,1,1
+Pysa,Pysa,222,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_017_T/cross_module_017_T.py || cross_module_017_T/A/cross_module_017_T_a.py || cross_module_017_T/A/cross_module_017_T_b.py) && !(cross_module_018_F/cross_module_018_F.py || cross_module_018_F/A/cross_module_018_F_a.py || cross_module_018_F/A/cross_module_018_F_b.py),cross_module_018_F/A/cross_module_018_F_b.py,F,1,1
+Pysa,Pysa,222,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_017_T/cross_module_017_T.py || cross_module_017_T/A/cross_module_017_T_a.py || cross_module_017_T/A/cross_module_017_T_b.py) && !(cross_module_018_F/cross_module_018_F.py || cross_module_018_F/A/cross_module_018_F_a.py || cross_module_018_F/A/cross_module_018_F_b.py),cross_module_018_F/cross_module_018_F.py,F,1,1
+Pysa,Pysa,222,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_017_T/cross_module_017_T.py || cross_module_017_T/A/cross_module_017_T_a.py || cross_module_017_T/A/cross_module_017_T_b.py) && !(cross_module_018_F/cross_module_018_F.py || cross_module_018_F/A/cross_module_018_F_a.py || cross_module_018_F/A/cross_module_018_F_b.py),cross_module_017_T/A/cross_module_017_T_a.py,T,1,1
+Pysa,Pysa,222,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_017_T/cross_module_017_T.py || cross_module_017_T/A/cross_module_017_T_a.py || cross_module_017_T/A/cross_module_017_T_b.py) && !(cross_module_018_F/cross_module_018_F.py || cross_module_018_F/A/cross_module_018_F_a.py || cross_module_018_F/A/cross_module_018_F_b.py),cross_module_017_T/A/cross_module_017_T_b.py,T,1,1
+Pysa,Pysa,222,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_017_T/cross_module_017_T.py || cross_module_017_T/A/cross_module_017_T_a.py || cross_module_017_T/A/cross_module_017_T_b.py) && !(cross_module_018_F/cross_module_018_F.py || cross_module_018_F/A/cross_module_018_F_a.py || cross_module_018_F/A/cross_module_018_F_b.py),cross_module_017_T/cross_module_017_T.py,T,1,1
+Pysa,Pysa,223,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_019_T/cross_module_019_T.py || cross_module_019_T/A/cross_module_019_T_a.py || cross_module_019_T/A/cross_module_019_T_b.py) && !(cross_module_020_F/cross_module_020_F.py || cross_module_020_F/A/cross_module_020_F_a.py || cross_module_020_F/A/cross_module_020_F_b.py),cross_module_020_F/A/cross_module_020_F_a.py,F,1,1
+Pysa,Pysa,223,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_019_T/cross_module_019_T.py || cross_module_019_T/A/cross_module_019_T_a.py || cross_module_019_T/A/cross_module_019_T_b.py) && !(cross_module_020_F/cross_module_020_F.py || cross_module_020_F/A/cross_module_020_F_a.py || cross_module_020_F/A/cross_module_020_F_b.py),cross_module_020_F/A/cross_module_020_F_b.py,F,1,1
+Pysa,Pysa,223,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_019_T/cross_module_019_T.py || cross_module_019_T/A/cross_module_019_T_a.py || cross_module_019_T/A/cross_module_019_T_b.py) && !(cross_module_020_F/cross_module_020_F.py || cross_module_020_F/A/cross_module_020_F_a.py || cross_module_020_F/A/cross_module_020_F_b.py),cross_module_020_F/cross_module_020_F.py,F,1,1
+Pysa,Pysa,223,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_019_T/cross_module_019_T.py || cross_module_019_T/A/cross_module_019_T_a.py || cross_module_019_T/A/cross_module_019_T_b.py) && !(cross_module_020_F/cross_module_020_F.py || cross_module_020_F/A/cross_module_020_F_a.py || cross_module_020_F/A/cross_module_020_F_b.py),cross_module_019_T/A/cross_module_019_T_a.py,T,1,1
+Pysa,Pysa,223,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_019_T/cross_module_019_T.py || cross_module_019_T/A/cross_module_019_T_a.py || cross_module_019_T/A/cross_module_019_T_b.py) && !(cross_module_020_F/cross_module_020_F.py || cross_module_020_F/A/cross_module_020_F_a.py || cross_module_020_F/A/cross_module_020_F_b.py),cross_module_019_T/A/cross_module_019_T_b.py,T,1,1
+Pysa,Pysa,223,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_019_T/cross_module_019_T.py || cross_module_019_T/A/cross_module_019_T_a.py || cross_module_019_T/A/cross_module_019_T_b.py) && !(cross_module_020_F/cross_module_020_F.py || cross_module_020_F/A/cross_module_020_F_a.py || cross_module_020_F/A/cross_module_020_F_b.py),cross_module_019_T/cross_module_019_T.py,T,1,1
+Pysa,Pysa,224,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_021_T/cross_module_021_T.py || cross_module_021_T/A/cross_module_021_T_a.py || cross_module_021_T/A/B/cross_module_021_T_b.py) && !(cross_module_022_F/cross_module_022_F.py || cross_module_022_F/A/cross_module_022_F_a.py || cross_module_022_F/A/B/cross_module_022_F_b.py),cross_module_022_F/A/B/cross_module_022_F_b.py,F,1,1
+Pysa,Pysa,224,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_021_T/cross_module_021_T.py || cross_module_021_T/A/cross_module_021_T_a.py || cross_module_021_T/A/B/cross_module_021_T_b.py) && !(cross_module_022_F/cross_module_022_F.py || cross_module_022_F/A/cross_module_022_F_a.py || cross_module_022_F/A/B/cross_module_022_F_b.py),cross_module_022_F/A/cross_module_022_F_a.py,F,1,1
+Pysa,Pysa,224,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_021_T/cross_module_021_T.py || cross_module_021_T/A/cross_module_021_T_a.py || cross_module_021_T/A/B/cross_module_021_T_b.py) && !(cross_module_022_F/cross_module_022_F.py || cross_module_022_F/A/cross_module_022_F_a.py || cross_module_022_F/A/B/cross_module_022_F_b.py),cross_module_022_F/cross_module_022_F.py,F,1,1
+Pysa,Pysa,224,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_021_T/cross_module_021_T.py || cross_module_021_T/A/cross_module_021_T_a.py || cross_module_021_T/A/B/cross_module_021_T_b.py) && !(cross_module_022_F/cross_module_022_F.py || cross_module_022_F/A/cross_module_022_F_a.py || cross_module_022_F/A/B/cross_module_022_F_b.py),cross_module_021_T/A/B/cross_module_021_T_b.py,T,1,1
+Pysa,Pysa,224,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_021_T/cross_module_021_T.py || cross_module_021_T/A/cross_module_021_T_a.py || cross_module_021_T/A/B/cross_module_021_T_b.py) && !(cross_module_022_F/cross_module_022_F.py || cross_module_022_F/A/cross_module_022_F_a.py || cross_module_022_F/A/B/cross_module_022_F_b.py),cross_module_021_T/A/cross_module_021_T_a.py,T,1,1
+Pysa,Pysa,224,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_021_T/cross_module_021_T.py || cross_module_021_T/A/cross_module_021_T_a.py || cross_module_021_T/A/B/cross_module_021_T_b.py) && !(cross_module_022_F/cross_module_022_F.py || cross_module_022_F/A/cross_module_022_F_a.py || cross_module_022_F/A/B/cross_module_022_F_b.py),cross_module_021_T/cross_module_021_T.py,T,1,1
+Pysa,Pysa,225,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_023_T/cross_module_023_T.py || cross_module_023_T/A/cross_module_023_T_a.py || cross_module_023_T/A/B/cross_module_023_T_b.py) && !(cross_module_024_F/cross_module_024_F.py || cross_module_024_F/A/cross_module_024_F_a.py || cross_module_024_F/A/B/cross_module_024_F_b.py),cross_module_024_F/A/B/cross_module_024_F_b.py,F,1,1
+Pysa,Pysa,225,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_023_T/cross_module_023_T.py || cross_module_023_T/A/cross_module_023_T_a.py || cross_module_023_T/A/B/cross_module_023_T_b.py) && !(cross_module_024_F/cross_module_024_F.py || cross_module_024_F/A/cross_module_024_F_a.py || cross_module_024_F/A/B/cross_module_024_F_b.py),cross_module_024_F/A/cross_module_024_F_a.py,F,1,1
+Pysa,Pysa,225,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_023_T/cross_module_023_T.py || cross_module_023_T/A/cross_module_023_T_a.py || cross_module_023_T/A/B/cross_module_023_T_b.py) && !(cross_module_024_F/cross_module_024_F.py || cross_module_024_F/A/cross_module_024_F_a.py || cross_module_024_F/A/B/cross_module_024_F_b.py),cross_module_024_F/cross_module_024_F.py,F,1,1
+Pysa,Pysa,225,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_023_T/cross_module_023_T.py || cross_module_023_T/A/cross_module_023_T_a.py || cross_module_023_T/A/B/cross_module_023_T_b.py) && !(cross_module_024_F/cross_module_024_F.py || cross_module_024_F/A/cross_module_024_F_a.py || cross_module_024_F/A/B/cross_module_024_F_b.py),cross_module_023_T/A/B/cross_module_023_T_b.py,T,1,1
+Pysa,Pysa,225,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_023_T/cross_module_023_T.py || cross_module_023_T/A/cross_module_023_T_a.py || cross_module_023_T/A/B/cross_module_023_T_b.py) && !(cross_module_024_F/cross_module_024_F.py || cross_module_024_F/A/cross_module_024_F_a.py || cross_module_024_F/A/B/cross_module_024_F_b.py),cross_module_023_T/A/cross_module_023_T_a.py,T,1,1
+Pysa,Pysa,225,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_023_T/cross_module_023_T.py || cross_module_023_T/A/cross_module_023_T_a.py || cross_module_023_T/A/B/cross_module_023_T_b.py) && !(cross_module_024_F/cross_module_024_F.py || cross_module_024_F/A/cross_module_024_F_a.py || cross_module_024_F/A/B/cross_module_024_F_b.py),cross_module_023_T/cross_module_023_T.py,T,1,1
+Pysa,Pysa,226,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_025_T/A/cross_module_025_T_a.py || cross_module_025_T/A/C/cross_module_025_T_c.py || cross_module_025_T/B/cross_module_025_T_b.py) && !(cross_module_026_F/A/cross_module_026_F_a.py || cross_module_026_F/A/C/cross_module_026_F_c.py || cross_module_026_F/B/cross_module_026_F_b.py),cross_module_026_F/A/C/cross_module_026_F_c.py,F,1,0
+Pysa,Pysa,226,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_025_T/A/cross_module_025_T_a.py || cross_module_025_T/A/C/cross_module_025_T_c.py || cross_module_025_T/B/cross_module_025_T_b.py) && !(cross_module_026_F/A/cross_module_026_F_a.py || cross_module_026_F/A/C/cross_module_026_F_c.py || cross_module_026_F/B/cross_module_026_F_b.py),cross_module_026_F/A/cross_module_026_F_a.py,F,1,0
+Pysa,Pysa,226,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_025_T/A/cross_module_025_T_a.py || cross_module_025_T/A/C/cross_module_025_T_c.py || cross_module_025_T/B/cross_module_025_T_b.py) && !(cross_module_026_F/A/cross_module_026_F_a.py || cross_module_026_F/A/C/cross_module_026_F_c.py || cross_module_026_F/B/cross_module_026_F_b.py),cross_module_026_F/B/cross_module_026_F_b.py,F,1,0
+Pysa,Pysa,226,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_025_T/A/cross_module_025_T_a.py || cross_module_025_T/A/C/cross_module_025_T_c.py || cross_module_025_T/B/cross_module_025_T_b.py) && !(cross_module_026_F/A/cross_module_026_F_a.py || cross_module_026_F/A/C/cross_module_026_F_c.py || cross_module_026_F/B/cross_module_026_F_b.py),cross_module_025_T/A/C/cross_module_025_T_c.py,T,0,0
+Pysa,Pysa,226,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_025_T/A/cross_module_025_T_a.py || cross_module_025_T/A/C/cross_module_025_T_c.py || cross_module_025_T/B/cross_module_025_T_b.py) && !(cross_module_026_F/A/cross_module_026_F_a.py || cross_module_026_F/A/C/cross_module_026_F_c.py || cross_module_026_F/B/cross_module_026_F_b.py),cross_module_025_T/A/cross_module_025_T_a.py,T,0,0
+Pysa,Pysa,226,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_025_T/A/cross_module_025_T_a.py || cross_module_025_T/A/C/cross_module_025_T_c.py || cross_module_025_T/B/cross_module_025_T_b.py) && !(cross_module_026_F/A/cross_module_026_F_a.py || cross_module_026_F/A/C/cross_module_026_F_c.py || cross_module_026_F/B/cross_module_026_F_b.py),cross_module_025_T/B/cross_module_025_T_b.py,T,0,0
+Pysa,Pysa,227,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_027_T/cross_module_027_T.py || cross_module_027_T/A/cross_module_027_T_a.py || cross_module_027_T/A/B/cross_module_027_T_b.py) && !(cross_module_028_F/cross_module_028_F.py || cross_module_028_F/A/cross_module_028_F_a.py || cross_module_028_F/A/B/cross_module_028_F_b.py),cross_module_028_F/A/B/cross_module_028_F_b.py,F,1,1
+Pysa,Pysa,227,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_027_T/cross_module_027_T.py || cross_module_027_T/A/cross_module_027_T_a.py || cross_module_027_T/A/B/cross_module_027_T_b.py) && !(cross_module_028_F/cross_module_028_F.py || cross_module_028_F/A/cross_module_028_F_a.py || cross_module_028_F/A/B/cross_module_028_F_b.py),cross_module_028_F/A/cross_module_028_F_a.py,F,1,1
+Pysa,Pysa,227,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_027_T/cross_module_027_T.py || cross_module_027_T/A/cross_module_027_T_a.py || cross_module_027_T/A/B/cross_module_027_T_b.py) && !(cross_module_028_F/cross_module_028_F.py || cross_module_028_F/A/cross_module_028_F_a.py || cross_module_028_F/A/B/cross_module_028_F_b.py),cross_module_028_F/cross_module_028_F.py,F,1,1
+Pysa,Pysa,227,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_027_T/cross_module_027_T.py || cross_module_027_T/A/cross_module_027_T_a.py || cross_module_027_T/A/B/cross_module_027_T_b.py) && !(cross_module_028_F/cross_module_028_F.py || cross_module_028_F/A/cross_module_028_F_a.py || cross_module_028_F/A/B/cross_module_028_F_b.py),cross_module_027_T/A/B/cross_module_027_T_b.py,T,1,1
+Pysa,Pysa,227,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_027_T/cross_module_027_T.py || cross_module_027_T/A/cross_module_027_T_a.py || cross_module_027_T/A/B/cross_module_027_T_b.py) && !(cross_module_028_F/cross_module_028_F.py || cross_module_028_F/A/cross_module_028_F_a.py || cross_module_028_F/A/B/cross_module_028_F_b.py),cross_module_027_T/A/cross_module_027_T_a.py,T,1,1
+Pysa,Pysa,227,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_027_T/cross_module_027_T.py || cross_module_027_T/A/cross_module_027_T_a.py || cross_module_027_T/A/B/cross_module_027_T_b.py) && !(cross_module_028_F/cross_module_028_F.py || cross_module_028_F/A/cross_module_028_F_a.py || cross_module_028_F/A/B/cross_module_028_F_b.py),cross_module_027_T/cross_module_027_T.py,T,1,1
+Pysa,Pysa,228,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_031_T/B/cross_module_031_T_b.py || cross_module_031_T/cross_module_031_T_a.py) && !(cross_module_032_F/B/cross_module_032_F_b.py || cross_module_032_F/cross_module_032_F_a.py),cross_module_032_F/B/cross_module_032_F_b.py,F,1,0
+Pysa,Pysa,228,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_031_T/B/cross_module_031_T_b.py || cross_module_031_T/cross_module_031_T_a.py) && !(cross_module_032_F/B/cross_module_032_F_b.py || cross_module_032_F/cross_module_032_F_a.py),cross_module_032_F/cross_module_032_F_a.py,F,1,0
+Pysa,Pysa,228,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_031_T/B/cross_module_031_T_b.py || cross_module_031_T/cross_module_031_T_a.py) && !(cross_module_032_F/B/cross_module_032_F_b.py || cross_module_032_F/cross_module_032_F_a.py),cross_module_031_T/B/cross_module_031_T_b.py,T,0,0
+Pysa,Pysa,228,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_031_T/B/cross_module_031_T_b.py || cross_module_031_T/cross_module_031_T_a.py) && !(cross_module_032_F/B/cross_module_032_F_b.py || cross_module_032_F/cross_module_032_F_a.py),cross_module_031_T/cross_module_031_T_a.py,T,0,0
+Pysa,Pysa,229,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_033_T/B/C/cross_module_033_T_b.py || cross_module_033_T/cross_module_033_T_a.py) && !(cross_module_034_F/B/C/cross_module_034_F_b.py || cross_module_034_F/cross_module_034_F_a.py),cross_module_034_F/B/C/cross_module_034_F_b.py,F,1,0
+Pysa,Pysa,229,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_033_T/B/C/cross_module_033_T_b.py || cross_module_033_T/cross_module_033_T_a.py) && !(cross_module_034_F/B/C/cross_module_034_F_b.py || cross_module_034_F/cross_module_034_F_a.py),cross_module_034_F/cross_module_034_F_a.py,F,1,0
+Pysa,Pysa,229,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_033_T/B/C/cross_module_033_T_b.py || cross_module_033_T/cross_module_033_T_a.py) && !(cross_module_034_F/B/C/cross_module_034_F_b.py || cross_module_034_F/cross_module_034_F_a.py),cross_module_033_T/B/C/cross_module_033_T_b.py,T,0,0
+Pysa,Pysa,229,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_033_T/B/C/cross_module_033_T_b.py || cross_module_033_T/cross_module_033_T_a.py) && !(cross_module_034_F/B/C/cross_module_034_F_b.py || cross_module_034_F/cross_module_034_F_a.py),cross_module_033_T/cross_module_033_T_a.py,T,0,0
+Pysa,Pysa,230,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_035_T/B/cross_module_035_T_b.py || cross_module_035_T/cross_module_035_T_a.py ) && !(cross_module_036_F/B/cross_module_036_F_b.py || cross_module_036_F/cross_module_036_F_a.py ),cross_module_036_F/B/cross_module_036_F_b.py,F,1,0
+Pysa,Pysa,230,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_035_T/B/cross_module_035_T_b.py || cross_module_035_T/cross_module_035_T_a.py ) && !(cross_module_036_F/B/cross_module_036_F_b.py || cross_module_036_F/cross_module_036_F_a.py ),cross_module_036_F/cross_module_036_F_a.py,F,1,0
+Pysa,Pysa,230,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_035_T/B/cross_module_035_T_b.py || cross_module_035_T/cross_module_035_T_a.py ) && !(cross_module_036_F/B/cross_module_036_F_b.py || cross_module_036_F/cross_module_036_F_a.py ),cross_module_035_T/B/cross_module_035_T_b.py,T,0,0
+Pysa,Pysa,230,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_035_T/B/cross_module_035_T_b.py || cross_module_035_T/cross_module_035_T_a.py ) && !(cross_module_036_F/B/cross_module_036_F_b.py || cross_module_036_F/cross_module_036_F_a.py ),cross_module_035_T/cross_module_035_T_a.py,T,0,0
+Pysa,Pysa,231,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_037_T/A/B/C/D/cross_module_037_T_d.py || cross_module_037_T/A/cross_module_037_T_a.py ) && !(cross_module_038_F/A/B/C/D/cross_module_038_F_d.py || cross_module_038_F/A/cross_module_038_F_a.py ),cross_module_038_F/A/B/C/D/cross_module_038_F_d.py,F,1,0
+Pysa,Pysa,231,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_037_T/A/B/C/D/cross_module_037_T_d.py || cross_module_037_T/A/cross_module_037_T_a.py ) && !(cross_module_038_F/A/B/C/D/cross_module_038_F_d.py || cross_module_038_F/A/cross_module_038_F_a.py ),cross_module_038_F/A/cross_module_038_F_a.py,F,1,0
+Pysa,Pysa,231,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_037_T/A/B/C/D/cross_module_037_T_d.py || cross_module_037_T/A/cross_module_037_T_a.py ) && !(cross_module_038_F/A/B/C/D/cross_module_038_F_d.py || cross_module_038_F/A/cross_module_038_F_a.py ),cross_module_037_T/A/B/C/D/cross_module_037_T_d.py,T,0,0
+Pysa,Pysa,231,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_037_T/A/B/C/D/cross_module_037_T_d.py || cross_module_037_T/A/cross_module_037_T_a.py ) && !(cross_module_038_F/A/B/C/D/cross_module_038_F_d.py || cross_module_038_F/A/cross_module_038_F_a.py ),cross_module_037_T/A/cross_module_037_T_a.py,T,0,0
+Pysa,Pysa,232,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_039_T/A/B/cross_module_039_T_b.py || cross_module_039_T/cross_module_039_T_a.py ) && !(cross_module_040_F/A/B/cross_module_040_F_b.py || cross_module_040_F/cross_module_040_F_a.py),cross_module_040_F/A/B/cross_module_040_F_b.py,F,1,1
+Pysa,Pysa,232,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_039_T/A/B/cross_module_039_T_b.py || cross_module_039_T/cross_module_039_T_a.py ) && !(cross_module_040_F/A/B/cross_module_040_F_b.py || cross_module_040_F/cross_module_040_F_a.py),cross_module_040_F/cross_module_040_F_a.py,F,1,1
+Pysa,Pysa,232,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_039_T/A/B/cross_module_039_T_b.py || cross_module_039_T/cross_module_039_T_a.py ) && !(cross_module_040_F/A/B/cross_module_040_F_b.py || cross_module_040_F/cross_module_040_F_a.py),cross_module_039_T/A/B/cross_module_039_T_b.py,T,1,1
+Pysa,Pysa,232,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_039_T/A/B/cross_module_039_T_b.py || cross_module_039_T/cross_module_039_T_a.py ) && !(cross_module_040_F/A/B/cross_module_040_F_b.py || cross_module_040_F/cross_module_040_F_a.py),cross_module_039_T/cross_module_039_T_a.py,T,1,1
+Pysa,Pysa,233,完整度->单应用跟踪完整度->流程控制语句->循环结构,all_001_T.py && !all_002_F.py,all_002_F.py,F,1,0
+Pysa,Pysa,233,完整度->单应用跟踪完整度->流程控制语句->循环结构,all_001_T.py && !all_002_F.py,all_001_T.py,T,0,0
+Pysa,Pysa,234,完整度->单应用跟踪完整度->流程控制语句->循环结构,any_001_T.py && !any_002_F.py,any_002_F.py,F,1,0
+Pysa,Pysa,234,完整度->单应用跟踪完整度->流程控制语句->循环结构,any_001_T.py && !any_002_F.py,any_001_T.py,T,0,0
+Pysa,Pysa,235,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_body_001_T.py && !for_body_002_F.py,for_body_002_F.py,F,1,0
+Pysa,Pysa,235,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_body_001_T.py && !for_body_002_F.py,for_body_001_T.py,T,0,0
+Pysa,Pysa,236,完整度->单应用跟踪完整度->流程控制语句->循环结构,forin_body_001_T.py && !forin_body_002_F.py,forin_body_002_F.py,F,1,0
+Pysa,Pysa,236,完整度->单应用跟踪完整度->流程控制语句->循环结构,forin_body_001_T.py && !forin_body_002_F.py,forin_body_001_T.py,T,0,0
+Pysa,Pysa,237,完整度->单应用跟踪完整度->流程控制语句->循环结构,nested_loop_001_T.py && !nested_loop_002_F.py,nested_loop_002_F.py,F,1,0
+Pysa,Pysa,237,完整度->单应用跟踪完整度->流程控制语句->循环结构,nested_loop_001_T.py && !nested_loop_002_F.py,nested_loop_001_T.py,T,0,0
+Pysa,Pysa,238,完整度->单应用跟踪完整度->流程控制语句->循环结构,traverse_001_T.py && !traverse_002_F.py,traverse_002_F.py,F,1,0
+Pysa,Pysa,238,完整度->单应用跟踪完整度->流程控制语句->循环结构,traverse_001_T.py && !traverse_002_F.py,traverse_001_T.py,T,0,0
+Pysa,Pysa,239,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_body_001_T.py && !while_body_002_F.py,while_body_002_F.py,F,1,0
+Pysa,Pysa,239,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_body_001_T.py && !while_body_002_F.py,while_body_001_T.py,T,0,0
+Pysa,Pysa,240,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_break_001_T.py && !while_break_002_F.py,while_break_002_F.py,F,1,0
+Pysa,Pysa,240,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_break_001_T.py && !while_break_002_F.py,while_break_001_T.py,T,0,0
+Pysa,Pysa,241,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_else_001_T.py && !while_else_002_F.py,while_else_002_F.py,F,1,0
+Pysa,Pysa,241,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_else_001_T.py && !while_else_002_F.py,while_else_001_T.py,T,0,0
+Pysa,Pysa,242,完整度->单应用跟踪完整度->流程控制语句->断言,assert_001_T.py && !assert_002_F.py,assert_002_F.py,F,0,0
+Pysa,Pysa,242,完整度->单应用跟踪完整度->流程控制语句->断言,assert_001_T.py && !assert_002_F.py,assert_001_T.py,T,1,0
+Pysa,Pysa,243,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_001_T.py && !conditional_if_002_F.py,conditional_if_002_F.py,F,1,1
+Pysa,Pysa,243,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_001_T.py && !conditional_if_002_F.py,conditional_if_001_T.py,T,1,1
+Pysa,Pysa,244,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_003_T.py && !conditional_if_004_F.py,conditional_if_004_F.py,F,1,1
+Pysa,Pysa,244,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_003_T.py && !conditional_if_004_F.py,conditional_if_003_T.py,T,1,1
+Pysa,Pysa,245,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchClass_001_T.py && !conditional_matchClass_002_F.py,conditional_matchClass_002_F.py,F,0,0
+Pysa,Pysa,245,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchClass_001_T.py && !conditional_matchClass_002_F.py,conditional_matchClass_001_T.py,T,1,0
+Pysa,Pysa,246,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchMapping_001_T.py && !conditional_matchMapping_002_F.py,conditional_matchMapping_002_F.py,F,1,1
+Pysa,Pysa,246,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchMapping_001_T.py && !conditional_matchMapping_002_F.py,conditional_matchMapping_001_T.py,T,1,1
+Pysa,Pysa,247,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchStar_001_T.py && !conditional_matchStar_002_F.py,conditional_matchStar_002_F.py,F,1,1
+Pysa,Pysa,247,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchStar_001_T.py && !conditional_matchStar_002_F.py,conditional_matchStar_001_T.py,T,1,1
+Pysa,Pysa,248,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchStar_003_T.py && !conditional_matchStar_004_F.py,conditional_matchStar_004_F.py,F,1,1
+Pysa,Pysa,248,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_matchStar_003_T.py && !conditional_matchStar_004_F.py,conditional_matchStar_003_T.py,T,1,1
+Pysa,Pysa,249,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_001_T.py && !conditional_match_002_F.py,conditional_match_002_F.py,F,1,1
+Pysa,Pysa,249,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_001_T.py && !conditional_match_002_F.py,conditional_match_001_T.py,T,1,1
+Pysa,Pysa,250,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_003_T.py && !conditional_match_004_F.py,conditional_match_004_F.py,F,1,1
+Pysa,Pysa,250,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_003_T.py && !conditional_match_004_F.py,conditional_match_003_T.py,T,1,1
+Pysa,Pysa,251,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_005_T.py && !conditional_match_006_F.py,conditional_match_006_F.py,F,1,1
+Pysa,Pysa,251,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_005_T.py && !conditional_match_006_F.py,conditional_match_005_T.py,T,1,1
+Pysa,Pysa,252,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_007_T.py && !conditional_match_008_F.py,conditional_match_008_F.py,F,0,0
+Pysa,Pysa,252,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_match_007_T.py && !conditional_match_008_F.py,conditional_match_007_T.py,T,1,0
+Pysa,Pysa,253,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_ternary_001_T.py && !conditional_ternary_002_F.py,conditional_ternary_002_F.py,F,0,0
+Pysa,Pysa,253,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_ternary_001_T.py && !conditional_ternary_002_F.py,conditional_ternary_001_T.py,T,1,0
+Pysa,Pysa,254,完整度->单应用跟踪完整度->表达式->Lambda表达式,lambda_expression_001_T.py && !lambda_expression_002_F.py,lambda_expression_002_F.py,F,0,0
+Pysa,Pysa,254,完整度->单应用跟踪完整度->表达式->Lambda表达式,lambda_expression_001_T.py && !lambda_expression_002_F.py,lambda_expression_001_T.py,T,1,0
+Pysa,Pysa,255,完整度->单应用跟踪完整度->表达式->基础表达式,!logic_expression_and_001_F.py && logic_expression_and_002_T.py,logic_expression_and_001_F.py,F,0,0
+Pysa,Pysa,255,完整度->单应用跟踪完整度->表达式->基础表达式,!logic_expression_and_001_F.py && logic_expression_and_002_T.py,logic_expression_and_002_T.py,T,1,0
+Pysa,Pysa,256,完整度->单应用跟踪完整度->表达式->基础表达式,assign_expression_001_T.py && !assign_expression_002_F.py,assign_expression_002_F.py,F,1,1
+Pysa,Pysa,256,完整度->单应用跟踪完整度->表达式->基础表达式,assign_expression_001_T.py && !assign_expression_002_F.py,assign_expression_001_T.py,T,1,1
+Pysa,Pysa,257,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_001_T.py && !binary_expression_add_002_F.py,binary_expression_add_002_F.py,F,1,1
+Pysa,Pysa,257,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_001_T.py && !binary_expression_add_002_F.py,binary_expression_add_001_T.py,T,1,1
+Pysa,Pysa,258,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_assignment_001_T.py && !binary_expression_add_assignment_002_F.py,binary_expression_add_assignment_002_F.py,F,1,1
+Pysa,Pysa,258,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_assignment_001_T.py && !binary_expression_add_assignment_002_F.py,binary_expression_add_assignment_001_T.py,T,1,1
+Pysa,Pysa,259,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_bitwise_and_001_T.py && !binary_expression_bitwise_and_002_F.py,binary_expression_bitwise_and_002_F.py,F,1,1
+Pysa,Pysa,259,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_bitwise_and_001_T.py && !binary_expression_bitwise_and_002_F.py,binary_expression_bitwise_and_001_T.py,T,1,1
+Pysa,Pysa,260,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_bitwise_or_001_T.py && !binary_expression_bitwise_or_002_F.py,binary_expression_bitwise_or_002_F.py,F,1,1
+Pysa,Pysa,260,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_bitwise_or_001_T.py && !binary_expression_bitwise_or_002_F.py,binary_expression_bitwise_or_001_T.py,T,1,1
+Pysa,Pysa,261,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_bitwise_xor_001_T.py && !binary_expression_bitwise_xor_002_F.py,binary_expression_bitwise_xor_002_F.py,F,1,1
+Pysa,Pysa,261,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_bitwise_xor_001_T.py && !binary_expression_bitwise_xor_002_F.py,binary_expression_bitwise_xor_001_T.py,T,1,1
+Pysa,Pysa,262,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_divide_assignment_001_T.py && !binary_expression_divide_assignment_002_F.py,binary_expression_divide_assignment_002_F.py,F,1,1
+Pysa,Pysa,262,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_divide_assignment_001_T.py && !binary_expression_divide_assignment_002_F.py,binary_expression_divide_assignment_001_T.py,T,1,1
+Pysa,Pysa,263,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_division_001_T.py && !binary_expression_division_002_F.py,binary_expression_division_002_F.py,F,1,1
+Pysa,Pysa,263,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_division_001_T.py && !binary_expression_division_002_F.py,binary_expression_division_001_T.py,T,1,1
+Pysa,Pysa,264,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_floor_div_case_001_T.py && !binary_expression_floor_div_case_002_F.py,binary_expression_floor_div_case_002_F.py,F,1,1
+Pysa,Pysa,264,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_floor_div_case_001_T.py && !binary_expression_floor_div_case_002_F.py,binary_expression_floor_div_case_001_T.py,T,1,1
+Pysa,Pysa,265,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_floor_division_001_T.py && !binary_expression_floor_division_002_F.py,binary_expression_floor_division_002_F.py,F,1,1
+Pysa,Pysa,265,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_floor_division_001_T.py && !binary_expression_floor_division_002_F.py,binary_expression_floor_division_001_T.py,T,1,1
+Pysa,Pysa,266,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_left_shift_001_T.py && !binary_expression_left_shift_002_F.py,binary_expression_left_shift_002_F.py,F,1,1
+Pysa,Pysa,266,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_left_shift_001_T.py && !binary_expression_left_shift_002_F.py,binary_expression_left_shift_001_T.py,T,1,1
+Pysa,Pysa,267,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_matrix_multiplication_001_T.py && !binary_expression_matrix_multiplication_002_F.py,binary_expression_matrix_multiplication_002_F.py,F,1,1
+Pysa,Pysa,267,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_matrix_multiplication_001_T.py && !binary_expression_matrix_multiplication_002_F.py,binary_expression_matrix_multiplication_001_T.py,T,1,1
+Pysa,Pysa,268,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_mod_001_T.py && !binary_expression_mod_002_F.py,binary_expression_mod_002_F.py,F,1,1
+Pysa,Pysa,268,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_mod_001_T.py && !binary_expression_mod_002_F.py,binary_expression_mod_001_T.py,T,1,1
+Pysa,Pysa,269,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_modulo_assignment_001_T.py && !binary_expression_modulo_assignment_002_F.py,binary_expression_modulo_assignment_002_F.py,F,1,1
+Pysa,Pysa,269,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_modulo_assignment_001_T.py && !binary_expression_modulo_assignment_002_F.py,binary_expression_modulo_assignment_001_T.py,T,1,1
+Pysa,Pysa,270,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_mult_001_T.py && !binary_expression_mult_002_F.py,binary_expression_mult_002_F.py,F,1,1
+Pysa,Pysa,270,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_mult_001_T.py && !binary_expression_mult_002_F.py,binary_expression_mult_001_T.py,T,1,1
+Pysa,Pysa,271,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_multiply_assignment_001_T.py && !binary_expression_multiply_assignment_002_F.py,binary_expression_multiply_assignment_002_F.py,F,1,1
+Pysa,Pysa,271,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_multiply_assignment_001_T.py && !binary_expression_multiply_assignment_002_F.py,binary_expression_multiply_assignment_001_T.py,T,1,1
+Pysa,Pysa,272,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_namedexpr_basic_001_T.py && !binary_expression_namedexpr_basic_002_F.py,binary_expression_namedexpr_basic_002_F.py,F,1,0
+Pysa,Pysa,272,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_namedexpr_basic_001_T.py && !binary_expression_namedexpr_basic_002_F.py,binary_expression_namedexpr_basic_001_T.py,T,0,0
+Pysa,Pysa,273,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_power_assignment_001_T.py && !binary_expression_power_assignment_002_F.py,binary_expression_power_assignment_002_F.py,F,1,1
+Pysa,Pysa,273,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_power_assignment_001_T.py && !binary_expression_power_assignment_002_F.py,binary_expression_power_assignment_001_T.py,T,1,1
+Pysa,Pysa,274,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_right_shift_001_T.py && !binary_expression_right_shift_002_F.py,binary_expression_right_shift_002_F.py,F,1,1
+Pysa,Pysa,274,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_right_shift_001_T.py && !binary_expression_right_shift_002_F.py,binary_expression_right_shift_001_T.py,T,1,1
+Pysa,Pysa,275,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_sub_001_T.py && !binary_expression_sub_002_F.py,binary_expression_sub_002_F.py,F,1,1
+Pysa,Pysa,275,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_sub_001_T.py && !binary_expression_sub_002_F.py,binary_expression_sub_001_T.py,T,1,1
+Pysa,Pysa,276,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_subtract_assignment_001_T.py && !binary_expression_subtract_assignment_002_F.py,binary_expression_subtract_assignment_002_F.py,F,1,1
+Pysa,Pysa,276,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_subtract_assignment_001_T.py && !binary_expression_subtract_assignment_002_F.py,binary_expression_subtract_assignment_001_T.py,T,1,1
+Pysa,Pysa,277,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_and_001_T.py && !bitwise_expression_and_002_F.py,bitwise_expression_and_002_F.py,F,1,1
+Pysa,Pysa,277,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_and_001_T.py && !bitwise_expression_and_002_F.py,bitwise_expression_and_001_T.py,T,1,1
+Pysa,Pysa,278,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_lsh_001_T.py && !bitwise_expression_lsh_002_F.py,bitwise_expression_lsh_002_F.py,F,1,1
+Pysa,Pysa,278,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_lsh_001_T.py && !bitwise_expression_lsh_002_F.py,bitwise_expression_lsh_001_T.py,T,1,1
+Pysa,Pysa,279,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_not_001_T.py && !bitwise_expression_not_002_F.py,bitwise_expression_not_002_F.py,F,1,1
+Pysa,Pysa,279,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_not_001_T.py && !bitwise_expression_not_002_F.py,bitwise_expression_not_001_T.py,T,1,1
+Pysa,Pysa,280,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_or_001_T.py && !bitwise_expression_or_002_F.py,bitwise_expression_or_002_F.py,F,1,1
+Pysa,Pysa,280,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_or_001_T.py && !bitwise_expression_or_002_F.py,bitwise_expression_or_001_T.py,T,1,1
+Pysa,Pysa,281,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_rsh_001_T.py && !bitwise_expression_rsh_002_F.py,bitwise_expression_rsh_002_F.py,F,1,1
+Pysa,Pysa,281,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_rsh_001_T.py && !bitwise_expression_rsh_002_F.py,bitwise_expression_rsh_001_T.py,T,1,1
+Pysa,Pysa,282,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_xor_001_T.py && !bitwise_expression_xor_002_F.py,bitwise_expression_xor_002_F.py,F,1,1
+Pysa,Pysa,282,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_xor_001_T.py && !bitwise_expression_xor_002_F.py,bitwise_expression_xor_001_T.py,T,1,1
+Pysa,Pysa,283,完整度->单应用跟踪完整度->表达式->基础表达式,greater_than_equal_001_T.py && !greater_than_equal_002_F.py,greater_than_equal_002_F.py,F,1,1
+Pysa,Pysa,283,完整度->单应用跟踪完整度->表达式->基础表达式,greater_than_equal_001_T.py && !greater_than_equal_002_F.py,greater_than_equal_001_T.py,T,1,1
+Pysa,Pysa,284,完整度->单应用跟踪完整度->表达式->基础表达式,less_than_equal_001_T.py && !less_than_equal_002_F.py,less_than_equal_002_F.py,F,1,1
+Pysa,Pysa,284,完整度->单应用跟踪完整度->表达式->基础表达式,less_than_equal_001_T.py && !less_than_equal_002_F.py,less_than_equal_001_T.py,T,1,1
+Pysa,Pysa,285,完整度->单应用跟踪完整度->表达式->基础表达式,logic_expression_or_001_T.py && !logic_expression_or_002_F.py,logic_expression_or_002_F.py,F,0,0
+Pysa,Pysa,285,完整度->单应用跟踪完整度->表达式->基础表达式,logic_expression_or_001_T.py && !logic_expression_or_002_F.py,logic_expression_or_001_T.py,T,1,0
+Pysa,Pysa,286,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_equal_001_T.py && !relation_expression_equal_002_F.py,relation_expression_equal_002_F.py,F,0,0
+Pysa,Pysa,286,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_equal_001_T.py && !relation_expression_equal_002_F.py,relation_expression_equal_001_T.py,T,1,0
+Pysa,Pysa,287,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_greater_001_T.py && !relation_expression_greater_002_F.py,relation_expression_greater_002_F.py,F,0,0
+Pysa,Pysa,287,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_greater_001_T.py && !relation_expression_greater_002_F.py,relation_expression_greater_001_T.py,T,1,0
+Pysa,Pysa,288,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_in_001_T.py && !relation_expression_in_002_F.py,relation_expression_in_002_F.py,F,0,0
+Pysa,Pysa,288,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_in_001_T.py && !relation_expression_in_002_F.py,relation_expression_in_001_T.py,T,1,0
+Pysa,Pysa,289,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_is_001_T.py && !relation_expression_is_002_F.py,relation_expression_is_002_F.py,F,0,0
+Pysa,Pysa,289,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_is_001_T.py && !relation_expression_is_002_F.py,relation_expression_is_001_T.py,T,1,0
+Pysa,Pysa,290,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_is_not_001_T.py && !relation_expression_is_not_002_F.py,relation_expression_is_not_002_F.py,F,0,0
+Pysa,Pysa,290,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_is_not_001_T.py && !relation_expression_is_not_002_F.py,relation_expression_is_not_001_T.py,T,1,0
+Pysa,Pysa,291,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_less_001_T.py && !relation_expression_less_002_F.py,relation_expression_less_002_F.py,F,0,0
+Pysa,Pysa,291,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_less_001_T.py && !relation_expression_less_002_F.py,relation_expression_less_001_T.py,T,1,0
+Pysa,Pysa,292,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_not_equal_001_T.py && !relation_expression_not_equal_002_F.py,relation_expression_not_equal_002_F.py,F,0,0
+Pysa,Pysa,292,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_not_equal_001_T.py && !relation_expression_not_equal_002_F.py,relation_expression_not_equal_001_T.py,T,1,0
+Pysa,Pysa,293,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_not_in_001_T.py && !relation_expression_not_in_002_F.py,relation_expression_not_in_002_F.py,F,0,0
+Pysa,Pysa,293,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_not_in_001_T.py && !relation_expression_not_in_002_F.py,relation_expression_not_in_001_T.py,T,1,0
+Pysa,Pysa,294,完整度->单应用跟踪完整度->表达式->基础表达式,unary_expression_not_001_T.py && !unary_expression_not_002_F.py,unary_expression_not_002_F.py,F,0,0
+Pysa,Pysa,294,完整度->单应用跟踪完整度->表达式->基础表达式,unary_expression_not_001_T.py && !unary_expression_not_002_F.py,unary_expression_not_001_T.py,T,1,0
+Pysa,Pysa,295,完整度->单应用跟踪完整度->表达式->基础表达式,unary_expression_uadd_001_T.py && !unary_expression_uadd_002_F.py,unary_expression_uadd_002_F.py,F,1,1
+Pysa,Pysa,295,完整度->单应用跟踪完整度->表达式->基础表达式,unary_expression_uadd_001_T.py && !unary_expression_uadd_002_F.py,unary_expression_uadd_001_T.py,T,1,1
+Pysa,Pysa,296,完整度->单应用跟踪完整度->表达式->基础表达式,unary_expression_usub_001_T.py && !unary_expression_usub_002_F.py,unary_expression_usub_002_F.py,F,1,1
+Pysa,Pysa,296,完整度->单应用跟踪完整度->表达式->基础表达式,unary_expression_usub_001_T.py && !unary_expression_usub_002_F.py,unary_expression_usub_001_T.py,T,1,1
+Pysa,Pysa,297,完整度->单应用跟踪完整度->表达式->条件表达式,conditional_expression_001_T.py && !conditional_expression_002_F.py,conditional_expression_002_F.py,F,1,1
+Pysa,Pysa,297,完整度->单应用跟踪完整度->表达式->条件表达式,conditional_expression_001_T.py && !conditional_expression_002_F.py,conditional_expression_001_T.py,T,1,1
+Pysa,Pysa,298,完整度->单应用跟踪完整度->表达式->条件表达式,logical_and_001_T.py && !logical_and_002_F.py,logical_and_002_F.py,F,0,0
+Pysa,Pysa,298,完整度->单应用跟踪完整度->表达式->条件表达式,logical_and_001_T.py && !logical_and_002_F.py,logical_and_001_T.py,T,1,0
+Pysa,Pysa,299,完整度->单应用跟踪完整度->表达式->条件表达式,logical_or_001_T.py && !logical_or_002_F.py,logical_or_002_F.py,F,0,0
+Pysa,Pysa,299,完整度->单应用跟踪完整度->表达式->条件表达式,logical_or_001_T.py && !logical_or_002_F.py,logical_or_001_T.py,T,1,0
+Pysa,Pysa,300,完整度->单应用跟踪完整度->表达式->类型转换,bool_conversion_001_T.py && !bool_conversion_002_F.py,bool_conversion_002_F.py,F,1,1
+Pysa,Pysa,300,完整度->单应用跟踪完整度->表达式->类型转换,bool_conversion_001_T.py && !bool_conversion_002_F.py,bool_conversion_001_T.py,T,1,1
+Pysa,Pysa,301,完整度->单应用跟踪完整度->表达式->类型转换,float_truncate_001_T.py && !float_truncate_002_F.py,float_truncate_002_F.py,F,1,1
+Pysa,Pysa,301,完整度->单应用跟踪完整度->表达式->类型转换,float_truncate_001_T.py && !float_truncate_002_F.py,float_truncate_001_T.py,T,1,1
+Pysa,Pysa,302,完整度->单应用跟踪完整度->表达式->类型转换,int_truncate_001_T.py && !int_truncate_002_F.py,int_truncate_002_F.py,F,1,1
+Pysa,Pysa,302,完整度->单应用跟踪完整度->表达式->类型转换,int_truncate_001_T.py && !int_truncate_002_F.py,int_truncate_001_T.py,T,1,1
+Pysa,Pysa,303,完整度->单应用跟踪完整度->表达式->类型转换,str_conversion_001_T.py && !str_conversion_002_F.py,str_conversion_002_F.py,F,1,1
+Pysa,Pysa,303,完整度->单应用跟踪完整度->表达式->类型转换,str_conversion_001_T.py && !str_conversion_002_F.py,str_conversion_001_T.py,T,1,1
+Pysa,Pysa,304,完整度->单应用跟踪完整度->表达式->类型转换,type_cast_001_T.py && !type_cast_002_F.py,type_cast_002_F.py,F,0,0
+Pysa,Pysa,304,完整度->单应用跟踪完整度->表达式->类型转换,type_cast_001_T.py && !type_cast_002_F.py,type_cast_001_T.py,T,1,0
+Pysa,Pysa,305,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_001_T.py && !del_expression_002_F.py,del_expression_002_F.py,F,1,1
+Pysa,Pysa,305,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_001_T.py && !del_expression_002_F.py,del_expression_001_T.py,T,1,1
+Pysa,Pysa,306,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_003_T.py && !del_expression_004_F.py,del_expression_004_F.py,F,1,0
+Pysa,Pysa,306,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_003_T.py && !del_expression_004_F.py,del_expression_003_T.py,T,0,0
+Pysa,Pysa,307,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_005_T.py && !del_expression_006_F.py,del_expression_006_F.py,F,1,0
+Pysa,Pysa,307,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_005_T.py && !del_expression_006_F.py,del_expression_005_T.py,T,0,0
+Pysa,Pysa,308,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_007_T.py && !del_expression_008_F.py,del_expression_008_F.py,F,1,0
+Pysa,Pysa,308,完整度->单应用跟踪完整度->表达式->语言特有的表达式,del_expression_007_T.py && !del_expression_008_F.py,del_expression_007_T.py,T,0,0
+Pysa,Pysa,309,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_001_T.py && !destructuring_assignment_002_F.py,destructuring_assignment_002_F.py,F,1,1
+Pysa,Pysa,309,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_001_T.py && !destructuring_assignment_002_F.py,destructuring_assignment_001_T.py,T,1,1
+Pysa,Pysa,310,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_003_T.py && !destructuring_assignment_004_F.py,destructuring_assignment_004_F.py,F,0,0
+Pysa,Pysa,310,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_003_T.py && !destructuring_assignment_004_F.py,destructuring_assignment_003_T.py,T,1,0
+Pysa,Pysa,311,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_005_T.py && !destructuring_assignment_006_F.py,destructuring_assignment_006_F.py,F,1,1
+Pysa,Pysa,311,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_005_T.py && !destructuring_assignment_006_F.py,destructuring_assignment_005_T.py,T,1,1
+Pysa,Pysa,312,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_007_T.py && !destructuring_assignment_008_F.py,destructuring_assignment_008_F.py,F,1,1
+Pysa,Pysa,312,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_007_T.py && !destructuring_assignment_008_F.py,destructuring_assignment_007_T.py,T,1,1
+Pysa,Pysa,313,完整度->单应用跟踪完整度->表达式->语言特有的表达式,enum_001_T.py && !enum_002_F.py,enum_002_F.py,F,1,0
+Pysa,Pysa,313,完整度->单应用跟踪完整度->表达式->语言特有的表达式,enum_001_T.py && !enum_002_F.py,enum_001_T.py,T,0,0
+Pysa,Pysa,314,完整度->单应用跟踪完整度->表达式->语言特有的表达式,exponentiation_operator_001_T.py && !exponentiation_operator_002_F.py,exponentiation_operator_002_F.py,F,1,1
+Pysa,Pysa,314,完整度->单应用跟踪完整度->表达式->语言特有的表达式,exponentiation_operator_001_T.py && !exponentiation_operator_002_F.py,exponentiation_operator_001_T.py,T,1,1
+Pysa,Pysa,315,完整度->单应用跟踪完整度->表达式->语言特有的表达式,list_comprehension_001_T.py && !list_comprehension_002_F.py,list_comprehension_002_F.py,F,0,0
+Pysa,Pysa,315,完整度->单应用跟踪完整度->表达式->语言特有的表达式,list_comprehension_001_T.py && !list_comprehension_002_F.py,list_comprehension_001_T.py,T,1,0
+Pysa,Pysa,316,完整度->单应用跟踪完整度->表达式->语言特有的表达式,map_comprehension_001_T.py && !map_comprehension_002_F.py,map_comprehension_002_F.py,F,1,1
+Pysa,Pysa,316,完整度->单应用跟踪完整度->表达式->语言特有的表达式,map_comprehension_001_T.py && !map_comprehension_002_F.py,map_comprehension_001_T.py,T,1,1
+Pysa,Pysa,317,完整度->单应用跟踪完整度->表达式->语言特有的表达式,multi_target_assignment_001_T.py && !multi_target_assignment_002_F.py,multi_target_assignment_002_F.py,F,1,1
+Pysa,Pysa,317,完整度->单应用跟踪完整度->表达式->语言特有的表达式,multi_target_assignment_001_T.py && !multi_target_assignment_002_F.py,multi_target_assignment_001_T.py,T,1,1
+Pysa,Pysa,318,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_001_T.py && !rest_parameter_002_F.py,rest_parameter_002_F.py,F,1,0
+Pysa,Pysa,318,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_001_T.py && !rest_parameter_002_F.py,rest_parameter_001_T.py,T,0,0
+Pysa,Pysa,319,完整度->单应用跟踪完整度->表达式->语言特有的表达式,set_comprehension_001_T.py && !set_comprehension_002_F.py,set_comprehension_002_F.py,F,1,0
+Pysa,Pysa,319,完整度->单应用跟踪完整度->表达式->语言特有的表达式,set_comprehension_001_T.py && !set_comprehension_002_F.py,set_comprehension_001_T.py,T,0,0
+Pysa,Pysa,320,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_001_T.py && !spread_operator_002_F.py,spread_operator_002_F.py,F,1,0
+Pysa,Pysa,320,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_001_T.py && !spread_operator_002_F.py,spread_operator_001_T.py,T,0,0
+Pysa,Pysa,321,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_003_T.py && !spread_operator_004_F.py,spread_operator_004_F.py,F,1,0
+Pysa,Pysa,321,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_003_T.py && !spread_operator_004_F.py,spread_operator_003_T.py,T,0,0
+Pysa,Pysa,322,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_005_T.py && !spread_operator_006_F.py,spread_operator_006_F.py,F,1,0
+Pysa,Pysa,322,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_005_T.py && !spread_operator_006_F.py,spread_operator_005_T.py,T,0,0
+Pysa,Pysa,323,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_007_T.py && !spread_operator_008_F.py,spread_operator_008_F.py,F,1,0
+Pysa,Pysa,323,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_007_T.py && !spread_operator_008_F.py,spread_operator_007_T.py,T,0,0
+Pysa,Pysa,324,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_001_T.py && !template_literal_002_F.py,template_literal_002_F.py,F,1,1
+Pysa,Pysa,324,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_001_T.py && !template_literal_002_F.py,template_literal_001_T.py,T,1,1
+Pysa,Pysa,325,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_003_T.py && !template_literal_004_F.py,template_literal_004_F.py,F,1,1
+Pysa,Pysa,325,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_003_T.py && !template_literal_004_F.py,template_literal_003_T.py,T,1,1
+Pysa,Pysa,326,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_005_T.py && !template_literal_006_F.py,template_literal_006_F.py,F,1,1
+Pysa,Pysa,326,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_005_T.py && !template_literal_006_F.py,template_literal_005_T.py,T,1,1
+Pysa,Pysa,327,完整度->单应用跟踪完整度->表达式->语言特有的表达式,variable_swap_001_T.py && !variable_swap_002_F.py,variable_swap_002_F.py,F,1,1
+Pysa,Pysa,327,完整度->单应用跟踪完整度->表达式->语言特有的表达式,variable_swap_001_T.py && !variable_swap_002_F.py,variable_swap_001_T.py,T,1,1

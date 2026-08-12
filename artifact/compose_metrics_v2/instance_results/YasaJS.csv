@@ -1,0 +1,377 @@
+﻿tool,sheet,pair_row,pair_name,compose_expression,file_name,expected_label,is_correct,pair_passed
+YasaJS,YasaJS,2,准确度->上下文敏感->多次调用,multi_invoke_001_T.js && !multi_invoke_002_F.js,multi_invoke_002_F.js,F,1,1
+YasaJS,YasaJS,2,准确度->上下文敏感->多次调用,multi_invoke_001_T.js && !multi_invoke_002_F.js,multi_invoke_001_T.js,T,1,1
+YasaJS,YasaJS,3,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_001_T.js && !argument_passing_value_002_F.js,argument_passing_value_002_F.js,F,1,1
+YasaJS,YasaJS,3,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_001_T.js && !argument_passing_value_002_F.js,argument_passing_value_001_T.js,T,1,1
+YasaJS,YasaJS,4,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_003_T.js && !argument_passing_value_004_F.js,argument_passing_value_004_F.js,F,1,1
+YasaJS,YasaJS,4,准确度->上下文敏感分析->参数/返回值传递,argument_passing_value_003_T.js && !argument_passing_value_004_F.js,argument_passing_value_003_T.js,T,1,1
+YasaJS,YasaJS,5,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_001_T.js && !return_value_passing_002_F.js,return_value_passing_002_F.js,F,1,1
+YasaJS,YasaJS,5,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_001_T.js && !return_value_passing_002_F.js,return_value_passing_001_T.js,T,1,1
+YasaJS,YasaJS,6,准确度->上下文敏感分析->多态->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,polymorphism_no_solver_001_T.js && !polymorphism_no_solver_002_F.js,polymorphism_no_solver_002_F.js,F,1,1
+YasaJS,YasaJS,6,准确度->上下文敏感分析->多态->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,polymorphism_no_solver_001_T.js && !polymorphism_no_solver_002_F.js,polymorphism_no_solver_001_T.js,T,1,1
+YasaJS,YasaJS,7,准确度->上下文敏感分析->多态->能够对上下文条件进行求解，以区分不同执行路径的状态,polymorphism_001_T.js && !polymorphism_002_F.js,polymorphism_002_F.js,F,1,0
+YasaJS,YasaJS,7,准确度->上下文敏感分析->多态->能够对上下文条件进行求解，以区分不同执行路径的状态,polymorphism_001_T.js && !polymorphism_002_F.js,polymorphism_001_T.js,T,0,0
+YasaJS,YasaJS,8,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_001_T.js && !array_no_solver_002_F.js,array_no_solver_002_F.js,F,1,1
+YasaJS,YasaJS,8,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_001_T.js && !array_no_solver_002_F.js,array_no_solver_001_T.js,T,1,1
+YasaJS,YasaJS,9,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_003_T.js && !array_no_solver_004_F.js,array_no_solver_004_F.js,F,1,1
+YasaJS,YasaJS,9,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),array_no_solver_003_T.js && !array_no_solver_004_F.js,array_no_solver_003_T.js,T,1,1
+YasaJS,YasaJS,10,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_001_T.js && !map_field_sensitive_002_F.js && !map_field_sensitive_003_F.js,map_field_sensitive_002_F.js,F,1,1
+YasaJS,YasaJS,10,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_001_T.js && !map_field_sensitive_002_F.js && !map_field_sensitive_003_F.js,map_field_sensitive_003_F.js,F,1,1
+YasaJS,YasaJS,10,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_001_T.js && !map_field_sensitive_002_F.js && !map_field_sensitive_003_F.js,map_field_sensitive_001_T.js,T,1,1
+YasaJS,YasaJS,11,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_004_T.js && !map_field_sensitive_005_F.js,map_field_sensitive_005_F.js,F,1,1
+YasaJS,YasaJS,11,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_004_T.js && !map_field_sensitive_005_F.js,map_field_sensitive_004_T.js,T,1,1
+YasaJS,YasaJS,12,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_006_T.js && !map_field_sensitive_007_F.js,map_field_sensitive_007_F.js,F,1,1
+YasaJS,YasaJS,12,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_006_T.js && !map_field_sensitive_007_F.js,map_field_sensitive_006_T.js,T,1,1
+YasaJS,YasaJS,13,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_008_T.js && !map_field_sensitive_009_F.js,map_field_sensitive_009_F.js,F,1,1
+YasaJS,YasaJS,13,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),map_field_sensitive_008_T.js && !map_field_sensitive_009_F.js,map_field_sensitive_008_T.js,T,1,1
+YasaJS,YasaJS,14,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),rest_parameter_no_solver_001_T.js && !rest_parameter_no_solver_002_F.js,rest_parameter_no_solver_002_F.js,F,1,1
+YasaJS,YasaJS,14,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),rest_parameter_no_solver_001_T.js && !rest_parameter_no_solver_002_F.js,rest_parameter_no_solver_001_T.js,T,1,1
+YasaJS,YasaJS,15,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_001_T.js && !spread_operator_no_solver_002_F.js,spread_operator_no_solver_002_F.js,F,1,1
+YasaJS,YasaJS,15,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_001_T.js && !spread_operator_no_solver_002_F.js,spread_operator_no_solver_001_T.js,T,1,1
+YasaJS,YasaJS,16,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_003_T.js && !spread_operator_no_solver_004_F.js,spread_operator_no_solver_004_F.js,F,1,1
+YasaJS,YasaJS,16,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),spread_operator_no_solver_003_T.js && !spread_operator_no_solver_004_F.js,spread_operator_no_solver_003_T.js,T,1,1
+YasaJS,YasaJS,17,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,array_solver_001_T.js && !array_solver_002_F.js,array_solver_002_F.js,F,1,0
+YasaJS,YasaJS,17,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值非数字的场景，能够区分不同索引上特定元素的状态（需要求解）,array_solver_001_T.js && !array_solver_002_F.js,array_solver_001_T.js,T,0,0
+YasaJS,YasaJS,18,准确度->对象敏感与域敏感分析->区分不同类对象,constructor_obj_001_T.js && !constructor_obj_002_F.js,constructor_obj_002_F.js,F,1,1
+YasaJS,YasaJS,18,准确度->对象敏感与域敏感分析->区分不同类对象,constructor_obj_001_T.js && !constructor_obj_002_F.js,constructor_obj_001_T.js,T,1,1
+YasaJS,YasaJS,19,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,!constructor_field_003_F.js && constructor_field_004_T.js,constructor_field_003_F.js,F,1,1
+YasaJS,YasaJS,19,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,!constructor_field_003_F.js && constructor_field_004_T.js,constructor_field_004_T.js,T,1,1
+YasaJS,YasaJS,20,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_001_T.js && !constructor_field_002_F.js,constructor_field_002_F.js,F,1,1
+YasaJS,YasaJS,20,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,constructor_field_001_T.js && !constructor_field_002_F.js,constructor_field_001_T.js,T,1,1
+YasaJS,YasaJS,21,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_001_T.js && !field_len_002_F.js,field_len_002_F.js,F,1,1
+YasaJS,YasaJS,21,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_001_T.js && !field_len_002_F.js,field_len_001_T.js,T,1,1
+YasaJS,YasaJS,22,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_003_T.js && !field_len_004_F.js,field_len_004_F.js,F,1,1
+YasaJS,YasaJS,22,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_003_T.js && !field_len_004_F.js,field_len_003_T.js,T,1,1
+YasaJS,YasaJS,23,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_005_T.js && !field_len_006_F.js,field_len_006_F.js,F,1,1
+YasaJS,YasaJS,23,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,field_len_005_T.js && !field_len_006_F.js,field_len_005_T.js,T,1,1
+YasaJS,YasaJS,24,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,array_multidimensional_collection_001_T.js && !array_multidimensional_collection_002_F.js,array_multidimensional_collection_002_F.js,F,1,1
+YasaJS,YasaJS,24,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,array_multidimensional_collection_001_T.js && !array_multidimensional_collection_002_F.js,array_multidimensional_collection_001_T.js,T,1,1
+YasaJS,YasaJS,25,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_001_T.js && !array_object_sensitive_002_F.js,array_object_sensitive_002_F.js,F,1,1
+YasaJS,YasaJS,25,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_001_T.js && !array_object_sensitive_002_F.js,array_object_sensitive_001_T.js,T,1,1
+YasaJS,YasaJS,26,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_003_T.js && !array_object_sensitive_004_F.js,array_object_sensitive_004_F.js,F,1,1
+YasaJS,YasaJS,26,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_003_T.js && !array_object_sensitive_004_F.js,array_object_sensitive_003_T.js,T,1,1
+YasaJS,YasaJS,27,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_005_T.js && !array_object_sensitive_006_F.js,array_object_sensitive_006_F.js,F,1,1
+YasaJS,YasaJS,27,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,array_object_sensitive_005_T.js && !array_object_sensitive_006_F.js,array_object_sensitive_005_T.js,T,1,1
+YasaJS,YasaJS,28,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_001_T.js && !map_object_sensitive_002_F.js,map_object_sensitive_002_F.js,F,1,1
+YasaJS,YasaJS,28,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_001_T.js && !map_object_sensitive_002_F.js,map_object_sensitive_001_T.js,T,1,1
+YasaJS,YasaJS,29,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_003_T.js && !map_object_sensitive_004_F.js,map_object_sensitive_004_F.js,F,1,1
+YasaJS,YasaJS,29,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_003_T.js && !map_object_sensitive_004_F.js,map_object_sensitive_003_T.js,T,1,1
+YasaJS,YasaJS,30,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_005_T.js && !map_object_sensitive_006_F.js,map_object_sensitive_006_F.js,F,1,1
+YasaJS,YasaJS,30,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,map_object_sensitive_005_T.js && !map_object_sensitive_006_F.js,map_object_sensitive_005_T.js,T,1,1
+YasaJS,YasaJS,31,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_001_T.js && !set_object_sensitive_002_F.js,set_object_sensitive_002_F.js,F,1,1
+YasaJS,YasaJS,31,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_001_T.js && !set_object_sensitive_002_F.js,set_object_sensitive_001_T.js,T,1,1
+YasaJS,YasaJS,32,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_003_T.js && !set_object_sensitive_004_F.js,set_object_sensitive_004_F.js,F,1,1
+YasaJS,YasaJS,32,准确度->对象敏感与域敏感分析->区分字典/列表/数组的不同元素,set_object_sensitive_003_T.js && !set_object_sensitive_004_F.js,set_object_sensitive_003_T.js,T,1,1
+YasaJS,YasaJS,33,准确度->流敏感分析->常规顺序执行语句,assign_expression_stmt_001_T.js && !assign_expression_stmt_002_F.js,assign_expression_stmt_002_F.js,F,1,1
+YasaJS,YasaJS,33,准确度->流敏感分析->常规顺序执行语句,assign_expression_stmt_001_T.js && !assign_expression_stmt_002_F.js,assign_expression_stmt_001_T.js,T,1,1
+YasaJS,YasaJS,34,准确度->流敏感分析->异步执行,asynchronous_await_001_T.js && !asynchronous_await_002_F.js,asynchronous_await_002_F.js,F,1,1
+YasaJS,YasaJS,34,准确度->流敏感分析->异步执行,asynchronous_await_001_T.js && !asynchronous_await_002_F.js,asynchronous_await_001_T.js,T,1,1
+YasaJS,YasaJS,35,准确度->流敏感分析->循环顺序执行语句,dowhile_body_loop_stmt_001_T.js && !dowhile_body_loop_stmt_002_F.js,dowhile_body_loop_stmt_002_F.js,F,0,0
+YasaJS,YasaJS,35,准确度->流敏感分析->循环顺序执行语句,dowhile_body_loop_stmt_001_T.js && !dowhile_body_loop_stmt_002_F.js,dowhile_body_loop_stmt_001_T.js,T,1,0
+YasaJS,YasaJS,36,准确度->流敏感分析->循环顺序执行语句,for_001_T.js && !for_002_F.js,for_002_F.js,F,0,0
+YasaJS,YasaJS,36,准确度->流敏感分析->循环顺序执行语句,for_001_T.js && !for_002_F.js,for_001_T.js,T,1,0
+YasaJS,YasaJS,37,准确度->流敏感分析->循环顺序执行语句,for_003_T.js && !for_004_F.js,for_004_F.js,F,1,1
+YasaJS,YasaJS,37,准确度->流敏感分析->循环顺序执行语句,for_003_T.js && !for_004_F.js,for_003_T.js,T,1,1
+YasaJS,YasaJS,38,准确度->路径敏感分析->异常抛出和捕获,exception_throw_001_T.js && !exception_throw_002_F.js && exception_throw_003_T.js,exception_throw_002_F.js,F,0,0
+YasaJS,YasaJS,38,准确度->路径敏感分析->异常抛出和捕获,exception_throw_001_T.js && !exception_throw_002_F.js && exception_throw_003_T.js,exception_throw_001_T.js,T,1,0
+YasaJS,YasaJS,38,准确度->路径敏感分析->异常抛出和捕获,exception_throw_001_T.js && !exception_throw_002_F.js && exception_throw_003_T.js,exception_throw_003_T.js,T,1,0
+YasaJS,YasaJS,41,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,!conditional_switch_no_solver_003_F.js && conditional_switch_no_solver_004_T.js,conditional_switch_no_solver_003_F.js,F,1,1
+YasaJS,YasaJS,41,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,!conditional_switch_no_solver_003_F.js && conditional_switch_no_solver_004_T.js,conditional_switch_no_solver_004_T.js,T,1,1
+YasaJS,YasaJS,42,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,conditional_if_no_solver_003_T.js && !conditional_if_no_solver_004_F.js,conditional_if_no_solver_004_F.js,F,0,0
+YasaJS,YasaJS,42,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,conditional_if_no_solver_003_T.js && !conditional_if_no_solver_004_F.js,conditional_if_no_solver_003_T.js,T,1,0
+YasaJS,YasaJS,43,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!conditional_switch_solver_001_F.js && conditional_switch_solver_002_T.js,conditional_switch_solver_001_F.js,F,0,0
+YasaJS,YasaJS,43,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!conditional_switch_solver_001_F.js && conditional_switch_solver_002_T.js,conditional_switch_solver_002_T.js,T,1,0
+YasaJS,YasaJS,44,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!while_body_solver_001_F.js && while_body_solver_002_T.js,while_body_solver_001_F.js,F,0,0
+YasaJS,YasaJS,44,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,!while_body_solver_001_F.js && while_body_solver_002_T.js,while_body_solver_002_T.js,T,0,0
+YasaJS,YasaJS,45,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,conditional_if_solver_001_T.js && !conditional_if_solver_002_F.js,conditional_if_solver_002_F.js,F,0,0
+YasaJS,YasaJS,45,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,conditional_if_solver_001_T.js && !conditional_if_solver_002_F.js,conditional_if_solver_001_T.js,T,1,0
+YasaJS,YasaJS,46,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,for_body_solver_001_T.js && !for_body_solver_002_F.js,for_body_solver_002_F.js,F,0,0
+YasaJS,YasaJS,46,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,for_body_solver_001_T.js && !for_body_solver_002_F.js,for_body_solver_001_T.js,T,0,0
+YasaJS,YasaJS,47,准确度->路径敏感分析->跳转语句,!break_001_F.js && break_002_T.js,break_001_F.js,F,0,0
+YasaJS,YasaJS,47,准确度->路径敏感分析->跳转语句,!break_001_F.js && break_002_T.js,break_002_T.js,T,1,0
+YasaJS,YasaJS,48,准确度->路径敏感分析->跳转语句,!break_label_001_F.js && break_label_002_T.js,break_label_001_F.js,F,1,0
+YasaJS,YasaJS,48,准确度->路径敏感分析->跳转语句,!break_label_001_F.js && break_label_002_T.js,break_label_002_T.js,T,0,0
+YasaJS,YasaJS,49,准确度->路径敏感分析->跳转语句,continue_001_T.js && !continue_002_F.js,continue_002_F.js,F,0,0
+YasaJS,YasaJS,49,准确度->路径敏感分析->跳转语句,continue_001_T.js && !continue_002_F.js,continue_001_T.js,T,1,0
+YasaJS,YasaJS,50,准确度->路径敏感分析->跳转语句,return_001_T.js && !return_002_F.js,return_002_F.js,F,1,1
+YasaJS,YasaJS,50,准确度->路径敏感分析->跳转语句,return_001_T.js && !return_002_F.js,return_001_T.js,T,1,1
+YasaJS,YasaJS,51,完整度->动态特性跟踪完整度->反射调用,!dynamic_call_reflect_001_F.js && dynamic_call_reflect_002_T.js,dynamic_call_reflect_001_F.js,F,1,1
+YasaJS,YasaJS,51,完整度->动态特性跟踪完整度->反射调用,!dynamic_call_reflect_001_F.js && dynamic_call_reflect_002_T.js,dynamic_call_reflect_002_T.js,T,1,1
+YasaJS,YasaJS,52,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_003_T.js && !dynamic_call_reflect_004_F.js,dynamic_call_reflect_004_F.js,F,1,1
+YasaJS,YasaJS,52,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_003_T.js && !dynamic_call_reflect_004_F.js,dynamic_call_reflect_003_T.js,T,1,1
+YasaJS,YasaJS,53,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_005_T.js && !dynamic_call_reflect_006_F.js,dynamic_call_reflect_006_F.js,F,1,1
+YasaJS,YasaJS,53,完整度->动态特性跟踪完整度->反射调用,dynamic_call_reflect_005_T.js && !dynamic_call_reflect_006_F.js,dynamic_call_reflect_005_T.js,T,1,1
+YasaJS,YasaJS,54,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_001_F.js && anonymous_function_002_T.js,anonymous_function_001_F.js,F,1,1
+YasaJS,YasaJS,54,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_001_F.js && anonymous_function_002_T.js,anonymous_function_002_T.js,T,1,1
+YasaJS,YasaJS,55,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_003_F.js && anonymous_function_004_T.js,anonymous_function_003_F.js,F,1,1
+YasaJS,YasaJS,55,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_003_F.js && anonymous_function_004_T.js,anonymous_function_004_T.js,T,1,1
+YasaJS,YasaJS,56,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_005_F.js && anonymous_function_006_T.js,anonymous_function_005_F.js,F,1,1
+YasaJS,YasaJS,56,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!anonymous_function_005_F.js && anonymous_function_006_T.js,anonymous_function_006_T.js,T,1,1
+YasaJS,YasaJS,57,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_001_F.js && closure_function_002_T.js,closure_function_001_F.js,F,1,1
+YasaJS,YasaJS,57,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_001_F.js && closure_function_002_T.js,closure_function_002_T.js,T,1,1
+YasaJS,YasaJS,58,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_003_F.js && closure_function_004_T.js,closure_function_003_F.js,F,1,1
+YasaJS,YasaJS,58,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_003_F.js && closure_function_004_T.js,closure_function_004_T.js,T,1,1
+YasaJS,YasaJS,59,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_005_F.js && !closure_function_006_F.js && closure_function_007_T.js,closure_function_005_F.js,F,1,1
+YasaJS,YasaJS,59,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_005_F.js && !closure_function_006_F.js && closure_function_007_T.js,closure_function_006_F.js,F,1,1
+YasaJS,YasaJS,59,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_005_F.js && !closure_function_006_F.js && closure_function_007_T.js,closure_function_007_T.js,T,1,1
+YasaJS,YasaJS,60,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_008_F.js && closure_function_009_T.js,closure_function_008_F.js,F,1,1
+YasaJS,YasaJS,60,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_008_F.js && closure_function_009_T.js,closure_function_009_T.js,T,1,1
+YasaJS,YasaJS,61,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_010_F.js && closure_function_011_T.js,closure_function_010_F.js,F,1,1
+YasaJS,YasaJS,61,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_010_F.js && closure_function_011_T.js,closure_function_011_T.js,T,1,1
+YasaJS,YasaJS,62,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_012_F.js && closure_function_013_T.js,closure_function_012_F.js,F,1,1
+YasaJS,YasaJS,62,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_012_F.js && closure_function_013_T.js,closure_function_013_T.js,T,1,1
+YasaJS,YasaJS,63,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_014_F.js && closure_function_015_T.js,closure_function_014_F.js,F,1,1
+YasaJS,YasaJS,63,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_014_F.js && closure_function_015_T.js,closure_function_015_T.js,T,1,1
+YasaJS,YasaJS,64,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_016_F.js && closure_function_017_T.js,closure_function_016_F.js,F,1,1
+YasaJS,YasaJS,64,完整度->单应用跟踪完整度->函数和方法调用->匿名函数/闭包,!closure_function_016_F.js && closure_function_017_T.js,closure_function_017_T.js,T,1,1
+YasaJS,YasaJS,65,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_default_value_001_F.js && argument_passing_default_value_002_T.js,argument_passing_default_value_001_F.js,F,1,1
+YasaJS,YasaJS,65,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_default_value_001_F.js && argument_passing_default_value_002_T.js,argument_passing_default_value_002_T.js,T,1,1
+YasaJS,YasaJS,66,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_001_F.js && argument_passing_normal_value_002_T.js,argument_passing_normal_value_001_F.js,F,1,1
+YasaJS,YasaJS,66,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_001_F.js && argument_passing_normal_value_002_T.js,argument_passing_normal_value_002_T.js,T,1,1
+YasaJS,YasaJS,67,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_003_F.js && argument_passing_normal_value_004_T.js,argument_passing_normal_value_003_F.js,F,1,1
+YasaJS,YasaJS,67,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_003_F.js && argument_passing_normal_value_004_T.js,argument_passing_normal_value_004_T.js,T,1,1
+YasaJS,YasaJS,68,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_005_F.js && argument_passing_normal_value_006_T.js,argument_passing_normal_value_005_F.js,F,1,1
+YasaJS,YasaJS,68,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_normal_value_005_F.js && argument_passing_normal_value_006_T.js,argument_passing_normal_value_006_T.js,T,1,1
+YasaJS,YasaJS,69,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_001_F.js && argument_passing_reference_002_T.js,argument_passing_reference_001_F.js,F,1,1
+YasaJS,YasaJS,69,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_001_F.js && argument_passing_reference_002_T.js,argument_passing_reference_002_T.js,T,1,1
+YasaJS,YasaJS,70,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_003_F.js && argument_passing_reference_004_T.js,argument_passing_reference_003_F.js,F,1,1
+YasaJS,YasaJS,70,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_003_F.js && argument_passing_reference_004_T.js,argument_passing_reference_004_T.js,T,1,1
+YasaJS,YasaJS,71,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_005_F.js && argument_passing_reference_006_T.js,argument_passing_reference_005_F.js,F,1,1
+YasaJS,YasaJS,71,完整度->单应用跟踪完整度->函数和方法调用->参数传递,!argument_passing_reference_005_F.js && argument_passing_reference_006_T.js,argument_passing_reference_006_T.js,T,1,1
+YasaJS,YasaJS,72,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,json_001_T.js && !json_002_F.js,json_002_F.js,F,1,1
+YasaJS,YasaJS,72,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,json_001_T.js && !json_002_F.js,json_001_T.js,T,1,1
+YasaJS,YasaJS,73,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,string_001_T.js && !string_002_F.js,string_002_F.js,F,1,1
+YasaJS,YasaJS,73,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,string_001_T.js && !string_002_F.js,string_001_T.js,T,1,1
+YasaJS,YasaJS,74,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_001_T.js && !constructor_extends_002_F.js,constructor_extends_002_F.js,F,1,1
+YasaJS,YasaJS,74,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_001_T.js && !constructor_extends_002_F.js,constructor_extends_001_T.js,T,1,1
+YasaJS,YasaJS,75,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_003_T.js && !constructor_extends_004_F.js,constructor_extends_004_F.js,F,1,1
+YasaJS,YasaJS,75,完整度->单应用跟踪完整度->函数和方法调用->方法重写,constructor_extends_003_T.js && !constructor_extends_004_F.js,constructor_extends_003_T.js,T,1,1
+YasaJS,YasaJS,76,完整度->单应用跟踪完整度->函数和方法调用->方法重写,polymorphism_override_001_T.js && !polymorphism_override_002_F.js,polymorphism_override_002_F.js,F,1,1
+YasaJS,YasaJS,76,完整度->单应用跟踪完整度->函数和方法调用->方法重写,polymorphism_override_001_T.js && !polymorphism_override_002_F.js,polymorphism_override_001_T.js,T,1,1
+YasaJS,YasaJS,77,完整度->单应用跟踪完整度->函数和方法调用->方法重写,prototype_extends_001_T.js && !prototype_extends_002_F.js,prototype_extends_002_F.js,F,1,1
+YasaJS,YasaJS,77,完整度->单应用跟踪完整度->函数和方法调用->方法重写,prototype_extends_001_T.js && !prototype_extends_002_F.js,prototype_extends_001_T.js,T,1,1
+YasaJS,YasaJS,78,完整度->单应用跟踪完整度->函数和方法调用->标签函数,!tagged_template_literal_001_F.js && tagged_template_literal_002_T.js,tagged_template_literal_001_F.js,F,1,0
+YasaJS,YasaJS,78,完整度->单应用跟踪完整度->函数和方法调用->标签函数,!tagged_template_literal_001_F.js && tagged_template_literal_002_T.js,tagged_template_literal_002_T.js,T,0,0
+YasaJS,YasaJS,79,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_001_F.js && generator_function_002_T.js,generator_function_001_F.js,F,1,0
+YasaJS,YasaJS,79,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_001_F.js && generator_function_002_T.js,generator_function_002_T.js,T,0,0
+YasaJS,YasaJS,80,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_003_F.js && generator_function_004_T.js,generator_function_003_F.js,F,1,1
+YasaJS,YasaJS,80,完整度->单应用跟踪完整度->函数和方法调用->生成器函数,!generator_function_003_F.js && generator_function_004_T.js,generator_function_004_T.js,T,1,1
+YasaJS,YasaJS,81,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_001_F.js && arrow_function_002_T.js,arrow_function_001_F.js,F,1,1
+YasaJS,YasaJS,81,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_001_F.js && arrow_function_002_T.js,arrow_function_002_T.js,T,1,1
+YasaJS,YasaJS,82,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_003_F.js && arrow_function_004_T.js,arrow_function_003_F.js,F,1,1
+YasaJS,YasaJS,82,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_003_F.js && arrow_function_004_T.js,arrow_function_004_T.js,T,1,1
+YasaJS,YasaJS,83,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_005_F.js && arrow_function_006_T.js,arrow_function_005_F.js,F,1,1
+YasaJS,YasaJS,83,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_005_F.js && arrow_function_006_T.js,arrow_function_006_T.js,T,1,1
+YasaJS,YasaJS,84,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_007_F.js && arrow_function_008_T.js,arrow_function_007_F.js,F,1,1
+YasaJS,YasaJS,84,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_007_F.js && arrow_function_008_T.js,arrow_function_008_T.js,T,1,1
+YasaJS,YasaJS,85,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_009_F.js && arrow_function_010_T.js,arrow_function_009_F.js,F,1,1
+YasaJS,YasaJS,85,完整度->单应用跟踪完整度->函数和方法调用->箭头函数,!arrow_function_009_F.js && arrow_function_010_T.js,arrow_function_010_T.js,T,1,1
+YasaJS,YasaJS,86,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!class_decorator_001_F.js && class_decorator_002_T.js,class_decorator_001_F.js,F,1,0
+YasaJS,YasaJS,86,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!class_decorator_001_F.js && class_decorator_002_T.js,class_decorator_002_T.js,T,0,0
+YasaJS,YasaJS,87,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!class_decorator_003_F.js && class_decorator_004_T.js,class_decorator_003_F.js,F,1,0
+YasaJS,YasaJS,87,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!class_decorator_003_F.js && class_decorator_004_T.js,class_decorator_004_T.js,T,0,0
+YasaJS,YasaJS,88,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!class_member_decorator_001_F.js && class_member_decorator_002_T.js,class_member_decorator_001_F.js,F,1,0
+YasaJS,YasaJS,88,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!class_member_decorator_001_F.js && class_member_decorator_002_T.js,class_member_decorator_002_T.js,T,0,0
+YasaJS,YasaJS,89,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!function_decorator_001_F.js && function_decorator_002_T.js,function_decorator_001_F.js,F,1,1
+YasaJS,YasaJS,89,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!function_decorator_001_F.js && function_decorator_002_T.js,function_decorator_002_T.js,T,1,1
+YasaJS,YasaJS,90,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!function_decorator_003_F.js && function_decorator_004_T.js,function_decorator_003_F.js,F,1,0
+YasaJS,YasaJS,90,完整度->单应用跟踪完整度->函数和方法调用->装饰器函数,!function_decorator_003_F.js && function_decorator_004_T.js,function_decorator_004_T.js,T,0,0
+YasaJS,YasaJS,91,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,!return_normal_value_passing_001_F.js && return_normal_value_passing_002_T.js,return_normal_value_passing_001_F.js,F,1,1
+YasaJS,YasaJS,91,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,!return_normal_value_passing_001_F.js && return_normal_value_passing_002_T.js,return_normal_value_passing_002_T.js,T,1,1
+YasaJS,YasaJS,92,完整度->单应用跟踪完整度->函数和方法调用->链式调用,!chained_call_001_F.js && chained_call_002_T.js,chained_call_001_F.js,F,0,0
+YasaJS,YasaJS,92,完整度->单应用跟踪完整度->函数和方法调用->链式调用,!chained_call_001_F.js && chained_call_002_T.js,chained_call_002_T.js,T,1,0
+YasaJS,YasaJS,93,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_method_001_T.js && !static_method_002_F.js,static_method_002_F.js,F,1,1
+YasaJS,YasaJS,93,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_method_001_T.js && !static_method_002_F.js,static_method_001_T.js,T,1,1
+YasaJS,YasaJS,94,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_001_F.js && higher_order_function_002_T.js,higher_order_function_001_F.js,F,1,1
+YasaJS,YasaJS,94,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_001_F.js && higher_order_function_002_T.js,higher_order_function_002_T.js,T,1,1
+YasaJS,YasaJS,95,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_003_F.js && higher_order_function_004_T.js,higher_order_function_003_F.js,F,1,1
+YasaJS,YasaJS,95,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_003_F.js && higher_order_function_004_T.js,higher_order_function_004_T.js,T,1,1
+YasaJS,YasaJS,96,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_005_F.js && higher_order_function_006_T.js,higher_order_function_005_F.js,F,1,1
+YasaJS,YasaJS,96,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_005_F.js && higher_order_function_006_T.js,higher_order_function_006_T.js,T,1,1
+YasaJS,YasaJS,97,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_007_F.js && higher_order_function_008_T.js,higher_order_function_007_F.js,F,1,1
+YasaJS,YasaJS,97,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_007_F.js && higher_order_function_008_T.js,higher_order_function_008_T.js,T,1,1
+YasaJS,YasaJS,98,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_009_F.js && higher_order_function_010_T.js,higher_order_function_009_F.js,F,1,1
+YasaJS,YasaJS,98,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,!higher_order_function_009_F.js && higher_order_function_010_T.js,higher_order_function_010_T.js,T,1,1
+YasaJS,YasaJS,99,完整度->单应用跟踪完整度->别名,!alias_001_F.js && !alias_002_F.js && alias_003_T.js,alias_001_F.js,F,1,1
+YasaJS,YasaJS,99,完整度->单应用跟踪完整度->别名,!alias_001_F.js && !alias_002_F.js && alias_003_T.js,alias_002_F.js,F,1,1
+YasaJS,YasaJS,99,完整度->单应用跟踪完整度->别名,!alias_001_F.js && !alias_002_F.js && alias_003_T.js,alias_003_T.js,T,1,1
+YasaJS,YasaJS,100,完整度->单应用跟踪完整度->变量作用域->private变量,private_variable_001_T.js && !private_variable_002_F.js,private_variable_002_F.js,F,1,1
+YasaJS,YasaJS,100,完整度->单应用跟踪完整度->变量作用域->private变量,private_variable_001_T.js && !private_variable_002_F.js,private_variable_001_T.js,T,1,1
+YasaJS,YasaJS,101,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_001_T.js && !static_variable_002_F.js,static_variable_002_F.js,F,1,1
+YasaJS,YasaJS,101,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_001_T.js && !static_variable_002_F.js,static_variable_001_T.js,T,1,1
+YasaJS,YasaJS,102,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_003_T.js && !static_variable_004_F.js,static_variable_004_F.js,F,1,1
+YasaJS,YasaJS,102,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_003_T.js && !static_variable_004_F.js,static_variable_003_T.js,T,1,1
+YasaJS,YasaJS,103,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,async_await_001_T.js && !async_await_002_F.js,async_await_002_F.js,F,1,1
+YasaJS,YasaJS,103,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,async_await_001_T.js && !async_await_002_F.js,async_await_001_T.js,T,1,1
+YasaJS,YasaJS,104,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_001_T.js && !asynchronous_promise_002_F.js,asynchronous_promise_002_F.js,F,1,1
+YasaJS,YasaJS,104,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_001_T.js && !asynchronous_promise_002_F.js,asynchronous_promise_001_T.js,T,1,1
+YasaJS,YasaJS,105,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_003_T.js && !asynchronous_promise_004_F.js,asynchronous_promise_004_F.js,F,1,1
+YasaJS,YasaJS,105,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_003_T.js && !asynchronous_promise_004_F.js,asynchronous_promise_003_T.js,T,1,1
+YasaJS,YasaJS,106,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_005_T.js && !asynchronous_promise_006_F.js,asynchronous_promise_006_F.js,F,1,1
+YasaJS,YasaJS,106,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_005_T.js && !asynchronous_promise_006_F.js,asynchronous_promise_005_T.js,T,1,1
+YasaJS,YasaJS,107,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_007_T.js && !asynchronous_promise_008_F.js,asynchronous_promise_008_F.js,F,1,1
+YasaJS,YasaJS,107,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_007_T.js && !asynchronous_promise_008_F.js,asynchronous_promise_007_T.js,T,1,1
+YasaJS,YasaJS,108,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_009_T.js && !asynchronous_promise_010_F.js,asynchronous_promise_010_F.js,F,1,1
+YasaJS,YasaJS,108,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_009_T.js && !asynchronous_promise_010_F.js,asynchronous_promise_009_T.js,T,1,1
+YasaJS,YasaJS,109,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_011_T.js && !asynchronous_promise_012_F.js,asynchronous_promise_012_F.js,F,1,1
+YasaJS,YasaJS,109,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promise_011_T.js && !asynchronous_promise_012_F.js,asynchronous_promise_011_T.js,T,1,1
+YasaJS,YasaJS,110,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promisify_001_T.js && !asynchronous_promisify_002_F.js,asynchronous_promisify_002_F.js,F,1,1
+YasaJS,YasaJS,110,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,asynchronous_promisify_001_T.js && !asynchronous_promisify_002_F.js,asynchronous_promisify_001_T.js,T,1,1
+YasaJS,YasaJS,111,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_catch_001_T.js && !exception_catch_002_F.js,exception_catch_002_F.js,F,1,1
+YasaJS,YasaJS,111,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_catch_001_T.js && !exception_catch_002_F.js,exception_catch_001_T.js,T,1,1
+YasaJS,YasaJS,112,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_catch_003_T.js && !exception_catch_004_F.js,exception_catch_004_F.js,F,1,1
+YasaJS,YasaJS,112,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_catch_003_T.js && !exception_catch_004_F.js,exception_catch_003_T.js,T,1,1
+YasaJS,YasaJS,113,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_finally_001_T.js && !exception_finally_002_F.js,exception_finally_002_F.js,F,1,1
+YasaJS,YasaJS,113,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_finally_001_T.js && !exception_finally_002_F.js,exception_finally_001_T.js,T,1,1
+YasaJS,YasaJS,114,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_001_T.js && !exception_try_002_F.js,exception_try_002_F.js,F,1,1
+YasaJS,YasaJS,114,完整度->单应用跟踪完整度->异常与错误处理->异常抛出与捕获,exception_try_001_T.js && !exception_try_002_F.js,exception_try_001_T.js,T,1,1
+YasaJS,YasaJS,115,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_001_T.js && !cross_class_002_F.js,cross_class_002_F.js,F,1,1
+YasaJS,YasaJS,115,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_001_T.js && !cross_class_002_F.js,cross_class_001_T.js,T,1,1
+YasaJS,YasaJS,116,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_003_T.js && !cross_class_004_F.js,cross_class_004_F.js,F,1,1
+YasaJS,YasaJS,116,完整度->单应用跟踪完整度->接口与类->复杂对象,cross_class_003_T.js && !cross_class_004_F.js,cross_class_003_T.js,T,1,1
+YasaJS,YasaJS,117,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_001_T.js && !simple_object_002_F.js,simple_object_002_F.js,F,1,1
+YasaJS,YasaJS,117,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_001_T.js && !simple_object_002_F.js,simple_object_001_T.js,T,1,1
+YasaJS,YasaJS,118,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_prototype_001_T.js && !simple_object_prototype_002_F.js,simple_object_prototype_002_F.js,F,1,1
+YasaJS,YasaJS,118,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_prototype_001_T.js && !simple_object_prototype_002_F.js,simple_object_prototype_001_T.js,T,1,1
+YasaJS,YasaJS,119,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_prototype_003_T.js && !simple_object_prototype_004_F.js,simple_object_prototype_004_F.js,F,1,1
+YasaJS,YasaJS,119,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_prototype_003_T.js && !simple_object_prototype_004_F.js,simple_object_prototype_003_T.js,T,1,1
+YasaJS,YasaJS,120,完整度->单应用跟踪完整度->数据类型和结构->字典,map_001_T.js && !map_002_F.js,map_002_F.js,F,1,1
+YasaJS,YasaJS,120,完整度->单应用跟踪完整度->数据类型和结构->字典,map_001_T.js && !map_002_F.js,map_001_T.js,T,1,1
+YasaJS,YasaJS,121,完整度->单应用跟踪完整度->数据类型和结构->数组,array_001_T.js && !array_002_F.js,array_002_F.js,F,1,1
+YasaJS,YasaJS,121,完整度->单应用跟踪完整度->数据类型和结构->数组,array_001_T.js && !array_002_F.js,array_001_T.js,T,1,1
+YasaJS,YasaJS,122,完整度->单应用跟踪完整度->数据类型和结构->数组,array_003_T.js && !array_004_F.js,array_004_F.js,F,1,1
+YasaJS,YasaJS,122,完整度->单应用跟踪完整度->数据类型和结构->数组,array_003_T.js && !array_004_F.js,array_003_T.js,T,1,1
+YasaJS,YasaJS,123,完整度->单应用跟踪完整度->数据类型和结构->数组,array_005_T.js && !array_006_F.js,array_006_F.js,F,1,1
+YasaJS,YasaJS,123,完整度->单应用跟踪完整度->数据类型和结构->数组,array_005_T.js && !array_006_F.js,array_005_T.js,T,1,1
+YasaJS,YasaJS,124,完整度->单应用跟踪完整度->数据类型和结构->集合,set_001_T.js && !set_002_F.js,set_002_F.js,F,1,1
+YasaJS,YasaJS,124,完整度->单应用跟踪完整度->数据类型和结构->集合,set_001_T.js && !set_002_F.js,set_001_T.js,T,1,1
+YasaJS,YasaJS,125,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.js || cross_module_001_T/B/cross_module_001_T_b.js) && !(cross_module_002_F/A/cross_module_002_F_a.js || cross_module_002_F/B/cross_module_002_F_b.js),cross_module_002_F/A/cross_module_002_F_a.js,F,1,0
+YasaJS,YasaJS,125,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.js || cross_module_001_T/B/cross_module_001_T_b.js) && !(cross_module_002_F/A/cross_module_002_F_a.js || cross_module_002_F/B/cross_module_002_F_b.js),cross_module_002_F/B/cross_module_002_F_b.js,F,1,0
+YasaJS,YasaJS,125,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.js || cross_module_001_T/B/cross_module_001_T_b.js) && !(cross_module_002_F/A/cross_module_002_F_a.js || cross_module_002_F/B/cross_module_002_F_b.js),cross_module_001_T/A/cross_module_001_T_a.js,T,0,0
+YasaJS,YasaJS,125,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_001_T/A/cross_module_001_T_a.js || cross_module_001_T/B/cross_module_001_T_b.js) && !(cross_module_002_F/A/cross_module_002_F_a.js || cross_module_002_F/B/cross_module_002_F_b.js),cross_module_001_T/B/cross_module_001_T_b.js,T,0,0
+YasaJS,YasaJS,126,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.js || cross_module_003_T/B/cross_module_003_T_b.js) && !(cross_module_004_F/A/cross_module_004_F_a.js || cross_module_004_F/B/cross_module_004_F_b.js),cross_module_004_F/A/cross_module_004_F_a.js,F,1,0
+YasaJS,YasaJS,126,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.js || cross_module_003_T/B/cross_module_003_T_b.js) && !(cross_module_004_F/A/cross_module_004_F_a.js || cross_module_004_F/B/cross_module_004_F_b.js),cross_module_004_F/B/cross_module_004_F_b.js,F,1,0
+YasaJS,YasaJS,126,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.js || cross_module_003_T/B/cross_module_003_T_b.js) && !(cross_module_004_F/A/cross_module_004_F_a.js || cross_module_004_F/B/cross_module_004_F_b.js),cross_module_003_T/A/cross_module_003_T_a.js,T,0,0
+YasaJS,YasaJS,126,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_003_T/A/cross_module_003_T_a.js || cross_module_003_T/B/cross_module_003_T_b.js) && !(cross_module_004_F/A/cross_module_004_F_a.js || cross_module_004_F/B/cross_module_004_F_b.js),cross_module_003_T/B/cross_module_003_T_b.js,T,0,0
+YasaJS,YasaJS,127,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.js || cross_module_005_T/B/cross_module_005_T_b.js) && !(cross_module_006_F/A/cross_module_006_F_a.js || cross_module_006_F/B/cross_module_006_F_b.js),cross_module_006_F/A/cross_module_006_F_a.js,F,1,0
+YasaJS,YasaJS,127,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.js || cross_module_005_T/B/cross_module_005_T_b.js) && !(cross_module_006_F/A/cross_module_006_F_a.js || cross_module_006_F/B/cross_module_006_F_b.js),cross_module_006_F/B/cross_module_006_F_b.js,F,1,0
+YasaJS,YasaJS,127,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.js || cross_module_005_T/B/cross_module_005_T_b.js) && !(cross_module_006_F/A/cross_module_006_F_a.js || cross_module_006_F/B/cross_module_006_F_b.js),cross_module_005_T/A/cross_module_005_T_a.js,T,0,0
+YasaJS,YasaJS,127,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_005_T/A/cross_module_005_T_a.js || cross_module_005_T/B/cross_module_005_T_b.js) && !(cross_module_006_F/A/cross_module_006_F_a.js || cross_module_006_F/B/cross_module_006_F_b.js),cross_module_005_T/B/cross_module_005_T_b.js,T,0,0
+YasaJS,YasaJS,128,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.js || cross_module_007_T/B/cross_module_007_T_b.js) && !(cross_module_008_F/A/cross_module_008_F_a.js || cross_module_008_F/B/cross_module_008_F_b.js),cross_module_008_F/A/cross_module_008_F_a.js,F,1,0
+YasaJS,YasaJS,128,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.js || cross_module_007_T/B/cross_module_007_T_b.js) && !(cross_module_008_F/A/cross_module_008_F_a.js || cross_module_008_F/B/cross_module_008_F_b.js),cross_module_008_F/B/cross_module_008_F_b.js,F,1,0
+YasaJS,YasaJS,128,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.js || cross_module_007_T/B/cross_module_007_T_b.js) && !(cross_module_008_F/A/cross_module_008_F_a.js || cross_module_008_F/B/cross_module_008_F_b.js),cross_module_007_T/A/cross_module_007_T_a.js,T,0,0
+YasaJS,YasaJS,128,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_007_T/A/cross_module_007_T_a.js || cross_module_007_T/B/cross_module_007_T_b.js) && !(cross_module_008_F/A/cross_module_008_F_a.js || cross_module_008_F/B/cross_module_008_F_b.js),cross_module_007_T/B/cross_module_007_T_b.js,T,0,0
+YasaJS,YasaJS,129,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/A/cross_module_009_T_a.js || cross_module_009_T/B/cross_module_009_T_b.js) && !(cross_module_010_F/A/cross_module_010_F_a.js || cross_module_010_F/B/cross_module_010_F_b.js),cross_module_010_F/A/cross_module_010_F_a.js,F,1,0
+YasaJS,YasaJS,129,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/A/cross_module_009_T_a.js || cross_module_009_T/B/cross_module_009_T_b.js) && !(cross_module_010_F/A/cross_module_010_F_a.js || cross_module_010_F/B/cross_module_010_F_b.js),cross_module_010_F/B/cross_module_010_F_b.js,F,1,0
+YasaJS,YasaJS,129,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/A/cross_module_009_T_a.js || cross_module_009_T/B/cross_module_009_T_b.js) && !(cross_module_010_F/A/cross_module_010_F_a.js || cross_module_010_F/B/cross_module_010_F_b.js),cross_module_009_T/A/cross_module_009_T_a.js,T,0,0
+YasaJS,YasaJS,129,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_009_T/A/cross_module_009_T_a.js || cross_module_009_T/B/cross_module_009_T_b.js) && !(cross_module_010_F/A/cross_module_010_F_a.js || cross_module_010_F/B/cross_module_010_F_b.js),cross_module_009_T/B/cross_module_009_T_b.js,T,0,0
+YasaJS,YasaJS,130,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/A/cross_module_011_T_a.js || cross_module_011_T/B/cross_module_011_T_b.js) && !(cross_module_012_F/A/cross_module_012_F_a.js || cross_module_012_F/B/cross_module_012_F_b.js),cross_module_012_F/A/cross_module_012_F_a.js,F,1,0
+YasaJS,YasaJS,130,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/A/cross_module_011_T_a.js || cross_module_011_T/B/cross_module_011_T_b.js) && !(cross_module_012_F/A/cross_module_012_F_a.js || cross_module_012_F/B/cross_module_012_F_b.js),cross_module_012_F/B/cross_module_012_F_b.js,F,1,0
+YasaJS,YasaJS,130,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/A/cross_module_011_T_a.js || cross_module_011_T/B/cross_module_011_T_b.js) && !(cross_module_012_F/A/cross_module_012_F_a.js || cross_module_012_F/B/cross_module_012_F_b.js),cross_module_011_T/A/cross_module_011_T_a.js,T,0,0
+YasaJS,YasaJS,130,完整度->单应用跟踪完整度->文件、包、命名空间->跨模块,(cross_module_011_T/A/cross_module_011_T_a.js || cross_module_011_T/B/cross_module_011_T_b.js) && !(cross_module_012_F/A/cross_module_012_F_a.js || cross_module_012_F/B/cross_module_012_F_b.js),cross_module_011_T/B/cross_module_011_T_b.js,T,0,0
+YasaJS,YasaJS,131,完整度->单应用跟踪完整度->流程控制语句->循环结构,dowhile_body_001_T.js && !dowhile_body_002_F.js,dowhile_body_002_F.js,F,1,1
+YasaJS,YasaJS,131,完整度->单应用跟踪完整度->流程控制语句->循环结构,dowhile_body_001_T.js && !dowhile_body_002_F.js,dowhile_body_001_T.js,T,1,1
+YasaJS,YasaJS,132,完整度->单应用跟踪完整度->流程控制语句->循环结构,every_001_T.js && !every_002_F.js,every_002_F.js,F,1,1
+YasaJS,YasaJS,132,完整度->单应用跟踪完整度->流程控制语句->循环结构,every_001_T.js && !every_002_F.js,every_001_T.js,T,1,1
+YasaJS,YasaJS,133,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_body_001_T.js && !for_body_002_F.js,for_body_002_F.js,F,1,1
+YasaJS,YasaJS,133,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_body_001_T.js && !for_body_002_F.js,for_body_001_T.js,T,1,1
+YasaJS,YasaJS,134,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_init_001_T.js && !for_init_002_F.js,for_init_002_F.js,F,1,1
+YasaJS,YasaJS,134,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_init_001_T.js && !for_init_002_F.js,for_init_001_T.js,T,1,1
+YasaJS,YasaJS,135,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_update_001_T.js && !for_update_002_F.js,for_update_002_F.js,F,1,1
+YasaJS,YasaJS,135,完整度->单应用跟踪完整度->流程控制语句->循环结构,for_update_001_T.js && !for_update_002_F.js,for_update_001_T.js,T,1,1
+YasaJS,YasaJS,136,完整度->单应用跟踪完整度->流程控制语句->循环结构,foreach_001_T.js && !foreach_002_F.js,foreach_002_F.js,F,1,1
+YasaJS,YasaJS,136,完整度->单应用跟踪完整度->流程控制语句->循环结构,foreach_001_T.js && !foreach_002_F.js,foreach_001_T.js,T,1,1
+YasaJS,YasaJS,137,完整度->单应用跟踪完整度->流程控制语句->循环结构,forin_body_001_T.js && !forin_body_002_F.js,forin_body_002_F.js,F,1,1
+YasaJS,YasaJS,137,完整度->单应用跟踪完整度->流程控制语句->循环结构,forin_body_001_T.js && !forin_body_002_F.js,forin_body_001_T.js,T,1,1
+YasaJS,YasaJS,138,完整度->单应用跟踪完整度->流程控制语句->循环结构,forof_body_001_T.js && !forof_body_002_F.js,forof_body_002_F.js,F,1,1
+YasaJS,YasaJS,138,完整度->单应用跟踪完整度->流程控制语句->循环结构,forof_body_001_T.js && !forof_body_002_F.js,forof_body_001_T.js,T,1,1
+YasaJS,YasaJS,139,完整度->单应用跟踪完整度->流程控制语句->循环结构,some_001_T.js && !some_002_F.js,some_002_F.js,F,1,1
+YasaJS,YasaJS,139,完整度->单应用跟踪完整度->流程控制语句->循环结构,some_001_T.js && !some_002_F.js,some_001_T.js,T,1,1
+YasaJS,YasaJS,140,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_body_001_T.js && !while_body_002_F.js,while_body_002_F.js,F,1,1
+YasaJS,YasaJS,140,完整度->单应用跟踪完整度->流程控制语句->循环结构,while_body_001_T.js && !while_body_002_F.js,while_body_001_T.js,T,1,1
+YasaJS,YasaJS,141,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_001_T.js && !conditional_if_002_F.js,conditional_if_002_F.js,F,1,1
+YasaJS,YasaJS,141,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_001_T.js && !conditional_if_002_F.js,conditional_if_001_T.js,T,1,1
+YasaJS,YasaJS,142,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_003_T.js && !conditional_if_004_F.js,conditional_if_004_F.js,F,1,1
+YasaJS,YasaJS,142,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_003_T.js && !conditional_if_004_F.js,conditional_if_003_T.js,T,1,1
+YasaJS,YasaJS,143,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_005_T.js && !conditional_if_006_F.js,conditional_if_006_F.js,F,1,1
+YasaJS,YasaJS,143,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_if_005_T.js && !conditional_if_006_F.js,conditional_if_005_T.js,T,1,1
+YasaJS,YasaJS,144,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_switch_001_T.js && !conditional_switch_002_F.js,conditional_switch_002_F.js,F,1,1
+YasaJS,YasaJS,144,完整度->单应用跟踪完整度->流程控制语句->条件语句,conditional_switch_001_T.js && !conditional_switch_002_F.js,conditional_switch_001_T.js,T,1,1
+YasaJS,YasaJS,145,完整度->单应用跟踪完整度->表达式->Lambda表达式,lambda_expression_001_T.js && !lambda_expression_002_F.js,lambda_expression_002_F.js,F,1,1
+YasaJS,YasaJS,145,完整度->单应用跟踪完整度->表达式->Lambda表达式,lambda_expression_001_T.js && !lambda_expression_002_F.js,lambda_expression_001_T.js,T,1,1
+YasaJS,YasaJS,146,完整度->单应用跟踪完整度->表达式->this表达式,this_expression_001_T.js && !this_expression_002_F.js,this_expression_002_F.js,F,1,1
+YasaJS,YasaJS,146,完整度->单应用跟踪完整度->表达式->this表达式,this_expression_001_T.js && !this_expression_002_F.js,this_expression_001_T.js,T,1,1
+YasaJS,YasaJS,147,完整度->单应用跟踪完整度->表达式->this表达式,this_expression_003_T.js && !this_expression_004_F.js,this_expression_004_F.js,F,1,1
+YasaJS,YasaJS,147,完整度->单应用跟踪完整度->表达式->this表达式,this_expression_003_T.js && !this_expression_004_F.js,this_expression_003_T.js,T,1,1
+YasaJS,YasaJS,148,完整度->单应用跟踪完整度->表达式->基础表达式,!logic_expression_and_001_F.js && logic_expression_and_002_T.js,logic_expression_and_001_F.js,F,1,1
+YasaJS,YasaJS,148,完整度->单应用跟踪完整度->表达式->基础表达式,!logic_expression_and_001_F.js && logic_expression_and_002_T.js,logic_expression_and_002_T.js,T,1,1
+YasaJS,YasaJS,149,完整度->单应用跟踪完整度->表达式->基础表达式,assign_expression_001_T.js && !assign_expression_002_F.js,assign_expression_002_F.js,F,1,1
+YasaJS,YasaJS,149,完整度->单应用跟踪完整度->表达式->基础表达式,assign_expression_001_T.js && !assign_expression_002_F.js,assign_expression_001_T.js,T,1,1
+YasaJS,YasaJS,150,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_001_T.js && !binary_expression_add_002_F.js,binary_expression_add_002_F.js,F,1,1
+YasaJS,YasaJS,150,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_001_T.js && !binary_expression_add_002_F.js,binary_expression_add_001_T.js,T,1,1
+YasaJS,YasaJS,151,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_assignment_001_T.js && !binary_expression_add_assignment_002_F.js,binary_expression_add_assignment_002_F.js,F,1,1
+YasaJS,YasaJS,151,完整度->单应用跟踪完整度->表达式->基础表达式,binary_expression_add_assignment_001_T.js && !binary_expression_add_assignment_002_F.js,binary_expression_add_assignment_001_T.js,T,1,1
+YasaJS,YasaJS,152,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_and_001_T.js && !bitwise_expression_and_002_F.js,bitwise_expression_and_002_F.js,F,1,1
+YasaJS,YasaJS,152,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_and_001_T.js && !bitwise_expression_and_002_F.js,bitwise_expression_and_001_T.js,T,1,1
+YasaJS,YasaJS,153,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_lsh_001_T.js && !bitwise_expression_lsh_002_F.js,bitwise_expression_lsh_002_F.js,F,1,1
+YasaJS,YasaJS,153,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_lsh_001_T.js && !bitwise_expression_lsh_002_F.js,bitwise_expression_lsh_001_T.js,T,1,1
+YasaJS,YasaJS,154,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_not_001_T.js && !bitwise_expression_not_002_F.js,bitwise_expression_not_002_F.js,F,1,1
+YasaJS,YasaJS,154,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_not_001_T.js && !bitwise_expression_not_002_F.js,bitwise_expression_not_001_T.js,T,1,1
+YasaJS,YasaJS,155,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_or_001_T.js && !bitwise_expression_or_002_F.js,bitwise_expression_or_002_F.js,F,1,1
+YasaJS,YasaJS,155,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_or_001_T.js && !bitwise_expression_or_002_F.js,bitwise_expression_or_001_T.js,T,1,1
+YasaJS,YasaJS,156,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_rsh_001_T.js && !bitwise_expression_rsh_002_F.js,bitwise_expression_rsh_002_F.js,F,1,1
+YasaJS,YasaJS,156,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_rsh_001_T.js && !bitwise_expression_rsh_002_F.js,bitwise_expression_rsh_001_T.js,T,1,1
+YasaJS,YasaJS,157,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_xor_001_T.js && !bitwise_expression_xor_002_F.js,bitwise_expression_xor_002_F.js,F,1,1
+YasaJS,YasaJS,157,完整度->单应用跟踪完整度->表达式->基础表达式,bitwise_expression_xor_001_T.js && !bitwise_expression_xor_002_F.js,bitwise_expression_xor_001_T.js,T,1,1
+YasaJS,YasaJS,158,完整度->单应用跟踪完整度->表达式->基础表达式,logic_expression_or_001_T.js && !logic_expression_or_002_F.js,logic_expression_or_002_F.js,F,1,1
+YasaJS,YasaJS,158,完整度->单应用跟踪完整度->表达式->基础表达式,logic_expression_or_001_T.js && !logic_expression_or_002_F.js,logic_expression_or_001_T.js,T,1,1
+YasaJS,YasaJS,159,完整度->单应用跟踪完整度->表达式->基础表达式,prefix_expression_001_T.js && !prefix_expression_002_F.js,prefix_expression_002_F.js,F,1,1
+YasaJS,YasaJS,159,完整度->单应用跟踪完整度->表达式->基础表达式,prefix_expression_001_T.js && !prefix_expression_002_F.js,prefix_expression_001_T.js,T,1,1
+YasaJS,YasaJS,160,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_equal_001_T.js && !relation_expression_equal_002_F.js,relation_expression_equal_002_F.js,F,0,0
+YasaJS,YasaJS,160,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_equal_001_T.js && !relation_expression_equal_002_F.js,relation_expression_equal_001_T.js,T,1,0
+YasaJS,YasaJS,161,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_greater_001_T.js && !relation_expression_greater_002_F.js,relation_expression_greater_002_F.js,F,0,0
+YasaJS,YasaJS,161,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_greater_001_T.js && !relation_expression_greater_002_F.js,relation_expression_greater_001_T.js,T,1,0
+YasaJS,YasaJS,162,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_less_001_T.js && !relation_expression_less_002_F.js,relation_expression_less_002_F.js,F,0,0
+YasaJS,YasaJS,162,完整度->单应用跟踪完整度->表达式->基础表达式,relation_expression_less_001_T.js && !relation_expression_less_002_F.js,relation_expression_less_001_T.js,T,1,0
+YasaJS,YasaJS,163,完整度->单应用跟踪完整度->表达式->基础表达式,suffix_expression_001_T.js && !suffix_expression_002_F.js,suffix_expression_002_F.js,F,1,1
+YasaJS,YasaJS,163,完整度->单应用跟踪完整度->表达式->基础表达式,suffix_expression_001_T.js && !suffix_expression_002_F.js,suffix_expression_001_T.js,T,1,1
+YasaJS,YasaJS,164,完整度->单应用跟踪完整度->表达式->条件表达式,conditional_expression_001_T.js && !conditional_expression_002_F.js,conditional_expression_002_F.js,F,1,1
+YasaJS,YasaJS,164,完整度->单应用跟踪完整度->表达式->条件表达式,conditional_expression_001_T.js && !conditional_expression_002_F.js,conditional_expression_001_T.js,T,1,1
+YasaJS,YasaJS,165,完整度->单应用跟踪完整度->表达式->类型转换,type_cast_001_T.js && !type_cast_002_F.js,type_cast_002_F.js,F,1,1
+YasaJS,YasaJS,165,完整度->单应用跟踪完整度->表达式->类型转换,type_cast_001_T.js && !type_cast_002_F.js,type_cast_001_T.js,T,1,1
+YasaJS,YasaJS,167,完整度->单应用跟踪完整度->表达式->语言特有的表达式,delete_expression_001_T.js && !delete_expression_002_F.js,delete_expression_002_F.js,F,1,1
+YasaJS,YasaJS,167,完整度->单应用跟踪完整度->表达式->语言特有的表达式,delete_expression_001_T.js && !delete_expression_002_F.js,delete_expression_001_T.js,T,1,1
+YasaJS,YasaJS,168,完整度->单应用跟踪完整度->表达式->语言特有的表达式,delete_expression_003_T.js && !delete_expression_004_F.js,delete_expression_004_F.js,F,1,1
+YasaJS,YasaJS,168,完整度->单应用跟踪完整度->表达式->语言特有的表达式,delete_expression_003_T.js && !delete_expression_004_F.js,delete_expression_003_T.js,T,1,1
+YasaJS,YasaJS,169,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_001_T.js && !destructuring_assignment_002_F.js,destructuring_assignment_002_F.js,F,1,1
+YasaJS,YasaJS,169,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_001_T.js && !destructuring_assignment_002_F.js,destructuring_assignment_001_T.js,T,1,1
+YasaJS,YasaJS,170,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_003_T.js && !destructuring_assignment_004_F.js,destructuring_assignment_004_F.js,F,1,1
+YasaJS,YasaJS,170,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_003_T.js && !destructuring_assignment_004_F.js,destructuring_assignment_003_T.js,T,1,1
+YasaJS,YasaJS,171,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_005_T.js && !destructuring_assignment_006_F.js,destructuring_assignment_006_F.js,F,1,1
+YasaJS,YasaJS,171,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_005_T.js && !destructuring_assignment_006_F.js,destructuring_assignment_005_T.js,T,1,1
+YasaJS,YasaJS,172,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_007_T.js && !destructuring_assignment_008_F.js,destructuring_assignment_008_F.js,F,1,1
+YasaJS,YasaJS,172,完整度->单应用跟踪完整度->表达式->语言特有的表达式,destructuring_assignment_007_T.js && !destructuring_assignment_008_F.js,destructuring_assignment_007_T.js,T,1,1
+YasaJS,YasaJS,173,完整度->单应用跟踪完整度->表达式->语言特有的表达式,exponentiation_operator_001_T.js && !exponentiation_operator_002_F.js,exponentiation_operator_002_F.js,F,1,1
+YasaJS,YasaJS,173,完整度->单应用跟踪完整度->表达式->语言特有的表达式,exponentiation_operator_001_T.js && !exponentiation_operator_002_F.js,exponentiation_operator_001_T.js,T,1,1
+YasaJS,YasaJS,174,完整度->单应用跟踪完整度->表达式->语言特有的表达式,nullish_coalescing_operator_001_T.js && !nullish_coalescing_operator_002_F.js,nullish_coalescing_operator_002_F.js,F,1,1
+YasaJS,YasaJS,174,完整度->单应用跟踪完整度->表达式->语言特有的表达式,nullish_coalescing_operator_001_T.js && !nullish_coalescing_operator_002_F.js,nullish_coalescing_operator_001_T.js,T,1,1
+YasaJS,YasaJS,175,完整度->单应用跟踪完整度->表达式->语言特有的表达式,optional_chaining_operator_001_T.js && !optional_chaining_operator_002_F.js,optional_chaining_operator_002_F.js,F,1,1
+YasaJS,YasaJS,175,完整度->单应用跟踪完整度->表达式->语言特有的表达式,optional_chaining_operator_001_T.js && !optional_chaining_operator_002_F.js,optional_chaining_operator_001_T.js,T,1,1
+YasaJS,YasaJS,176,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_001_T.js && !rest_parameter_002_F.js,rest_parameter_002_F.js,F,1,1
+YasaJS,YasaJS,176,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_001_T.js && !rest_parameter_002_F.js,rest_parameter_001_T.js,T,1,1
+YasaJS,YasaJS,177,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_003_T.js && !rest_parameter_004_F.js,rest_parameter_004_F.js,F,1,1
+YasaJS,YasaJS,177,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_003_T.js && !rest_parameter_004_F.js,rest_parameter_003_T.js,T,1,1
+YasaJS,YasaJS,178,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_005_T.js && !rest_parameter_006_F.js,rest_parameter_006_F.js,F,1,1
+YasaJS,YasaJS,178,完整度->单应用跟踪完整度->表达式->语言特有的表达式,rest_parameter_005_T.js && !rest_parameter_006_F.js,rest_parameter_005_T.js,T,1,1
+YasaJS,YasaJS,179,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_001_T.js && !spread_operator_002_F.js,spread_operator_002_F.js,F,1,1
+YasaJS,YasaJS,179,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_001_T.js && !spread_operator_002_F.js,spread_operator_001_T.js,T,1,1
+YasaJS,YasaJS,180,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_003_T.js && !spread_operator_004_F.js,spread_operator_004_F.js,F,1,1
+YasaJS,YasaJS,180,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_003_T.js && !spread_operator_004_F.js,spread_operator_003_T.js,T,1,1
+YasaJS,YasaJS,181,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_005_T.js && !spread_operator_006_F.js,spread_operator_006_F.js,F,1,1
+YasaJS,YasaJS,181,完整度->单应用跟踪完整度->表达式->语言特有的表达式,spread_operator_005_T.js && !spread_operator_006_F.js,spread_operator_005_T.js,T,1,1
+YasaJS,YasaJS,182,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_001_T.js && !template_literal_002_F.js,template_literal_002_F.js,F,1,1
+YasaJS,YasaJS,182,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_001_T.js && !template_literal_002_F.js,template_literal_001_T.js,T,1,1
+YasaJS,YasaJS,183,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_003_T.js && !template_literal_004_F.js,template_literal_004_F.js,F,1,1
+YasaJS,YasaJS,183,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_003_T.js && !template_literal_004_F.js,template_literal_003_T.js,T,1,1
+YasaJS,YasaJS,184,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_005_T.js && !template_literal_006_F.js,template_literal_006_F.js,F,1,1
+YasaJS,YasaJS,184,完整度->单应用跟踪完整度->表达式->语言特有的表达式,template_literal_005_T.js && !template_literal_006_F.js,template_literal_005_T.js,T,1,1

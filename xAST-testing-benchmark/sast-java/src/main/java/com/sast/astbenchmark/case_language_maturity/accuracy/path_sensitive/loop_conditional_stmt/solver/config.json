@@ -1,0 +1,38 @@
+{
+  "solver": [
+    {
+      "evaluation_item": "准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态",
+      "scene_levels": [
+        {
+          "level": "4",
+          "scene_list": [
+            {
+              "compose": "DifferentIfBranch_ArrayLength_001_T.java && !DifferentIfBranch_ArrayLength_002_F.java && DifferentIfBranch_ArrayLength_003_T.java",
+              "scene": "数组长度计算"
+            },
+            {
+              "compose": "Statement_WhileStatement_solver_001_T.java && !Statement_WhileStatement_solver_002_F.java",
+              "scene": "循环结构->while"
+            },
+            {
+              "compose": "Statement_AssertStatement_solver_001_T.java && !Statement_AssertStatement_solver_002_F.java",
+              "scene": "assert语句-条件不成立"
+            },
+            {
+              "compose": "Statement_AssertStatement_solver_003_T.java && !Statement_AssertStatement_solver_004_F.java",
+              "scene": "assert语句-条件不成立"
+            },
+            {
+              "compose": "Expression_InstanceofExpression_solver_001_T.java && !Expression_InstanceofExpression_solver_002_F.java",
+              "scene": "instanceof表达式-null"
+            },
+            {
+              "compose": "Expression_InstanceofExpression_solver_003_T.java && !Expression_InstanceofExpression_solver_004_F.java",
+              "scene": "instanceof表达式-Object"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

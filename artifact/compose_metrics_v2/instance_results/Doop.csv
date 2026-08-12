@@ -1,0 +1,374 @@
+﻿tool,sheet,pair_row,pair_name,compose_expression,file_name,expected_label,is_correct,pair_passed
+Doop,Doop,2,准确度->上下文敏感分析->参数/返回值传递,CallExpression_Package_001_T.java && !CallExpression_Package_002_F.java,CallExpression_Package_002_F.java,F,1,0
+Doop,Doop,2,准确度->上下文敏感分析->参数/返回值传递,CallExpression_Package_001_T.java && !CallExpression_Package_002_F.java,CallExpression_Package_001_T.java,T,0,0
+Doop,Doop,3,准确度->上下文敏感分析->参数/返回值传递,DifferentParamsPassing_001_T.java && !DifferentParamsPassing_002_F.java,DifferentParamsPassing_002_F.java,F,1,0
+Doop,Doop,3,准确度->上下文敏感分析->参数/返回值传递,DifferentParamsPassing_001_T.java && !DifferentParamsPassing_002_F.java,DifferentParamsPassing_001_T.java,T,0,0
+Doop,Doop,4,准确度->上下文敏感分析->参数/返回值传递,Expression_MethodInvocation_001_T.java && !Expression_MethodInvocation_002_F.java,Expression_MethodInvocation_002_F.java,F,1,0
+Doop,Doop,4,准确度->上下文敏感分析->参数/返回值传递,Expression_MethodInvocation_001_T.java && !Expression_MethodInvocation_002_F.java,Expression_MethodInvocation_001_T.java,T,0,0
+Doop,Doop,5,准确度->上下文敏感分析->参数/返回值传递,Expression_MethodInvocation_InfixExpression_001_T.java && !Expression_MethodInvocation_InfixExpression_002_F.java,Expression_MethodInvocation_InfixExpression_002_F.java,F,1,0
+Doop,Doop,5,准确度->上下文敏感分析->参数/返回值传递,Expression_MethodInvocation_InfixExpression_001_T.java && !Expression_MethodInvocation_InfixExpression_002_F.java,Expression_MethodInvocation_InfixExpression_001_T.java,T,0,0
+Doop,Doop,6,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_001_T.java && !return_value_passing_002_F.java,return_value_passing_002_F.java,F,1,0
+Doop,Doop,6,准确度->上下文敏感分析->参数/返回值传递,return_value_passing_001_T.java && !return_value_passing_002_F.java,return_value_passing_001_T.java,T,0,0
+Doop,Doop,7,准确度->上下文敏感分析->多态,Expression_Polymorphism_001_T.java && !Expression_Polymorphism_002_F.java,Expression_Polymorphism_002_F.java,F,1,1
+Doop,Doop,7,准确度->上下文敏感分析->多态,Expression_Polymorphism_001_T.java && !Expression_Polymorphism_002_F.java,Expression_Polymorphism_001_T.java,T,1,1
+Doop,Doop,8,准确度->上下文敏感分析->多次调用->可求解,DifferentParamsForFunction_need_solve_001_T.java && !DifferentParamsForFunction_need_solve_002_F.java,DifferentParamsForFunction_need_solve_002_F.java,F,1,0
+Doop,Doop,8,准确度->上下文敏感分析->多次调用->可求解,DifferentParamsForFunction_need_solve_001_T.java && !DifferentParamsForFunction_need_solve_002_F.java,DifferentParamsForFunction_need_solve_001_T.java,T,0,0
+Doop,Doop,9,准确度->上下文敏感分析->多次调用->无需求解,DifferentParamsForFunction_001_T.java && !DifferentParamsForFunction_002_F.java,DifferentParamsForFunction_002_F.java,F,1,0
+Doop,Doop,9,准确度->上下文敏感分析->多次调用->无需求解,DifferentParamsForFunction_001_T.java && !DifferentParamsForFunction_002_F.java,DifferentParamsForFunction_001_T.java,T,0,0
+Doop,Doop,10,准确度->上下文敏感分析->多次调用->无需求解,DifferentParamsForFunction_003_T.java && !DifferentParamsForFunction_004_F.java,DifferentParamsForFunction_004_F.java,F,1,0
+Doop,Doop,10,准确度->上下文敏感分析->多次调用->无需求解,DifferentParamsForFunction_003_T.java && !DifferentParamsForFunction_004_F.java,DifferentParamsForFunction_003_T.java,T,0,0
+Doop,Doop,11,准确度->上下文敏感分析->多次调用->无需求解,MultiCallSite_001_T.java && !MultiCallSite_002_F.java,MultiCallSite_002_F.java,F,1,0
+Doop,Doop,11,准确度->上下文敏感分析->多次调用->无需求解,MultiCallSite_001_T.java && !MultiCallSite_002_F.java,MultiCallSite_001_T.java,T,0,0
+Doop,Doop,12,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),ArrayOutOfBoundOrNot_001_T.java && !ArrayOutOfBoundOrNot_002_F.java,ArrayOutOfBoundOrNot_002_F.java,F,1,0
+Doop,Doop,12,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),ArrayOutOfBoundOrNot_001_T.java && !ArrayOutOfBoundOrNot_002_F.java,ArrayOutOfBoundOrNot_001_T.java,T,0,0
+Doop,Doop,13,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),ArrayOutOfBoundOrNot_003_T.java && !ArrayOutOfBoundOrNot_004_F.java,ArrayOutOfBoundOrNot_004_F.java,F,1,0
+Doop,Doop,13,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),ArrayOutOfBoundOrNot_003_T.java && !ArrayOutOfBoundOrNot_004_F.java,ArrayOutOfBoundOrNot_003_T.java,T,0,0
+Doop,Doop,14,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),Array_index_001_T.java && !Array_index_002_F.java,Array_index_002_F.java,F,1,0
+Doop,Doop,14,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),Array_index_001_T.java && !Array_index_002_F.java,Array_index_001_T.java,T,0,0
+Doop,Doop,15,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_001_T.java && !MapField_002_F.java,MapField_002_F.java,F,1,0
+Doop,Doop,15,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_001_T.java && !MapField_002_F.java,MapField_001_T.java,T,0,0
+Doop,Doop,16,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_003_T.java && !MapField_004_F.java,MapField_004_F.java,F,1,0
+Doop,Doop,16,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_003_T.java && !MapField_004_F.java,MapField_003_T.java,T,0,0
+Doop,Doop,17,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_005_T.java && !MapField_006_F.java,MapField_006_F.java,F,1,0
+Doop,Doop,17,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_005_T.java && !MapField_006_F.java,MapField_005_T.java,T,0,0
+Doop,Doop,18,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_007_T.java && !MapField_008_F.java,MapField_008_F.java,F,1,0
+Doop,Doop,18,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapField_007_T.java && !MapField_008_F.java,MapField_007_T.java,T,0,0
+Doop,Doop,19,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapPutGet_001_T.java && !MapPutGet_002_F.java,MapPutGet_002_F.java,F,1,0
+Doop,Doop,19,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),MapPutGet_001_T.java && !MapPutGet_002_F.java,MapPutGet_001_T.java,T,0,0
+Doop,Doop,20,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),QueueWithLambda_001_T.java && !QueueWithLambda_002_F.java,QueueWithLambda_002_F.java,F,1,0
+Doop,Doop,20,准确度->对象敏感与域敏感分析->区分一维字典/列表/数组的不同元素->索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解),QueueWithLambda_001_T.java && !QueueWithLambda_002_F.java,QueueWithLambda_001_T.java,T,0,0
+Doop,Doop,21,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,ArrayElementOverwrite_001_T.java && !ArrayElementOverwrite_002_F.java,ArrayElementOverwrite_002_F.java,F,1,0
+Doop,Doop,21,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,ArrayElementOverwrite_001_T.java && !ArrayElementOverwrite_002_F.java,ArrayElementOverwrite_001_T.java,T,0,0
+Doop,Doop,22,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,ArrayElementOverwrite_003_T.java && !ArrayElementOverwrite_004_F.java,ArrayElementOverwrite_004_F.java,F,1,0
+Doop,Doop,22,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,ArrayElementOverwrite_003_T.java && !ArrayElementOverwrite_004_F.java,ArrayElementOverwrite_003_T.java,T,0,0
+Doop,Doop,23,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,Map_obj_sensitive_001_T.java && !Map_obj_sensitive_002_F.java,Map_obj_sensitive_002_F.java,F,1,0
+Doop,Doop,23,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,Map_obj_sensitive_001_T.java && !Map_obj_sensitive_002_F.java,Map_obj_sensitive_001_T.java,T,0,0
+Doop,Doop,24,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,Map_obj_sensitive_003_T.java && !Map_obj_sensitive_004_F.java,Map_obj_sensitive_004_F.java,F,1,0
+Doop,Doop,24,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,Map_obj_sensitive_003_T.java && !Map_obj_sensitive_004_F.java,Map_obj_sensitive_003_T.java,T,0,0
+Doop,Doop,25,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,Map_obj_sensitive_005_T.java && !Map_obj_sensitive_006_F.java,Map_obj_sensitive_006_F.java,F,1,0
+Doop,Doop,25,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,Map_obj_sensitive_005_T.java && !Map_obj_sensitive_006_F.java,Map_obj_sensitive_005_T.java,T,0,0
+Doop,Doop,26,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,ObjectDiffAttribute_001_T.java && !ObjectDiffAttribute_002_F.java,ObjectDiffAttribute_002_F.java,F,1,0
+Doop,Doop,26,准确度->对象敏感与域敏感分析->区分不同的类对象、结构体/联合体和字典/列表/数组,ObjectDiffAttribute_001_T.java && !ObjectDiffAttribute_002_F.java,ObjectDiffAttribute_001_T.java,T,0,0
+Doop,Doop,27,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,AccessPathChainAlias_001_T.java && !AccessPathChainAlias_002_F.java,AccessPathChainAlias_002_F.java,F,1,0
+Doop,Doop,27,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,AccessPathChainAlias_001_T.java && !AccessPathChainAlias_002_F.java,AccessPathChainAlias_001_T.java,T,0,0
+Doop,Doop,28,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,AccessPathChainAlias_003_T.java && !AccessPathChainAlias_004_F.java,AccessPathChainAlias_004_F.java,F,1,0
+Doop,Doop,28,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,AccessPathChainAlias_003_T.java && !AccessPathChainAlias_004_F.java,AccessPathChainAlias_003_T.java,T,0,0
+Doop,Doop,29,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,PropertyIsTaintOrNot_Object_001_T.java && !PropertyIsTaintOrNot_Object_002_F.java,PropertyIsTaintOrNot_Object_002_F.java,F,1,0
+Doop,Doop,29,准确度->对象敏感与域敏感分析->区分不同类对象的不同字段,PropertyIsTaintOrNot_Object_001_T.java && !PropertyIsTaintOrNot_Object_002_F.java,PropertyIsTaintOrNot_Object_001_T.java,T,0,0
+Doop,Doop,30,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,Array_index_muilt_collection_001_T.java && !Array_index_muilt_collection_002_F.java,Array_index_muilt_collection_002_F.java,F,1,0
+Doop,Doop,30,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,Array_index_muilt_collection_001_T.java && !Array_index_muilt_collection_002_F.java,Array_index_muilt_collection_001_T.java,T,0,0
+Doop,Doop,31,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,MapPutGet_muilt_collection_001_T.java && !MapPutGet_muilt_collection_002_F.java,MapPutGet_muilt_collection_002_F.java,F,1,0
+Doop,Doop,31,准确度->对象敏感与域敏感分析->区分多维字典/列表/数组的不同元素,MapPutGet_muilt_collection_001_T.java && !MapPutGet_muilt_collection_002_F.java,MapPutGet_muilt_collection_001_T.java,T,0,0
+Doop,Doop,32,准确度->流敏感分析->常规顺序执行语句,!AssignObjectAttribute_001_F.java && AssignObjectAttribute_002_T.java,AssignObjectAttribute_001_F.java,F,1,0
+Doop,Doop,32,准确度->流敏感分析->常规顺序执行语句,!AssignObjectAttribute_001_F.java && AssignObjectAttribute_002_T.java,AssignObjectAttribute_002_T.java,T,0,0
+Doop,Doop,33,准确度->流敏感分析->常规顺序执行语句,!AssignedByFixedValue_001_F.java && AssignedByFixedValue_002_T.java,AssignedByFixedValue_001_F.java,F,1,0
+Doop,Doop,33,准确度->流敏感分析->常规顺序执行语句,!AssignedByFixedValue_001_F.java && AssignedByFixedValue_002_T.java,AssignedByFixedValue_002_T.java,T,0,0
+Doop,Doop,34,准确度->流敏感分析->常规顺序执行语句,!AssignedByVariable_001_F.java && AssignedByVariable_002_T.java,AssignedByVariable_001_F.java,F,1,0
+Doop,Doop,34,准确度->流敏感分析->常规顺序执行语句,!AssignedByVariable_001_F.java && AssignedByVariable_002_T.java,AssignedByVariable_002_T.java,T,0,0
+Doop,Doop,35,准确度->流敏感分析->常规顺序执行语句,FlowSensitiveAlias_001_T.java && !FlowSensitiveAlias_002_F.java,FlowSensitiveAlias_002_F.java,F,1,0
+Doop,Doop,35,准确度->流敏感分析->常规顺序执行语句,FlowSensitiveAlias_001_T.java && !FlowSensitiveAlias_002_F.java,FlowSensitiveAlias_001_T.java,T,0,0
+Doop,Doop,36,准确度->流敏感分析->常规顺序执行语句,FlowSensitiveAlias_003_T.java && !FlowSensitiveAlias_004_F.java,FlowSensitiveAlias_004_F.java,F,1,0
+Doop,Doop,36,准确度->流敏感分析->常规顺序执行语句,FlowSensitiveAlias_003_T.java && !FlowSensitiveAlias_004_F.java,FlowSensitiveAlias_003_T.java,T,0,0
+Doop,Doop,37,准确度->流敏感分析->异步执行,Async_Multithread_001_T.java && !Async_Multithread_002_F.java,Async_Multithread_002_F.java,F,1,0
+Doop,Doop,37,准确度->流敏感分析->异步执行,Async_Multithread_001_T.java && !Async_Multithread_002_F.java,Async_Multithread_001_T.java,T,0,0
+Doop,Doop,38,准确度->流敏感分析->异步执行,Async_Multithread_003_T.java && !Async_Multithread_004_F.java,Async_Multithread_004_F.java,F,1,0
+Doop,Doop,38,准确度->流敏感分析->异步执行,Async_Multithread_003_T.java && !Async_Multithread_004_F.java,Async_Multithread_003_T.java,T,0,0
+Doop,Doop,39,准确度->流敏感分析->异步执行,Async_Multithread_005_T.java && !Async_Multithread_006_F.java,Async_Multithread_006_F.java,F,1,0
+Doop,Doop,39,准确度->流敏感分析->异步执行,Async_Multithread_005_T.java && !Async_Multithread_006_F.java,Async_Multithread_005_T.java,T,0,0
+Doop,Doop,40,准确度->流敏感分析->异步执行,Async_Multithread_007_T.java && !Async_Multithread_008_F.java,Async_Multithread_008_F.java,F,1,0
+Doop,Doop,40,准确度->流敏感分析->异步执行,Async_Multithread_007_T.java && !Async_Multithread_008_F.java,Async_Multithread_007_T.java,T,0,0
+Doop,Doop,41,准确度->流敏感分析->异步执行,Async_Multithread_009_T.java && !Async_Multithread_010_F.java,Async_Multithread_010_F.java,F,1,0
+Doop,Doop,41,准确度->流敏感分析->异步执行,Async_Multithread_009_T.java && !Async_Multithread_010_F.java,Async_Multithread_009_T.java,T,0,0
+Doop,Doop,42,准确度->流敏感分析->异步执行,CompletableFuture_asynchronous_001_T.java && !CompletableFuture_asynchronous_002_F.java,CompletableFuture_asynchronous_002_F.java,F,1,0
+Doop,Doop,42,准确度->流敏感分析->异步执行,CompletableFuture_asynchronous_001_T.java && !CompletableFuture_asynchronous_002_F.java,CompletableFuture_asynchronous_001_T.java,T,0,0
+Doop,Doop,43,准确度->流敏感分析->循环顺序执行语句->for-init流敏感,Statement_ForStatement_init_001_T.java && !Statement_ForStatement_init_002_F.java,Statement_ForStatement_init_002_F.java,F,1,0
+Doop,Doop,43,准确度->流敏感分析->循环顺序执行语句->for-init流敏感,Statement_ForStatement_init_001_T.java && !Statement_ForStatement_init_002_F.java,Statement_ForStatement_init_001_T.java,T,0,0
+Doop,Doop,44,准确度->流敏感分析->循环顺序执行语句->for-update流敏感,Statement_ForStatement_update_001_T.java && !Statement_ForStatement_update_002_F.java,Statement_ForStatement_update_002_F.java,F,1,0
+Doop,Doop,44,准确度->流敏感分析->循环顺序执行语句->for-update流敏感,Statement_ForStatement_update_001_T.java && !Statement_ForStatement_update_002_F.java,Statement_ForStatement_update_001_T.java,T,0,0
+Doop,Doop,45,准确度->路径敏感分析->异常抛出和捕获,Statement_TryStatement_001_T.java && !Statement_TryStatement_002_F.java,Statement_TryStatement_002_F.java,F,1,0
+Doop,Doop,45,准确度->路径敏感分析->异常抛出和捕获,Statement_TryStatement_001_T.java && !Statement_TryStatement_002_F.java,Statement_TryStatement_001_T.java,T,0,0
+Doop,Doop,46,准确度->路径敏感分析->异常抛出和捕获,Statement_TryStatement_003_T.java && !Statement_TryStatement_004_F.java,Statement_TryStatement_004_F.java,F,1,0
+Doop,Doop,46,准确度->路径敏感分析->异常抛出和捕获,Statement_TryStatement_003_T.java && !Statement_TryStatement_004_F.java,Statement_TryStatement_003_T.java,T,0,0
+Doop,Doop,47,准确度->路径敏感分析->异常抛出和捕获,Statement_TryStatement_005_T.java && !Statement_TryStatement_006_F.java,Statement_TryStatement_006_F.java,F,1,0
+Doop,Doop,47,准确度->路径敏感分析->异常抛出和捕获,Statement_TryStatement_005_T.java && !Statement_TryStatement_006_F.java,Statement_TryStatement_005_T.java,T,0,0
+Doop,Doop,48,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,ConstantIfGuard_001_T.java && !ConstantIfGuard_002_F.java,ConstantIfGuard_002_F.java,F,1,0
+Doop,Doop,48,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,ConstantIfGuard_001_T.java && !ConstantIfGuard_002_F.java,ConstantIfGuard_001_T.java,T,0,0
+Doop,Doop,49,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,Statement_ForStatement_no_solver_001_T.java && !Statement_ForStatement_no_solver_002_F.java,Statement_ForStatement_no_solver_002_F.java,F,1,0
+Doop,Doop,49,准确度->路径敏感分析->条件语句、条件表达式和循环结构->无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态,Statement_ForStatement_no_solver_001_T.java && !Statement_ForStatement_no_solver_002_F.java,Statement_ForStatement_no_solver_001_T.java,T,0,0
+Doop,Doop,50,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,DifferentIfBranch_ArrayLength_001_T.java && !DifferentIfBranch_ArrayLength_002_F.java && DifferentIfBranch_ArrayLength_003_T.java,DifferentIfBranch_ArrayLength_002_F.java,F,1,0
+Doop,Doop,50,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,DifferentIfBranch_ArrayLength_001_T.java && !DifferentIfBranch_ArrayLength_002_F.java && DifferentIfBranch_ArrayLength_003_T.java,DifferentIfBranch_ArrayLength_001_T.java,T,0,0
+Doop,Doop,50,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,DifferentIfBranch_ArrayLength_001_T.java && !DifferentIfBranch_ArrayLength_002_F.java && DifferentIfBranch_ArrayLength_003_T.java,DifferentIfBranch_ArrayLength_003_T.java,T,0,0
+Doop,Doop,51,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Expression_InstanceofExpression_solver_001_T.java && !Expression_InstanceofExpression_solver_002_F.java,Expression_InstanceofExpression_solver_002_F.java,F,1,0
+Doop,Doop,51,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Expression_InstanceofExpression_solver_001_T.java && !Expression_InstanceofExpression_solver_002_F.java,Expression_InstanceofExpression_solver_001_T.java,T,0,0
+Doop,Doop,52,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Expression_InstanceofExpression_solver_003_T.java && !Expression_InstanceofExpression_solver_004_F.java,Expression_InstanceofExpression_solver_004_F.java,F,1,0
+Doop,Doop,52,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Expression_InstanceofExpression_solver_003_T.java && !Expression_InstanceofExpression_solver_004_F.java,Expression_InstanceofExpression_solver_003_T.java,T,0,0
+Doop,Doop,53,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Statement_AssertStatement_solver_001_T.java && !Statement_AssertStatement_solver_002_F.java,Statement_AssertStatement_solver_002_F.java,F,1,0
+Doop,Doop,53,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Statement_AssertStatement_solver_001_T.java && !Statement_AssertStatement_solver_002_F.java,Statement_AssertStatement_solver_001_T.java,T,0,0
+Doop,Doop,54,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Statement_AssertStatement_solver_003_T.java && !Statement_AssertStatement_solver_004_F.java,Statement_AssertStatement_solver_004_F.java,F,1,0
+Doop,Doop,54,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Statement_AssertStatement_solver_003_T.java && !Statement_AssertStatement_solver_004_F.java,Statement_AssertStatement_solver_003_T.java,T,0,0
+Doop,Doop,55,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Statement_WhileStatement_solver_001_T.java && !Statement_WhileStatement_solver_002_F.java,Statement_WhileStatement_solver_002_F.java,F,1,0
+Doop,Doop,55,准确度->路径敏感分析->条件语句、条件表达式和循环结构->能够对上下文条件进行求解，以区分不同执行路径的状态,Statement_WhileStatement_solver_001_T.java && !Statement_WhileStatement_solver_002_F.java,Statement_WhileStatement_solver_001_T.java,T,0,0
+Doop,Doop,56,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_001_T.java && !Statement_InterruptStatement_002_F.java,Statement_InterruptStatement_002_F.java,F,1,0
+Doop,Doop,56,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_001_T.java && !Statement_InterruptStatement_002_F.java,Statement_InterruptStatement_001_T.java,T,0,0
+Doop,Doop,57,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_003_T.java && !Statement_InterruptStatement_004_F.java,Statement_InterruptStatement_004_F.java,F,1,0
+Doop,Doop,57,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_003_T.java && !Statement_InterruptStatement_004_F.java,Statement_InterruptStatement_003_T.java,T,0,0
+Doop,Doop,58,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_005_T.java && !Statement_InterruptStatement_006_F.java,Statement_InterruptStatement_006_F.java,F,1,0
+Doop,Doop,58,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_005_T.java && !Statement_InterruptStatement_006_F.java,Statement_InterruptStatement_005_T.java,T,0,0
+Doop,Doop,59,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_007_T.java && !Statement_InterruptStatement_008_F.java,Statement_InterruptStatement_008_F.java,F,1,0
+Doop,Doop,59,准确度->路径敏感分析->跳转语句,Statement_InterruptStatement_007_T.java && !Statement_InterruptStatement_008_F.java,Statement_InterruptStatement_007_T.java,T,0,0
+Doop,Doop,60,完整度->动态特性跟踪完整度->反射调用,Expression_Reflection_001_T.java && !Expression_Reflection_002_F.java,Expression_Reflection_002_F.java,F,1,0
+Doop,Doop,60,完整度->动态特性跟踪完整度->反射调用,Expression_Reflection_001_T.java && !Expression_Reflection_002_F.java,Expression_Reflection_001_T.java,T,0,0
+Doop,Doop,61,完整度->单应用跟踪完整度->函数和方法调用->参数传递,Expression_CallExpression_Package_001_T.java && !Expression_CallExpression_Package_002_F.java,Expression_CallExpression_Package_002_F.java,F,1,1
+Doop,Doop,61,完整度->单应用跟踪完整度->函数和方法调用->参数传递,Expression_CallExpression_Package_001_T.java && !Expression_CallExpression_Package_002_F.java,Expression_CallExpression_Package_001_T.java,T,1,1
+Doop,Doop,62,完整度->单应用跟踪完整度->函数和方法调用->参数传递,Expression_MethodInvocation_Infix_001_T.java && !Expression_MethodInvocation_Infix_002_F.java,Expression_MethodInvocation_Infix_002_F.java,F,1,1
+Doop,Doop,62,完整度->单应用跟踪完整度->函数和方法调用->参数传递,Expression_MethodInvocation_Infix_001_T.java && !Expression_MethodInvocation_Infix_002_F.java,Expression_MethodInvocation_Infix_001_T.java,T,1,1
+Doop,Doop,63,完整度->单应用跟踪完整度->函数和方法调用->参数传递,Expression_MethodInvocation_Passing_001_T.java && !Expression_MethodInvocation_Passing_002_F.java,Expression_MethodInvocation_Passing_002_F.java,F,1,0
+Doop,Doop,63,完整度->单应用跟踪完整度->函数和方法调用->参数传递,Expression_MethodInvocation_Passing_001_T.java && !Expression_MethodInvocation_Passing_002_F.java,Expression_MethodInvocation_Passing_001_T.java,T,0,0
+Doop,Doop,64,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!CallExpression_NoSourceCode_Native_001_F.java && CallExpression_NoSourceCode_Native_002_T.java,CallExpression_NoSourceCode_Native_001_F.java,F,1,0
+Doop,Doop,64,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!CallExpression_NoSourceCode_Native_001_F.java && CallExpression_NoSourceCode_Native_002_T.java,CallExpression_NoSourceCode_Native_002_T.java,T,0,0
+Doop,Doop,65,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!CallExpression_NoSourceCode_Native_003_F.java && CallExpression_NoSourceCode_Native_004_T.java,CallExpression_NoSourceCode_Native_003_F.java,F,1,0
+Doop,Doop,65,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!CallExpression_NoSourceCode_Native_003_F.java && CallExpression_NoSourceCode_Native_004_T.java,CallExpression_NoSourceCode_Native_004_T.java,T,0,0
+Doop,Doop,66,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!CallExpression_NoSourceCode_Native_005_F.java && CallExpression_NoSourceCode_Native_006_T.java,CallExpression_NoSourceCode_Native_005_F.java,F,1,0
+Doop,Doop,66,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!CallExpression_NoSourceCode_Native_005_F.java && CallExpression_NoSourceCode_Native_006_T.java,CallExpression_NoSourceCode_Native_006_T.java,T,0,0
+Doop,Doop,67,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!Expression_CallExpression_Array_001_F.java && Expression_CallExpression_Array_002_T.java,Expression_CallExpression_Array_001_F.java,F,1,0
+Doop,Doop,67,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!Expression_CallExpression_Array_001_F.java && Expression_CallExpression_Array_002_T.java,Expression_CallExpression_Array_002_T.java,T,0,0
+Doop,Doop,68,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!Expression_MethodInvocation_MethodInvocation_001_F.java && Expression_MethodInvocation_MethodInvocation_002_T.java,Expression_MethodInvocation_MethodInvocation_001_F.java,F,1,0
+Doop,Doop,68,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,!Expression_MethodInvocation_MethodInvocation_001_F.java && Expression_MethodInvocation_MethodInvocation_002_T.java,Expression_MethodInvocation_MethodInvocation_002_T.java,T,0,0
+Doop,Doop,69,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,CallExpression_CustomCode_Interface_function_001_T.java && !CallExpression_CustomCode_Interface_function_002_F.java,CallExpression_CustomCode_Interface_function_002_F.java,F,1,0
+Doop,Doop,69,完整度->单应用跟踪完整度->函数和方法调用->库函数调用,CallExpression_CustomCode_Interface_function_001_T.java && !CallExpression_CustomCode_Interface_function_002_F.java,CallExpression_CustomCode_Interface_function_001_T.java,T,0,0
+Doop,Doop,70,完整度->单应用跟踪完整度->函数和方法调用->方法重写,Expression_Override_001_T.java && !Expression_Override_002_F.java,Expression_Override_002_F.java,F,1,0
+Doop,Doop,70,完整度->单应用跟踪完整度->函数和方法调用->方法重写,Expression_Override_001_T.java && !Expression_Override_002_F.java,Expression_Override_001_T.java,T,0,0
+Doop,Doop,71,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,function_return_value_passing_001_T.java && !function_return_value_passing_002_F.java,function_return_value_passing_002_F.java,F,0,0
+Doop,Doop,71,完整度->单应用跟踪完整度->函数和方法调用->返回值传递,function_return_value_passing_001_T.java && !function_return_value_passing_002_F.java,function_return_value_passing_001_T.java,T,1,0
+Doop,Doop,72,完整度->单应用跟踪完整度->函数和方法调用->链式调用,!Expression_MethodInvocation_Argument_001_F.java && Expression_MethodInvocation_Argument_002_T.java,Expression_MethodInvocation_Argument_001_F.java,F,1,0
+Doop,Doop,72,完整度->单应用跟踪完整度->函数和方法调用->链式调用,!Expression_MethodInvocation_Argument_001_F.java && Expression_MethodInvocation_Argument_002_T.java,Expression_MethodInvocation_Argument_002_T.java,T,0,0
+Doop,Doop,73,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_field_001_T.java && !static_field_002_F.java,static_field_002_F.java,F,1,0
+Doop,Doop,73,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_field_001_T.java && !static_field_002_F.java,static_field_001_T.java,T,0,0
+Doop,Doop,74,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_method_001_T.java && !static_method_002_F.java,static_method_002_F.java,F,1,0
+Doop,Doop,74,完整度->单应用跟踪完整度->函数和方法调用->静态方法,static_method_001_T.java && !static_method_002_F.java,static_method_001_T.java,T,0,0
+Doop,Doop,75,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,higher_order_function_001_T.java && !higher_order_function_002_F.java,higher_order_function_002_F.java,F,0,0
+Doop,Doop,75,完整度->单应用跟踪完整度->函数和方法调用->高阶函数,higher_order_function_001_T.java && !higher_order_function_002_F.java,higher_order_function_001_T.java,T,1,0
+Doop,Doop,76,完整度->单应用跟踪完整度->别名,!FieldUnAlias_001_F.java && FieldUnAlias_002_T.java,FieldUnAlias_001_F.java,F,0,0
+Doop,Doop,76,完整度->单应用跟踪完整度->别名,!FieldUnAlias_001_F.java && FieldUnAlias_002_T.java,FieldUnAlias_002_T.java,T,1,0
+Doop,Doop,77,完整度->单应用跟踪完整度->别名,!InnerClassAlias_003_F.java && !InnerClassAlias_004_F.java && InnerClassAlias_005_T.java && InnerClassAlias_006_T.java,InnerClassAlias_003_F.java,F,0,0
+Doop,Doop,77,完整度->单应用跟踪完整度->别名,!InnerClassAlias_003_F.java && !InnerClassAlias_004_F.java && InnerClassAlias_005_T.java && InnerClassAlias_006_T.java,InnerClassAlias_004_F.java,F,1,0
+Doop,Doop,77,完整度->单应用跟踪完整度->别名,!InnerClassAlias_003_F.java && !InnerClassAlias_004_F.java && InnerClassAlias_005_T.java && InnerClassAlias_006_T.java,InnerClassAlias_005_T.java,T,1,0
+Doop,Doop,77,完整度->单应用跟踪完整度->别名,!InnerClassAlias_003_F.java && !InnerClassAlias_004_F.java && InnerClassAlias_005_T.java && InnerClassAlias_006_T.java,InnerClassAlias_006_T.java,T,1,0
+Doop,Doop,78,完整度->单应用跟踪完整度->别名,FieldUnAlias_003_T.java && !FieldUnAlias_004_F.java,FieldUnAlias_004_F.java,F,0,0
+Doop,Doop,78,完整度->单应用跟踪完整度->别名,FieldUnAlias_003_T.java && !FieldUnAlias_004_F.java,FieldUnAlias_003_T.java,T,1,0
+Doop,Doop,79,完整度->单应用跟踪完整度->别名,HeapOverwriteAlias_001_T.java && !HeapOverwriteAlias_002_F.java,HeapOverwriteAlias_002_F.java,F,1,1
+Doop,Doop,79,完整度->单应用跟踪完整度->别名,HeapOverwriteAlias_001_T.java && !HeapOverwriteAlias_002_F.java,HeapOverwriteAlias_001_T.java,T,1,1
+Doop,Doop,80,完整度->单应用跟踪完整度->别名,HeapOverwriteAlias_003_T.java && !HeapOverwriteAlias_004_F.java,HeapOverwriteAlias_004_F.java,F,0,0
+Doop,Doop,80,完整度->单应用跟踪完整度->别名,HeapOverwriteAlias_003_T.java && !HeapOverwriteAlias_004_F.java,HeapOverwriteAlias_003_T.java,T,1,0
+Doop,Doop,81,完整度->单应用跟踪完整度->别名,HeapPointsToSelfAlias_001_T.java && !HeapPointsToSelfAlias_002_F.java,HeapPointsToSelfAlias_002_F.java,F,0,0
+Doop,Doop,81,完整度->单应用跟踪完整度->别名,HeapPointsToSelfAlias_001_T.java && !HeapPointsToSelfAlias_002_F.java,HeapPointsToSelfAlias_001_T.java,T,1,0
+Doop,Doop,82,完整度->单应用跟踪完整度->别名,InnerClassAlias_001_T.java && !InnerClassAlias_002_F.java,InnerClassAlias_002_F.java,F,1,1
+Doop,Doop,82,完整度->单应用跟踪完整度->别名,InnerClassAlias_001_T.java && !InnerClassAlias_002_F.java,InnerClassAlias_001_T.java,T,1,1
+Doop,Doop,83,完整度->单应用跟踪完整度->别名,InnerClassAlias_007_T.java && !InnerClassAlias_008_F.java,InnerClassAlias_008_F.java,F,1,0
+Doop,Doop,83,完整度->单应用跟踪完整度->别名,InnerClassAlias_007_T.java && !InnerClassAlias_008_F.java,InnerClassAlias_007_T.java,T,0,0
+Doop,Doop,84,完整度->单应用跟踪完整度->别名,InnerClassAlias_009_T.java && !InnerClassAlias_010_F.java,InnerClassAlias_010_F.java,F,0,0
+Doop,Doop,84,完整度->单应用跟踪完整度->别名,InnerClassAlias_009_T.java && !InnerClassAlias_010_F.java,InnerClassAlias_009_T.java,T,1,0
+Doop,Doop,85,完整度->单应用跟踪完整度->别名,NullAlias_001_T.java && !NullAlias_002_F.java,NullAlias_002_F.java,F,0,0
+Doop,Doop,85,完整度->单应用跟踪完整度->别名,NullAlias_001_T.java && !NullAlias_002_F.java,NullAlias_001_T.java,T,1,0
+Doop,Doop,86,完整度->单应用跟踪完整度->别名,PrimitiveFieldAccess_001_T.java && !PrimitiveFieldAccess_002_F.java,PrimitiveFieldAccess_002_F.java,F,1,0
+Doop,Doop,86,完整度->单应用跟踪完整度->别名,PrimitiveFieldAccess_001_T.java && !PrimitiveFieldAccess_002_F.java,PrimitiveFieldAccess_001_T.java,T,0,0
+Doop,Doop,87,完整度->单应用跟踪完整度->别名,PrimitiveFieldAccess_003_T.java && !PrimitiveFieldAccess_004_F.java,PrimitiveFieldAccess_004_F.java,F,1,0
+Doop,Doop,87,完整度->单应用跟踪完整度->别名,PrimitiveFieldAccess_003_T.java && !PrimitiveFieldAccess_004_F.java,PrimitiveFieldAccess_003_T.java,T,0,0
+Doop,Doop,88,完整度->单应用跟踪完整度->别名,ReturnAlias_001_T.java && !ReturnAlias_002_F.java,ReturnAlias_002_F.java,F,0,0
+Doop,Doop,88,完整度->单应用跟踪完整度->别名,ReturnAlias_001_T.java && !ReturnAlias_002_F.java,ReturnAlias_001_T.java,T,1,0
+Doop,Doop,89,完整度->单应用跟踪完整度->别名,ReturnAlias_003_T.java && !ReturnAlias_004_F.java,ReturnAlias_004_F.java,F,0,0
+Doop,Doop,89,完整度->单应用跟踪完整度->别名,ReturnAlias_003_T.java && !ReturnAlias_004_F.java,ReturnAlias_003_T.java,T,1,0
+Doop,Doop,90,完整度->单应用跟踪完整度->别名,SameArgumentAlias_001_T.java && !SameArgumentAlias_002_F.java,SameArgumentAlias_002_F.java,F,1,1
+Doop,Doop,90,完整度->单应用跟踪完整度->别名,SameArgumentAlias_001_T.java && !SameArgumentAlias_002_F.java,SameArgumentAlias_001_T.java,T,1,1
+Doop,Doop,91,完整度->单应用跟踪完整度->别名,SingleFieldAccessAlias_001_T.java && !SingleFieldAccessAlias_002_F.java,SingleFieldAccessAlias_002_F.java,F,0,0
+Doop,Doop,91,完整度->单应用跟踪完整度->别名,SingleFieldAccessAlias_001_T.java && !SingleFieldAccessAlias_002_F.java,SingleFieldAccessAlias_001_T.java,T,1,0
+Doop,Doop,92,完整度->单应用跟踪完整度->别名,StaticFieldAlias_001_T.java && !StaticFieldAlias_002_F.java,StaticFieldAlias_002_F.java,F,0,0
+Doop,Doop,92,完整度->单应用跟踪完整度->别名,StaticFieldAlias_001_T.java && !StaticFieldAlias_002_F.java,StaticFieldAlias_001_T.java,T,1,0
+Doop,Doop,93,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_001_T.java && !static_variable_002_F.java,static_variable_002_F.java,F,1,1
+Doop,Doop,93,完整度->单应用跟踪完整度->变量作用域->静态变量,static_variable_001_T.java && !static_variable_002_F.java,static_variable_001_T.java,T,1,1
+Doop,Doop,94,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,CompletableFuture_001_T.java && !CompletableFuture_002_F.java,CompletableFuture_002_F.java,F,0,0
+Doop,Doop,94,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,CompletableFuture_001_T.java && !CompletableFuture_002_F.java,CompletableFuture_001_T.java,T,1,0
+Doop,Doop,95,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,CompletableFuture_003_T.java && !CompletableFuture_004_F.java,CompletableFuture_004_F.java,F,0,0
+Doop,Doop,95,完整度->单应用跟踪完整度->并发、多线程、异步->同步原语,CompletableFuture_003_T.java && !CompletableFuture_004_F.java,CompletableFuture_003_T.java,T,1,0
+Doop,Doop,96,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_001_T.java && !Async_Multithreading_002_F.java,Async_Multithreading_002_F.java,F,1,1
+Doop,Doop,96,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_001_T.java && !Async_Multithreading_002_F.java,Async_Multithreading_001_T.java,T,1,1
+Doop,Doop,97,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_003_T.java && !Async_Multithreading_004_F.java,Async_Multithreading_004_F.java,F,1,1
+Doop,Doop,97,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_003_T.java && !Async_Multithreading_004_F.java,Async_Multithreading_003_T.java,T,1,1
+Doop,Doop,98,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_005_T.java && !Async_Multithreading_006_F.java,Async_Multithreading_006_F.java,F,1,1
+Doop,Doop,98,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_005_T.java && !Async_Multithreading_006_F.java,Async_Multithreading_005_T.java,T,1,1
+Doop,Doop,99,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_007_T.java && !Async_Multithreading_008_F.java,Async_Multithreading_008_F.java,F,1,1
+Doop,Doop,99,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_007_T.java && !Async_Multithreading_008_F.java,Async_Multithreading_007_T.java,T,1,1
+Doop,Doop,100,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_009_T.java && !Async_Multithreading_010_F.java,Async_Multithreading_010_F.java,F,1,1
+Doop,Doop,100,完整度->单应用跟踪完整度->并发、多线程、异步->多线程,Async_Multithreading_009_T.java && !Async_Multithreading_010_F.java,Async_Multithreading_009_T.java,T,1,1
+Doop,Doop,101,完整度->单应用跟踪完整度->异常与错误处理->异常抛出和捕获,Statement_FinallyStatement_001_T.java && !Statement_FinallyStatement_002_F.java,Statement_FinallyStatement_002_F.java,F,1,1
+Doop,Doop,101,完整度->单应用跟踪完整度->异常与错误处理->异常抛出和捕获,Statement_FinallyStatement_001_T.java && !Statement_FinallyStatement_002_F.java,Statement_FinallyStatement_001_T.java,T,1,1
+Doop,Doop,102,完整度->单应用跟踪完整度->异常与错误处理->异常抛出和捕获,Statement_TryBlock_001_T.java && !Statement_TryBlock_002_F.java,Statement_TryBlock_002_F.java,F,1,0
+Doop,Doop,102,完整度->单应用跟踪完整度->异常与错误处理->异常抛出和捕获,Statement_TryBlock_001_T.java && !Statement_TryBlock_002_F.java,Statement_TryBlock_001_T.java,T,0,0
+Doop,Doop,103,完整度->单应用跟踪完整度->异常与错误处理->异常抛出和捕获,Statement_TryCatchStatement_001_T.java && !Statement_TryCatchStatement_002_F.java,Statement_TryCatchStatement_002_F.java,F,1,0
+Doop,Doop,103,完整度->单应用跟踪完整度->异常与错误处理->异常抛出和捕获,Statement_TryCatchStatement_001_T.java && !Statement_TryCatchStatement_002_F.java,Statement_TryCatchStatement_001_T.java,T,0,0
+Doop,Doop,104,完整度->单应用跟踪完整度->异常与错误处理->断言,Statement_AssertStatement_001_T.java && !Statement_AssertStatement_002_F.java,Statement_AssertStatement_002_F.java,F,0,0
+Doop,Doop,104,完整度->单应用跟踪完整度->异常与错误处理->断言,Statement_AssertStatement_001_T.java && !Statement_AssertStatement_002_F.java,Statement_AssertStatement_001_T.java,T,1,0
+Doop,Doop,105,完整度->单应用跟踪完整度->接口与类->匿名对象,CallExpression_CustomCode_anonymous_object_001_T.java && !CallExpression_CustomCode_anonymous_object_002_F.java,CallExpression_CustomCode_anonymous_object_002_F.java,F,1,1
+Doop,Doop,105,完整度->单应用跟踪完整度->接口与类->匿名对象,CallExpression_CustomCode_anonymous_object_001_T.java && !CallExpression_CustomCode_anonymous_object_002_F.java,CallExpression_CustomCode_anonymous_object_001_T.java,T,1,1
+Doop,Doop,106,完整度->单应用跟踪完整度->接口与类->复杂对象,CallExpression_CustomCode_Class_001_T.java && !CallExpression_CustomCode_Class_002_F.java,CallExpression_CustomCode_Class_002_F.java,F,1,1
+Doop,Doop,106,完整度->单应用跟踪完整度->接口与类->复杂对象,CallExpression_CustomCode_Class_001_T.java && !CallExpression_CustomCode_Class_002_F.java,CallExpression_CustomCode_Class_001_T.java,T,1,1
+Doop,Doop,107,完整度->单应用跟踪完整度->接口与类->复杂对象,CallExpression_CustomCode_Class_003_T.java && !CallExpression_CustomCode_Class_004_F.java,CallExpression_CustomCode_Class_004_F.java,F,0,0
+Doop,Doop,107,完整度->单应用跟踪完整度->接口与类->复杂对象,CallExpression_CustomCode_Class_003_T.java && !CallExpression_CustomCode_Class_004_F.java,CallExpression_CustomCode_Class_003_T.java,T,1,0
+Doop,Doop,108,完整度->单应用跟踪完整度->接口与类->复杂对象,CallExpression_CustomCode_Interface_001_T.java && !CallExpression_CustomCode_Interface_002_F.java,CallExpression_CustomCode_Interface_002_F.java,F,1,0
+Doop,Doop,108,完整度->单应用跟踪完整度->接口与类->复杂对象,CallExpression_CustomCode_Interface_001_T.java && !CallExpression_CustomCode_Interface_002_F.java,CallExpression_CustomCode_Interface_001_T.java,T,0,0
+Doop,Doop,109,完整度->单应用跟踪完整度->接口与类->抽象类的实现类,CallExpression_CustomCode_abstract_class_001_T.java && !CallExpression_CustomCode_abstract_class_002_F.java,CallExpression_CustomCode_abstract_class_002_F.java,F,1,1
+Doop,Doop,109,完整度->单应用跟踪完整度->接口与类->抽象类的实现类,CallExpression_CustomCode_abstract_class_001_T.java && !CallExpression_CustomCode_abstract_class_002_F.java,CallExpression_CustomCode_abstract_class_001_T.java,T,1,1
+Doop,Doop,110,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_001_T.java && !simple_object_002_F.java,simple_object_002_F.java,F,1,0
+Doop,Doop,110,完整度->单应用跟踪完整度->接口与类->简单对象,simple_object_001_T.java && !simple_object_002_F.java,simple_object_001_T.java,T,0,0
+Doop,Doop,111,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_ByteArray_001_T.java && !Base_ByteArray_002_F.java)||(Base_ByteArray_003_T.java && !Base_ByteArray_004_F.java),Base_ByteArray_002_F.java,F,1,0
+Doop,Doop,111,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_ByteArray_001_T.java && !Base_ByteArray_002_F.java)||(Base_ByteArray_003_T.java && !Base_ByteArray_004_F.java),Base_ByteArray_004_F.java,F,1,0
+Doop,Doop,111,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_ByteArray_001_T.java && !Base_ByteArray_002_F.java)||(Base_ByteArray_003_T.java && !Base_ByteArray_004_F.java),Base_ByteArray_001_T.java,T,0,0
+Doop,Doop,111,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_ByteArray_001_T.java && !Base_ByteArray_002_F.java)||(Base_ByteArray_003_T.java && !Base_ByteArray_004_F.java),Base_ByteArray_003_T.java,T,0,0
+Doop,Doop,112,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_001_T.java && !Base_Byte_002_F.java)||(Base_Byte_005_T.java && !Base_Byte_006_F.java),Base_Byte_002_F.java,F,1,0
+Doop,Doop,112,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_001_T.java && !Base_Byte_002_F.java)||(Base_Byte_005_T.java && !Base_Byte_006_F.java),Base_Byte_006_F.java,F,1,0
+Doop,Doop,112,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_001_T.java && !Base_Byte_002_F.java)||(Base_Byte_005_T.java && !Base_Byte_006_F.java),Base_Byte_001_T.java,T,0,0
+Doop,Doop,112,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_001_T.java && !Base_Byte_002_F.java)||(Base_Byte_005_T.java && !Base_Byte_006_F.java),Base_Byte_005_T.java,T,0,0
+Doop,Doop,113,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_003_T.java && !Base_Byte_004_F.java)||(Base_Byte_007_T.java && !Base_Byte_008_F.java),Base_Byte_004_F.java,F,1,1
+Doop,Doop,113,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_003_T.java && !Base_Byte_004_F.java)||(Base_Byte_007_T.java && !Base_Byte_008_F.java),Base_Byte_008_F.java,F,1,1
+Doop,Doop,113,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_003_T.java && !Base_Byte_004_F.java)||(Base_Byte_007_T.java && !Base_Byte_008_F.java),Base_Byte_003_T.java,T,1,1
+Doop,Doop,113,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Byte_003_T.java && !Base_Byte_004_F.java)||(Base_Byte_007_T.java && !Base_Byte_008_F.java),Base_Byte_007_T.java,T,1,1
+Doop,Doop,114,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_CharArray_001_T.java && !Base_CharArray_002_F.java)||(Base_CharArray_003_T.java && !Base_CharArray_004_F.java),Base_CharArray_002_F.java,F,1,0
+Doop,Doop,114,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_CharArray_001_T.java && !Base_CharArray_002_F.java)||(Base_CharArray_003_T.java && !Base_CharArray_004_F.java),Base_CharArray_004_F.java,F,1,0
+Doop,Doop,114,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_CharArray_001_T.java && !Base_CharArray_002_F.java)||(Base_CharArray_003_T.java && !Base_CharArray_004_F.java),Base_CharArray_001_T.java,T,0,0
+Doop,Doop,114,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_CharArray_001_T.java && !Base_CharArray_002_F.java)||(Base_CharArray_003_T.java && !Base_CharArray_004_F.java),Base_CharArray_003_T.java,T,0,0
+Doop,Doop,115,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_001_T.java && !Base_Char_002_F.java)||(Base_Char_005_T.java && !Base_Char_006_F.java),Base_Char_002_F.java,F,1,0
+Doop,Doop,115,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_001_T.java && !Base_Char_002_F.java)||(Base_Char_005_T.java && !Base_Char_006_F.java),Base_Char_006_F.java,F,1,0
+Doop,Doop,115,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_001_T.java && !Base_Char_002_F.java)||(Base_Char_005_T.java && !Base_Char_006_F.java),Base_Char_001_T.java,T,0,0
+Doop,Doop,115,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_001_T.java && !Base_Char_002_F.java)||(Base_Char_005_T.java && !Base_Char_006_F.java),Base_Char_005_T.java,T,0,0
+Doop,Doop,116,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_003_T.java && !Base_Char_004_F.java)||(Base_Char_007_T.java && !Base_Char_008_F.java),Base_Char_004_F.java,F,1,1
+Doop,Doop,116,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_003_T.java && !Base_Char_004_F.java)||(Base_Char_007_T.java && !Base_Char_008_F.java),Base_Char_008_F.java,F,1,1
+Doop,Doop,116,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_003_T.java && !Base_Char_004_F.java)||(Base_Char_007_T.java && !Base_Char_008_F.java),Base_Char_003_T.java,T,1,1
+Doop,Doop,116,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Char_003_T.java && !Base_Char_004_F.java)||(Base_Char_007_T.java && !Base_Char_008_F.java),Base_Char_007_T.java,T,1,1
+Doop,Doop,117,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Double_001_T.java && !Base_Double_002_F.java)||(Base_Double_003_T.java && !Base_Double_004_F.java),Base_Double_002_F.java,F,1,0
+Doop,Doop,117,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Double_001_T.java && !Base_Double_002_F.java)||(Base_Double_003_T.java && !Base_Double_004_F.java),Base_Double_004_F.java,F,1,0
+Doop,Doop,117,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Double_001_T.java && !Base_Double_002_F.java)||(Base_Double_003_T.java && !Base_Double_004_F.java),Base_Double_001_T.java,T,0,0
+Doop,Doop,117,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Double_001_T.java && !Base_Double_002_F.java)||(Base_Double_003_T.java && !Base_Double_004_F.java),Base_Double_003_T.java,T,0,0
+Doop,Doop,118,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Float_001_T.java && !Base_Float_002_F.java)||(Base_Float_003_T.java && !Base_Float_004_F.java),Base_Float_002_F.java,F,1,0
+Doop,Doop,118,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Float_001_T.java && !Base_Float_002_F.java)||(Base_Float_003_T.java && !Base_Float_004_F.java),Base_Float_004_F.java,F,1,0
+Doop,Doop,118,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Float_001_T.java && !Base_Float_002_F.java)||(Base_Float_003_T.java && !Base_Float_004_F.java),Base_Float_001_T.java,T,0,0
+Doop,Doop,118,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Float_001_T.java && !Base_Float_002_F.java)||(Base_Float_003_T.java && !Base_Float_004_F.java),Base_Float_003_T.java,T,0,0
+Doop,Doop,119,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_001_T.java && !Base_Integer_002_F.java)||(Base_Integer_003_T.java && !Base_Integer_004_F.java),Base_Integer_002_F.java,F,1,1
+Doop,Doop,119,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_001_T.java && !Base_Integer_002_F.java)||(Base_Integer_003_T.java && !Base_Integer_004_F.java),Base_Integer_004_F.java,F,1,1
+Doop,Doop,119,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_001_T.java && !Base_Integer_002_F.java)||(Base_Integer_003_T.java && !Base_Integer_004_F.java),Base_Integer_001_T.java,T,1,1
+Doop,Doop,119,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_001_T.java && !Base_Integer_002_F.java)||(Base_Integer_003_T.java && !Base_Integer_004_F.java),Base_Integer_003_T.java,T,0,1
+Doop,Doop,120,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_005_T.java && !Base_Integer_006_F.java)||(Base_Integer_007_T.java && !Base_Integer_008_F.java),Base_Integer_006_F.java,F,1,0
+Doop,Doop,120,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_005_T.java && !Base_Integer_006_F.java)||(Base_Integer_007_T.java && !Base_Integer_008_F.java),Base_Integer_008_F.java,F,1,0
+Doop,Doop,120,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_005_T.java && !Base_Integer_006_F.java)||(Base_Integer_007_T.java && !Base_Integer_008_F.java),Base_Integer_005_T.java,T,0,0
+Doop,Doop,120,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Integer_005_T.java && !Base_Integer_006_F.java)||(Base_Integer_007_T.java && !Base_Integer_008_F.java),Base_Integer_007_T.java,T,0,0
+Doop,Doop,121,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_001_T.java && !Base_Long_002_F.java)||(Base_Long_005_T.java && !Base_Long_006_F.java),Base_Long_002_F.java,F,1,0
+Doop,Doop,121,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_001_T.java && !Base_Long_002_F.java)||(Base_Long_005_T.java && !Base_Long_006_F.java),Base_Long_006_F.java,F,1,0
+Doop,Doop,121,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_001_T.java && !Base_Long_002_F.java)||(Base_Long_005_T.java && !Base_Long_006_F.java),Base_Long_001_T.java,T,0,0
+Doop,Doop,121,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_001_T.java && !Base_Long_002_F.java)||(Base_Long_005_T.java && !Base_Long_006_F.java),Base_Long_005_T.java,T,0,0
+Doop,Doop,122,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_003_T.java && !Base_Long_004_F.java)||(Base_Long_007_T.java && !Base_Long_008_F.java),Base_Long_004_F.java,F,1,1
+Doop,Doop,122,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_003_T.java && !Base_Long_004_F.java)||(Base_Long_007_T.java && !Base_Long_008_F.java),Base_Long_008_F.java,F,1,1
+Doop,Doop,122,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_003_T.java && !Base_Long_004_F.java)||(Base_Long_007_T.java && !Base_Long_008_F.java),Base_Long_003_T.java,T,1,1
+Doop,Doop,122,完整度->单应用跟踪完整度->数据类型和结构->基础数据类型,(Base_Long_003_T.java && !Base_Long_004_F.java)||(Base_Long_007_T.java && !Base_Long_008_F.java),Base_Long_007_T.java,T,1,1
+Doop,Doop,123,完整度->单应用跟踪完整度->数据类型和结构->字典,(Base_Map_001_T.java && !Base_Map_002_F.java)||(Base_Map_003_T.java && !Base_Map_004_F.java),Base_Map_002_F.java,F,1,1
+Doop,Doop,123,完整度->单应用跟踪完整度->数据类型和结构->字典,(Base_Map_001_T.java && !Base_Map_002_F.java)||(Base_Map_003_T.java && !Base_Map_004_F.java),Base_Map_004_F.java,F,1,1
+Doop,Doop,123,完整度->单应用跟踪完整度->数据类型和结构->字典,(Base_Map_001_T.java && !Base_Map_002_F.java)||(Base_Map_003_T.java && !Base_Map_004_F.java),Base_Map_001_T.java,T,1,1
+Doop,Doop,123,完整度->单应用跟踪完整度->数据类型和结构->字典,(Base_Map_001_T.java && !Base_Map_002_F.java)||(Base_Map_003_T.java && !Base_Map_004_F.java),Base_Map_003_T.java,T,1,1
+Doop,Doop,124,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_StringArray_001_T.java && !Base_StringArray_002_F.java,Base_StringArray_002_F.java,F,1,0
+Doop,Doop,124,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_StringArray_001_T.java && !Base_StringArray_002_F.java,Base_StringArray_001_T.java,T,0,0
+Doop,Doop,125,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_StringBuffer_001_T.java && !Base_StringBuffer_002_F.java,Base_StringBuffer_002_F.java,F,1,1
+Doop,Doop,125,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_StringBuffer_001_T.java && !Base_StringBuffer_002_F.java,Base_StringBuffer_001_T.java,T,1,1
+Doop,Doop,126,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_StringBuilder_001_T.java && !Base_StringBuilder_002_F.java,Base_StringBuilder_002_F.java,F,1,1
+Doop,Doop,126,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_StringBuilder_001_T.java && !Base_StringBuilder_002_F.java,Base_StringBuilder_001_T.java,T,1,1
+Doop,Doop,127,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_String_001_T.java && !Base_String_002_F.java,Base_String_002_F.java,F,1,1
+Doop,Doop,127,完整度->单应用跟踪完整度->数据类型和结构->字符串,Base_String_001_T.java && !Base_String_002_F.java,Base_String_001_T.java,T,1,1
+Doop,Doop,128,完整度->单应用跟踪完整度->数据类型和结构->指针,CallExpression_CustomCode_Class_generics_001_T.java && !CallExpression_CustomCode_Class_generics_002_F.java,CallExpression_CustomCode_Class_generics_002_F.java,F,1,1
+Doop,Doop,128,完整度->单应用跟踪完整度->数据类型和结构->指针,CallExpression_CustomCode_Class_generics_001_T.java && !CallExpression_CustomCode_Class_generics_002_F.java,CallExpression_CustomCode_Class_generics_001_T.java,T,1,1
+Doop,Doop,129,完整度->单应用跟踪完整度->数据类型和结构->指针,CallExpression_CustomCode_Class_generics_003_T.java && !CallExpression_CustomCode_Class_generics_004_F.java,CallExpression_CustomCode_Class_generics_004_F.java,F,1,1
+Doop,Doop,129,完整度->单应用跟踪完整度->数据类型和结构->指针,CallExpression_CustomCode_Class_generics_003_T.java && !CallExpression_CustomCode_Class_generics_004_F.java,CallExpression_CustomCode_Class_generics_003_T.java,T,1,1
+Doop,Doop,130,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_001_T.java && !Base_ArrayAccess_002_F.java,Base_ArrayAccess_002_F.java,F,0,0
+Doop,Doop,130,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_001_T.java && !Base_ArrayAccess_002_F.java,Base_ArrayAccess_001_T.java,T,0,0
+Doop,Doop,131,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_003_T.java && !Base_ArrayAccess_004_F.java,Base_ArrayAccess_004_F.java,F,1,0
+Doop,Doop,131,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_003_T.java && !Base_ArrayAccess_004_F.java,Base_ArrayAccess_003_T.java,T,0,0
+Doop,Doop,132,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_005_T.java && !Base_ArrayAccess_006_F.java,Base_ArrayAccess_006_F.java,F,1,0
+Doop,Doop,132,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_005_T.java && !Base_ArrayAccess_006_F.java,Base_ArrayAccess_005_T.java,T,0,0
+Doop,Doop,133,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_007_T.java && !Base_ArrayAccess_008_F.java,Base_ArrayAccess_008_F.java,F,1,1
+Doop,Doop,133,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_007_T.java && !Base_ArrayAccess_008_F.java,Base_ArrayAccess_007_T.java,T,1,1
+Doop,Doop,134,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_009_T.java && !Base_ArrayAccess_010_F.java,Base_ArrayAccess_010_F.java,F,1,0
+Doop,Doop,134,完整度->单应用跟踪完整度->数据类型和结构->数组,Base_ArrayAccess_009_T.java && !Base_ArrayAccess_010_F.java,Base_ArrayAccess_009_T.java,T,0,0
+Doop,Doop,135,完整度->单应用跟踪完整度->数据类型和结构->集合,(Base_Queue_001_T.java && !Base_Queue_002_F.java)||(Base_Queue_003_T.java && !Base_Queue_004_F.java),Base_Queue_002_F.java,F,1,0
+Doop,Doop,135,完整度->单应用跟踪完整度->数据类型和结构->集合,(Base_Queue_001_T.java && !Base_Queue_002_F.java)||(Base_Queue_003_T.java && !Base_Queue_004_F.java),Base_Queue_004_F.java,F,1,0
+Doop,Doop,135,完整度->单应用跟踪完整度->数据类型和结构->集合,(Base_Queue_001_T.java && !Base_Queue_002_F.java)||(Base_Queue_003_T.java && !Base_Queue_004_F.java),Base_Queue_001_T.java,T,0,0
+Doop,Doop,135,完整度->单应用跟踪完整度->数据类型和结构->集合,(Base_Queue_001_T.java && !Base_Queue_002_F.java)||(Base_Queue_003_T.java && !Base_Queue_004_F.java),Base_Queue_003_T.java,T,0,0
+Doop,Doop,136,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_001_T.java && !Base_List_002_F.java,Base_List_002_F.java,F,1,1
+Doop,Doop,136,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_001_T.java && !Base_List_002_F.java,Base_List_001_T.java,T,1,1
+Doop,Doop,137,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_003_T.java && !Base_List_004_F.java,Base_List_004_F.java,F,1,1
+Doop,Doop,137,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_003_T.java && !Base_List_004_F.java,Base_List_003_T.java,T,1,1
+Doop,Doop,138,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_005_T.java && !Base_List_006_F.java,Base_List_006_F.java,F,0,0
+Doop,Doop,138,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_005_T.java && !Base_List_006_F.java,Base_List_005_T.java,T,1,0
+Doop,Doop,139,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_007_T.java && !Base_List_008_F.java,Base_List_008_F.java,F,0,0
+Doop,Doop,139,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_List_007_T.java && !Base_List_008_F.java,Base_List_007_T.java,T,1,0
+Doop,Doop,140,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Queue_005_T.java && !Base_Queue_006_F.java,Base_Queue_006_F.java,F,1,0
+Doop,Doop,140,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Queue_005_T.java && !Base_Queue_006_F.java,Base_Queue_005_T.java,T,0,0
+Doop,Doop,141,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Set_001_T.java && !Base_Set_002_F.java,Base_Set_002_F.java,F,1,1
+Doop,Doop,141,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Set_001_T.java && !Base_Set_002_F.java,Base_Set_001_T.java,T,1,1
+Doop,Doop,142,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Set_003_T.java && !Base_Set_004_F.java,Base_Set_004_F.java,F,1,0
+Doop,Doop,142,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Set_003_T.java && !Base_Set_004_F.java,Base_Set_003_T.java,T,0,0
+Doop,Doop,143,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Set_005_T.java && !Base_Set_006_F.java,Base_Set_006_F.java,F,0,0
+Doop,Doop,143,完整度->单应用跟踪完整度->数据类型和结构->集合,Base_Set_005_T.java && !Base_Set_006_F.java,Base_Set_005_T.java,T,1,0
+Doop,Doop,144,完整度->单应用跟踪完整度->文件、包、命名空间->跨包,(cross_directory_001_T_a.java || cross_directory_001_T_b.java) && !(cross_directory_002_F_a.java || cross_directory_002_F_b.java),cross_directory_002_F_a.java,F,1,1
+Doop,Doop,144,完整度->单应用跟踪完整度->文件、包、命名空间->跨包,(cross_directory_001_T_a.java || cross_directory_001_T_b.java) && !(cross_directory_002_F_a.java || cross_directory_002_F_b.java),cross_directory_002_F_b.java,F,1,1
+Doop,Doop,144,完整度->单应用跟踪完整度->文件、包、命名空间->跨包,(cross_directory_001_T_a.java || cross_directory_001_T_b.java) && !(cross_directory_002_F_a.java || cross_directory_002_F_b.java),cross_directory_001_T_a.java,T,1,1
+Doop,Doop,144,完整度->单应用跟踪完整度->文件、包、命名空间->跨包,(cross_directory_001_T_a.java || cross_directory_001_T_b.java) && !(cross_directory_002_F_a.java || cross_directory_002_F_b.java),cross_directory_001_T_b.java,T,1,1
+Doop,Doop,145,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T_a.java || cross_file_001_T_b.java) && !(cross_file_002_F_a.java || cross_file_002_F_b.java),cross_file_002_F_a.java,F,1,1
+Doop,Doop,145,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T_a.java || cross_file_001_T_b.java) && !(cross_file_002_F_a.java || cross_file_002_F_b.java),cross_file_002_F_b.java,F,1,1
+Doop,Doop,145,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T_a.java || cross_file_001_T_b.java) && !(cross_file_002_F_a.java || cross_file_002_F_b.java),cross_file_001_T_a.java,T,1,1
+Doop,Doop,145,完整度->单应用跟踪完整度->文件、包、命名空间->跨文件,(cross_file_001_T_a.java || cross_file_001_T_b.java) && !(cross_file_002_F_a.java || cross_file_002_F_b.java),cross_file_001_T_b.java,T,1,1
+Doop,Doop,146,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_DoStatement_001_T.java && !Statement_DoStatement_002_F.java,Statement_DoStatement_002_F.java,F,1,0
+Doop,Doop,146,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_DoStatement_001_T.java && !Statement_DoStatement_002_F.java,Statement_DoStatement_001_T.java,T,0,0
+Doop,Doop,147,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_ForEachStatement_001_T.java && !Statement_ForEachStatement_002_F.java,Statement_ForEachStatement_002_F.java,F,1,1
+Doop,Doop,147,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_ForEachStatement_001_T.java && !Statement_ForEachStatement_002_F.java,Statement_ForEachStatement_001_T.java,T,1,1
+Doop,Doop,148,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_ForStatement_001_T.java && !Statement_ForStatement_002_F.java,Statement_ForStatement_002_F.java,F,1,1
+Doop,Doop,148,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_ForStatement_001_T.java && !Statement_ForStatement_002_F.java,Statement_ForStatement_001_T.java,T,1,1
+Doop,Doop,149,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_WhileStatement_001_T.java && !Statement_WhileStatement_002_F.java,Statement_WhileStatement_002_F.java,F,1,1
+Doop,Doop,149,完整度->单应用跟踪完整度->流程控制语句->循环结构,Statement_WhileStatement_001_T.java && !Statement_WhileStatement_002_F.java,Statement_WhileStatement_001_T.java,T,1,1
+Doop,Doop,150,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_001_T.java && !Statement_IfStatement_002_F.java,Statement_IfStatement_002_F.java,F,1,0
+Doop,Doop,150,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_001_T.java && !Statement_IfStatement_002_F.java,Statement_IfStatement_001_T.java,T,0,0
+Doop,Doop,151,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_003_T.java && !Statement_IfStatement_004_F.java,Statement_IfStatement_004_F.java,F,1,1
+Doop,Doop,151,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_003_T.java && !Statement_IfStatement_004_F.java,Statement_IfStatement_003_T.java,T,1,1
+Doop,Doop,152,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_005_T.java && !Statement_IfStatement_006_F.java,Statement_IfStatement_006_F.java,F,1,1
+Doop,Doop,152,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_005_T.java && !Statement_IfStatement_006_F.java,Statement_IfStatement_005_T.java,T,1,1
+Doop,Doop,153,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_007_T.java && !Statement_IfStatement_008_F.java,Statement_IfStatement_008_F.java,F,1,0
+Doop,Doop,153,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_IfStatement_007_T.java && !Statement_IfStatement_008_F.java,Statement_IfStatement_007_T.java,T,0,0
+Doop,Doop,154,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_SwitchStatement_001_T.java && !Statement_SwitchStatement_002_F.java,Statement_SwitchStatement_002_F.java,F,1,0
+Doop,Doop,154,完整度->单应用跟踪完整度->流程控制语句->条件语句,Statement_SwitchStatement_001_T.java && !Statement_SwitchStatement_002_F.java,Statement_SwitchStatement_001_T.java,T,0,0
+Doop,Doop,155,完整度->单应用跟踪完整度->表达式->Lambda表达式,Expression_LambdaExpression_001_T.java && !Expression_LambdaExpression_002_F.java,Expression_LambdaExpression_002_F.java,F,1,1
+Doop,Doop,155,完整度->单应用跟踪完整度->表达式->Lambda表达式,Expression_LambdaExpression_001_T.java && !Expression_LambdaExpression_002_F.java,Expression_LambdaExpression_001_T.java,T,1,1
+Doop,Doop,156,完整度->单应用跟踪完整度->表达式->this表达式,Expression_ThisExpression_001_T.java && !Expression_ThisExpression_002_F.java,Expression_ThisExpression_002_F.java,F,1,1
+Doop,Doop,156,完整度->单应用跟踪完整度->表达式->this表达式,Expression_ThisExpression_001_T.java && !Expression_ThisExpression_002_F.java,Expression_ThisExpression_001_T.java,T,1,1
+Doop,Doop,157,完整度->单应用跟踪完整度->表达式->this表达式,Expression_ThisExpression_Anonymous_001_T.java && !Expression_ThisExpression_Anonymous_002_F.java,Expression_ThisExpression_Anonymous_002_F.java,F,1,1
+Doop,Doop,157,完整度->单应用跟踪完整度->表达式->this表达式,Expression_ThisExpression_Anonymous_001_T.java && !Expression_ThisExpression_Anonymous_002_F.java,Expression_ThisExpression_Anonymous_001_T.java,T,1,1
+Doop,Doop,158,完整度->单应用跟踪完整度->表达式->this表达式,Expression_ThisExpression_Lambda_001_T.java && !Expression_ThisExpression_Lambda_002_F.java,Expression_ThisExpression_Lambda_002_F.java,F,1,1
+Doop,Doop,158,完整度->单应用跟踪完整度->表达式->this表达式,Expression_ThisExpression_Lambda_001_T.java && !Expression_ThisExpression_Lambda_002_F.java,Expression_ThisExpression_Lambda_001_T.java,T,1,1
+Doop,Doop,159,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_AssignmentExpression_001_T.java && !Expression_AssignmentExpression_002_F.java,Expression_AssignmentExpression_002_F.java,F,1,0
+Doop,Doop,159,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_AssignmentExpression_001_T.java && !Expression_AssignmentExpression_002_F.java,Expression_AssignmentExpression_001_T.java,T,0,0
+Doop,Doop,160,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_AssignmentExpression_003_T.java && !Expression_AssignmentExpression_004_F.java,Expression_AssignmentExpression_004_F.java,F,1,1
+Doop,Doop,160,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_AssignmentExpression_003_T.java && !Expression_AssignmentExpression_004_F.java,Expression_AssignmentExpression_003_T.java,T,1,1
+Doop,Doop,161,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_BitOperation_001_T.java && !Expression_BitOperation_002_F.java,Expression_BitOperation_002_F.java,F,1,0
+Doop,Doop,161,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_BitOperation_001_T.java && !Expression_BitOperation_002_F.java,Expression_BitOperation_001_T.java,T,0,0
+Doop,Doop,162,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_ClassInstance_Infix_001_T.java && !Expression_ClassInstance_Infix_002_F.java,Expression_ClassInstance_Infix_002_F.java,F,1,0
+Doop,Doop,162,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_ClassInstance_Infix_001_T.java && !Expression_ClassInstance_Infix_002_F.java,Expression_ClassInstance_Infix_001_T.java,T,0,0
+Doop,Doop,163,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_InfixExpression_001_T.java && !Expression_InfixExpression_002_F.java,Expression_InfixExpression_002_F.java,F,1,1
+Doop,Doop,163,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_InfixExpression_001_T.java && !Expression_InfixExpression_002_F.java,Expression_InfixExpression_001_T.java,T,1,1
+Doop,Doop,164,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_InstanceofExpression_001_T.java && !Expression_InstanceofExpression_002_F.java,Expression_InstanceofExpression_002_F.java,F,1,1
+Doop,Doop,164,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_InstanceofExpression_001_T.java && !Expression_InstanceofExpression_002_F.java,Expression_InstanceofExpression_001_T.java,T,1,1
+Doop,Doop,165,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_PostfixExpression_001_T.java && !Expression_PostfixExpression_002_F.java,Expression_PostfixExpression_002_F.java,F,1,0
+Doop,Doop,165,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_PostfixExpression_001_T.java && !Expression_PostfixExpression_002_F.java,Expression_PostfixExpression_001_T.java,T,0,0
+Doop,Doop,166,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_PrefixExpression_001_T.java && !Expression_PrefixExpression_002_F.java,Expression_PrefixExpression_002_F.java,F,1,0
+Doop,Doop,166,完整度->单应用跟踪完整度->表达式->基础表达式,Expression_PrefixExpression_001_T.java && !Expression_PrefixExpression_002_F.java,Expression_PrefixExpression_001_T.java,T,0,0
+Doop,Doop,167,完整度->单应用跟踪完整度->表达式->基础表达式,Statement_VariableDeclarationStatement_001_T.java && !Statement_VariableDeclarationStatement_002_F.java,Statement_VariableDeclarationStatement_002_F.java,F,1,0
+Doop,Doop,167,完整度->单应用跟踪完整度->表达式->基础表达式,Statement_VariableDeclarationStatement_001_T.java && !Statement_VariableDeclarationStatement_002_F.java,Statement_VariableDeclarationStatement_001_T.java,T,0,0
+Doop,Doop,168,完整度->单应用跟踪完整度->表达式->条件表达式,Expression_TernaryOperator_001_T.java && !Expression_TernaryOperator_002_F.java,Expression_TernaryOperator_002_F.java,F,1,1
+Doop,Doop,168,完整度->单应用跟踪完整度->表达式->条件表达式,Expression_TernaryOperator_001_T.java && !Expression_TernaryOperator_002_F.java,Expression_TernaryOperator_001_T.java,T,1,1
+Doop,Doop,169,完整度->单应用跟踪完整度->表达式->类型转换,Expression_CastExpression_001_T.java && !Expression_CastExpression_002_F.java,Expression_CastExpression_002_F.java,F,1,1
+Doop,Doop,169,完整度->单应用跟踪完整度->表达式->类型转换,Expression_CastExpression_001_T.java && !Expression_CastExpression_002_F.java,Expression_CastExpression_001_T.java,T,1,1
+Doop,Doop,170,完整度->单应用跟踪完整度->表达式->类型转换,Expression_CastExpression_003_T.java && !Expression_CastExpression_004_F.java,Expression_CastExpression_004_F.java,F,1,0
+Doop,Doop,170,完整度->单应用跟踪完整度->表达式->类型转换,Expression_CastExpression_003_T.java && !Expression_CastExpression_004_F.java,Expression_CastExpression_003_T.java,T,0,0

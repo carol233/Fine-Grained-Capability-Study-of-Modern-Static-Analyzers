@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsmind@0.8.3/style/jsmind.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/jsmind@0.8.3/es6/jsmind.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <style>
+        #jsmind_container {
+            height: 700px;
+        }
+
+        body {
+            margin: 0px;
+            /* padding: 0 0 120px 0; */
+        }
+
+        main {
+            float: left;
+            width: 100%;
+            padding: 10px 0px;
+        }
+
+        main ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        main ul li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-right: 10%;
+            padding: 10px;
+        }
+
+        .header {
+            width: 100%;
+            height: 40px;
+            background-color: #000;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            position: fixed;
+            top: 0;
+        }
+
+
+        .child-item {
+            color: #FFF;
+            display: inline-block;
+            width: auto;
+            cursor: pointer;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .child-2 {
+            margin-left: auto;
+        }
+
+        .child-item:not(:first-child :nth-child(2)) {
+            margin: 0px 12px;
+        }
+
+        .child-item:not(:first-child) {
+            color: #aaa;
+        }
+
+        section {
+            padding: 80px 20% 0;
+        }
+
+        .table {
+            width: 100%;
+        }
+
+        .xmind {
+            width: 100%;
+            height: 600px;
+            border: 1px solid #ccc;
+            margin-bottom: 50px;
+        }
+
+        .importance {
+            padding: 10px;
+        }
+
+        a {
+            color: inherit;
+            /* 让链接颜色继承父元素的颜色 */
+            text-decoration: none;
+            /* 移除下划线 */
+            background-color: transparent;
+            /* 清除背景颜色 */
+        }
+
+        a:hover,
+        a:active,
+        a:focus {
+            color: inherit;
+            /* 将悬浮、点击、聚焦时的颜色也设为继承父元素的颜色 */
+            text-decoration: none;
+            /* 在悬浮、点击、聚焦时移除下划线 */
+            background-color: transparent;
+            /* 悬浮、点击、聚焦时的背景颜色也设为透明 */
+        }
+
+        .table th,
+        .table td {
+            border: 1px solid #ccc; /* 设置单元格边框 */
+            padding: 10px; /* 设置内边距 */
+            text-align: center; /* 居中对齐内容 */
+        }
+
+        .table th {
+            background-color: #f4f4f4; /* 表头背景色 */
+        }
+        /* 色块说明容器 */
+        .legend-container {
+            display: flex;
+            flex-direction: column; /* 垂直排列 */
+            align-items: flex-start; /* 左对齐 */
+        }
+
+        /* 色块说明区域 */
+        .color-legend {
+            margin-top: 10px; /* 与脑图的间距 */
+            padding: 10px;
+            background-color: #f9f9f9;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 100%;
+            max-width: 400px; /* 控制宽度 */
+        }
+
+        .color-legend h4 {
+            margin: 0 0 8px; /* 标题与内容的间距 */
+            font-size: 16px;
+            color: #333;
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px; /* 色块之间的间距 */
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .color-box {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 1px solid #ccc;
+            border-radius: 2px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="child-item child-1">xAST评价体系</div>
+    <div class="child-item child-2"><a href="https://xastbenchmark.github.io/">Home</a></div>
+    <div class="child-item child-5"><a
+            href=" https://github.com/alipay/ant-application-security-testing-benchmark">Github</a></div>
+</header>
+<section>
+    <article>
+        <h2>xAST评价结果-joern(sast)</h2>
+        <p>针对应用安全测试领域（AST）缺乏有效衡量技术能力标准的业界痛点， 蚂蚁安全团队联合浙江大学网络空间安全学院的20余位专家学者， 共同设计了xAST评价体系及其测试样本套件Benchmark。以下是
+            joern 工具在 xAST XX 版本的测试结果，根据准确率、召回率、评价项达成率和评价项具体达成情况，可以评估扫描工具的引擎能力</p>
+    </article>
+    <main>
+        <h2>统计数据</h2>
+        <ul>
+            <hr>
+            <li class="importance">
+                <div>测试用例个数</div>
+                <div>373</div>
+            </li>
+            <hr>
+            <li class="importance">
+                <div>TP</div>
+                <div>141</div>
+            </li>
+            <hr>
+            <li>
+                <div>FP</div>
+                <div>42</div>
+            </li>
+            <hr>
+            <li>
+                <div>TN</div>
+                <div>135</div>
+            </li>
+            <hr>
+            <li>
+                <div>FN</div>
+                <div>55</div>
+            </li>
+            <hr>
+            <li>
+                <div>准确率</div>
+                <div>73.99%</div>
+            </li>
+            <hr>
+            <li>
+                <div>召回率</div>
+                <div>71.94%</div>
+            </li>
+            <hr>
+            <li>
+                <div>评价项达成率</div>
+                <div>38.78%</div>
+                <!-- <div>评价项达成数 / 评价项总个数 = 保留两位小数的百分数</div> -->
+            </li>
+            <hr>
+            <li>注1:TP = 测试用例实际有漏洞，被工具检出有漏洞</li>
+            <li>注2:评价项达成率 = 评价项达成数 / 评价项总个数</li>
+            <!--                 <li><a href="https://ant-design.antgroup.com/components/table-cn">下载原始结果 = file://文件的绝对路径</a></li>
+             -->            </ul>
+        <h2>等级达成情况</h2>
+        <table class="table">
+            <thead>
+            <tr>
+                <th>等级</th>
+                <th>评价项总数</th>
+                <th>达成总数</th>
+                <th>达成率</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+    <td>2</td>
+    <td>36</td>
+    <td>17</td>
+    <td>47.22%</td>
+</tr><tr>
+    <td>2+</td>
+    <td>3</td>
+    <td>2</td>
+    <td>66.67%</td>
+</tr><tr>
+    <td>3</td>
+    <td>5</td>
+    <td>0</td>
+    <td>0.00%</td>
+</tr><tr>
+    <td>4</td>
+    <td>4</td>
+    <td>0</td>
+    <td>0.00%</td>
+</tr><tr>
+    <td>4+</td>
+    <td>1</td>
+    <td>0</td>
+    <td>0.00%</td>
+</tr>
+            </tbody>
+        </table>
+        <h2>引擎评价项达成详情</h2>
+        <div class="color-legend">
+            <h4>颜色vs评价项等级对照表</h4>
+            <div class="legend">
+                <div class="legend-item">
+                    <span class="color-box" style="background-color: #9FF6C6;"></span>
+                    <span>2</span>
+                </div>
+                <div class="legend-item">
+                    <span class="color-box" style="background-color: #52F69B;"></span>
+                    <span>2+</span>
+                </div>
+                <div class="legend-item">
+                    <span class="color-box" style="background-color: #9AF6ED;"></span>
+                    <span>3</span>
+                </div>
+                <div class="legend-item">
+                    <span class="color-box" style="background-color: #5FF2E2;"></span>
+                    <span>3+</span>
+                </div>
+                <div class="legend-item">
+                    <span class="color-box" style="background-color: #8AC3F6;"></span>
+                    <span>4</span>
+                </div>
+                <div class="legend-item">
+                    <span class="color-box" style="background-color: #4AA2F0;"></span>
+                    <span>4+</span>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div id="jsmind_container"></div>
+    </main>
+</section>
+<script type="text/javascript">
+    var _jm = null;
+    // var list = `[{"id": "root", "isroot": true, "topic": "X科技有限公司"}, {"id": "sub1", "parentid": "root", "topic": "国际部"}, {"id": "sub11", "parentid": "sub1", "topic": "美国国际部"}, {"id": "sub12", "parentid": "sub1", "topic": "德国国际部"}, {"id": "sub13", "parentid": "sub1", "topic": "俄罗斯国际部"}, {"id": "sub2", "parentid": "root", "topic": "营销部"}, {"id": "sub21", "parentid": "sub2", "topic": "商务中心"}, {"id": "sub22", "parentid": "sub2", "topic": "销售部"}, {"id": "sub23", "parentid": "sub2", "topic": "售后服务部"}, {"id": "sub3", "parentid": "root", "topic": "监察部"}, {"id": "sub4", "parentid": "root", "topic": "质管部"}, {"id": "sub41", "parentid": "sub4", "topic": "质管部"}, {"id": "sub42", "parentid": "sub4", "topic": "质检部"}]`
+    var list = `[{"topic":"sast","isroot":true,"id":"root"},{"background-color":"","topic":"准确度","id":"00","parentid":"root"},{"background-color":"","topic":"路径敏感分析","id":"01","parentid":"00"},{"background-color":"#9AF6ED","topic":"异常抛出和捕获","id":"02","parentid":"01"},{"background-color":"#FF7F50","topic":"未达成","id":"sub02","parentid":"02"},{"background-color":"","topic":"上下文敏感分析","id":"11","parentid":"00"},{"background-color":"","topic":"多次调用","id":"12","parentid":"11"},{"background-color":"#9FF6C6","topic":"无需求解","id":"13","parentid":"12"},{"background-color":"#FF7F50","topic":"未达成","id":"sub13","parentid":"13"},{"background-color":"","topic":"完整度","id":"20","parentid":"root"},{"background-color":"","topic":"单应用跟踪完整度","id":"21","parentid":"20"},{"background-color":"","topic":"文件、包、命名空间","id":"22","parentid":"21"},{"background-color":"#9FF6C6","topic":"跨文件","id":"23","parentid":"22"},{"background-color":"#FF7F50","topic":"未达成","id":"sub23","parentid":"23"},{"background-color":"#4AA2F0","topic":"跳转语句","id":"32","parentid":"01"},{"background-color":"#FF7F50","topic":"未达成","id":"sub32","parentid":"32"},{"background-color":"","topic":"对象敏感与域敏感分析","id":"41","parentid":"00"},{"background-color":"#9AF6ED","topic":"区分不同类对象的不同字段","id":"42","parentid":"41"},{"background-color":"#FF7F50","topic":"未达成","id":"sub42","parentid":"42"},{"background-color":"#9FF6C6","topic":"跨包","id":"53","parentid":"22"},{"background-color":"#FF7F50","topic":"未达成","id":"sub53","parentid":"53"},{"background-color":"","topic":"流敏感分析","id":"61","parentid":"00"},{"background-color":"","topic":"循环顺序执行语句","id":"62","parentid":"61"},{"background-color":"#9FF6C6","topic":"for-init流敏感","id":"63","parentid":"62"},{"background-color":"#32CD32","topic":"已达成","id":"sub63","parentid":"63"},{"background-color":"","topic":"异常与错误处理","id":"72","parentid":"21"},{"background-color":"#52F69B","topic":"断言","id":"73","parentid":"72"},{"background-color":"#FF7F50","topic":"未达成","id":"sub73","parentid":"73"},{"background-color":"","topic":"接口与类","id":"82","parentid":"21"},{"background-color":"#9FF6C6","topic":"抽象类的实现类","id":"83","parentid":"82"},{"background-color":"#32CD32","topic":"已达成","id":"sub83","parentid":"83"},{"background-color":"","topic":"条件语句、条件表达式和循环结构","id":"92","parentid":"01"},{"background-color":"#4AA2F0","topic":"能够对上下文条件进行求解，以区分不同执行路径的状态","id":"93","parentid":"92"},{"background-color":"#FF7F50","topic":"未达成","id":"sub93","parentid":"93"},{"background-color":"","topic":"表达式","id":"102","parentid":"21"},{"background-color":"#9FF6C6","topic":"类型转换","id":"103","parentid":"102"},{"background-color":"#FF7F50","topic":"未达成","id":"sub103","parentid":"103"},{"background-color":"","topic":"流程控制语句","id":"112","parentid":"21"},{"background-color":"#9FF6C6","topic":"循环结构","id":"113","parentid":"112"},{"background-color":"#32CD32","topic":"已达成","id":"sub113","parentid":"113"},{"background-color":"","topic":"函数和方法调用","id":"122","parentid":"21"},{"background-color":"#9FF6C6","topic":"返回值传递","id":"123","parentid":"122"},{"background-color":"#32CD32","topic":"已达成","id":"sub123","parentid":"123"},{"background-color":"","topic":"动态特性跟踪完整度","id":"131","parentid":"20"},{"background-color":"#9AF6ED","topic":"反射调用","id":"132","parentid":"131"},{"background-color":"#FF7F50","topic":"未达成","id":"sub132","parentid":"132"},{"background-color":"#52F69B","topic":"库函数调用","id":"143","parentid":"122"},{"background-color":"#32CD32","topic":"已达成","id":"sub143","parentid":"143"},{"background-color":"#9FF6C6","topic":"别名","id":"152","parentid":"21"},{"background-color":"#FF7F50","topic":"未达成","id":"sub152","parentid":"152"},{"background-color":"","topic":"变量作用域","id":"162","parentid":"21"},{"background-color":"#9FF6C6","topic":"静态变量","id":"163","parentid":"162"},{"background-color":"#32CD32","topic":"已达成","id":"sub163","parentid":"163"},{"background-color":"#4AA2F0","topic":"区分多维字典/列表/数组的不同元素","id":"172","parentid":"41"},{"background-color":"#FF7F50","topic":"未达成","id":"sub172","parentid":"172"},{"background-color":"#9FF6C6","topic":"方法重写","id":"183","parentid":"122"},{"background-color":"#FF7F50","topic":"未达成","id":"sub183","parentid":"183"},{"background-color":"#9FF6C6","topic":"Lambda表达式","id":"193","parentid":"102"},{"background-color":"#FF7F50","topic":"未达成","id":"sub193","parentid":"193"},{"background-color":"#4AA2F0","topic":"可求解","id":"203","parentid":"12"},{"background-color":"#FF7F50","topic":"未达成","id":"sub203","parentid":"203"},{"background-color":"","topic":"数据类型和结构","id":"212","parentid":"21"},{"background-color":"#9FF6C6","topic":"集合","id":"213","parentid":"212"},{"background-color":"#FF7F50","topic":"未达成","id":"sub213","parentid":"213"},{"background-color":"#9FF6C6","topic":"区分不同的类对象、结构体/联合体和字典/列表/数组","id":"222","parentid":"41"},{"background-color":"#FF7F50","topic":"未达成","id":"sub222","parentid":"222"},{"background-color":"#9FF6C6","topic":"字典","id":"233","parentid":"212"},{"background-color":"#32CD32","topic":"已达成","id":"sub233","parentid":"233"},{"background-color":"#9FF6C6","topic":"匿名对象","id":"243","parentid":"82"},{"background-color":"#FF7F50","topic":"未达成","id":"sub243","parentid":"243"},{"background-color":"#9FF6C6","topic":"多态","id":"252","parentid":"11"},{"background-color":"#FF7F50","topic":"未达成","id":"sub252","parentid":"252"},{"background-color":"#9FF6C6","topic":"条件表达式","id":"263","parentid":"102"},{"background-color":"#FF7F50","topic":"未达成","id":"sub263","parentid":"263"},{"background-color":"","topic":"并发、多线程、异步","id":"272","parentid":"21"},{"background-color":"#9FF6C6","topic":"多线程","id":"273","parentid":"272"},{"background-color":"#FF7F50","topic":"未达成","id":"sub273","parentid":"273"},{"background-color":"#9FF6C6","topic":"同步原语","id":"283","parentid":"272"},{"background-color":"#FF7F50","topic":"未达成","id":"sub283","parentid":"283"},{"background-color":"#9FF6C6","topic":"常规顺序执行语句","id":"292","parentid":"61"},{"background-color":"#32CD32","topic":"已达成","id":"sub292","parentid":"292"},{"background-color":"#9FF6C6","topic":"高阶函数","id":"303","parentid":"122"},{"background-color":"#FF7F50","topic":"未达成","id":"sub303","parentid":"303"},{"background-color":"#9FF6C6","topic":"复杂对象","id":"313","parentid":"82"},{"background-color":"#FF7F50","topic":"未达成","id":"sub313","parentid":"313"},{"background-color":"#9FF6C6","topic":"数组","id":"323","parentid":"212"},{"background-color":"#32CD32","topic":"已达成","id":"sub323","parentid":"323"},{"background-color":"#9FF6C6","topic":"字符串","id":"333","parentid":"212"},{"background-color":"#32CD32","topic":"已达成","id":"sub333","parentid":"333"},{"background-color":"#9FF6C6","topic":"参数传递","id":"353","parentid":"122"},{"background-color":"#32CD32","topic":"已达成","id":"sub353","parentid":"353"},{"background-color":"#4AA2F0","topic":"异步执行","id":"362","parentid":"61"},{"background-color":"#FF7F50","topic":"未达成","id":"sub362","parentid":"362"},{"background-color":"#9FF6C6","topic":"指针","id":"373","parentid":"212"},{"background-color":"#32CD32","topic":"已达成","id":"sub373","parentid":"373"},{"background-color":"#9FF6C6","topic":"for-update流敏感","id":"383","parentid":"62"},{"background-color":"#FF7F50","topic":"未达成","id":"sub383","parentid":"383"},{"background-color":"#9FF6C6","topic":"链式调用","id":"393","parentid":"122"},{"background-color":"#32CD32","topic":"已达成","id":"sub393","parentid":"393"},{"background-color":"#9FF6C6","topic":"静态方法","id":"403","parentid":"122"},{"background-color":"#FF7F50","topic":"未达成","id":"sub403","parentid":"403"},{"background-color":"#9FF6C6","topic":"基础表达式","id":"413","parentid":"102"},{"background-color":"#32CD32","topic":"已达成","id":"sub413","parentid":"413"},{"background-color":"#9FF6C6","topic":"条件语句","id":"423","parentid":"112"},{"background-color":"#32CD32","topic":"已达成","id":"sub423","parentid":"423"},{"background-color":"#9FF6C6","topic":"简单对象","id":"433","parentid":"82"},{"background-color":"#32CD32","topic":"已达成","id":"sub433","parentid":"433"},{"background-color":"#9FF6C6","topic":"基础数据类型","id":"443","parentid":"212"},{"background-color":"#32CD32","topic":"已达成","id":"sub443","parentid":"443"},{"background-color":"","topic":"区分一维字典/列表/数组的不同元素","id":"452","parentid":"41"},{"background-color":"#9AF6ED","topic":"索引值为数字的场景，能够区分不同索引上特定元素的状态(无需求解)","id":"453","parentid":"452"},{"background-color":"#FF7F50","topic":"未达成","id":"sub453","parentid":"453"},{"background-color":"#9FF6C6","topic":"this表达式","id":"463","parentid":"102"},{"background-color":"#FF7F50","topic":"未达成","id":"sub463","parentid":"463"},{"background-color":"#9FF6C6","topic":"参数/返回值传递","id":"472","parentid":"11"},{"background-color":"#32CD32","topic":"已达成","id":"sub472","parentid":"472"},{"background-color":"#9AF6ED","topic":"无需通过对不同的条件进行求解，即能够区分不同的执行路径的状态","id":"483","parentid":"92"},{"background-color":"#FF7F50","topic":"未达成","id":"sub483","parentid":"483"}]`
+    var data = JSON.parse(list);
+    function load_jsmind() {
+        var mind = {
+            meta: {
+                name: '公司组织架构图',
+                author: 'poya',
+                version: '0.2'
+            },
+            format: 'node_array',
+            data: data,
+        };
+        var options = {
+            container: 'jsmind_container',
+            editable: true,
+            theme: 'primary',
+            shortcut: {
+                handles: {
+                    test: function (j, e) {
+                        console.log(j);
+                    }
+                },
+                mapping: {
+                    test: 89
+                }
+            }
+        }
+        _jm = jsMind.show(options, mind);
+        // jm.set_readonly(true);
+        // var mind_data = jm.get_data();
+        // alert(mind_data);
+    }
+
+    function load_file(fi) {
+        var files = fi.files;
+        if (files.length > 0) {
+            var file_data = files[0];
+            jsMind.util.file.read(file_data, function (freemind_data, jsmind_name) {
+                var mind = jsmind_data;
+                if (!!mind) {
+                    _jm.show(mind);
+                } else {
+                    console.error('can not open this file as mindmap');
+                }
+            });
+        }
+    }
+
+    function save_nodetree() {
+        var mind_data = _jm.get_data('node_tree');
+        console.log(mind_data);
+    }
+
+    function replay() {
+        var shell = _jm.shell;
+        if (!!shell) {
+            shell.replay();
+        }
+    }
+
+    load_jsmind();
+</script>
+</body>
+
+</html>
